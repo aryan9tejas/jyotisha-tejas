@@ -9,7 +9,7 @@ const Goc = (() => {
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ignore */ } };
   const G = {guide: null, profiles: null, params: lsGet('jt_goc_p', {}), ctx: null, view: 'main',
     home: {key: '', data: null, busy: '', err: ''}, open: lsGet('jt_goc_open', {}), tile: '',
-    ol: {kind: 'month', idx: 0, data: {}, busy: '', err: ''}};
+    ol: {kind: '', idx: 0, data: {}, busy: '', err: ''}};
   const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({1: 'st', 2: 'nd', 3: 'rd'}[n % 10] || 'th'));
   const sgn = v => (v > 0 ? '+' : v < 0 ? '-' : '') + Math.abs(v).toFixed(2).replace(/\.?0+$/, '');
   const sgn0 = v => (v > 0 ? '+' : '') + v;
@@ -139,46 +139,32 @@ const Goc = (() => {
   }
 
 
-  /* ---------------------------------------------------------------- month and year outlook (plain text, no scores) */
-  const li = a => a && a.length ? `<ul class="ol-ul">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-  const evHTML = e => `<li class="ol-ev${e.big ? ' big' : ''}${e.past ? ' past' : ''}"><b>${esc(e.when)}</b> <span>${esc(e.title)}</span><small>${esc(e.text)}</small></li>`;
+  /* ---------------------------------------------------------------- monthly and yearly summary (built from the Planet by planet readings) */
   function olHTML(r) {
-    const P = r.periods[G.ol.idx], other = r.periods[1 - G.ol.idx], K = r.kind, unit = K === 'month' ? 'month' : 'year';
-    const seg = (k, t) => `<button type="button" class="ol-b${G.ol.kind === k ? ' on' : ''}" data-olk="${k}">${t}</button>`;
-    const per = i => `<button type="button" class="ol-b${G.ol.idx === i ? ' on' : ''}" data-oli="${i}">${i === 0 ? 'This ' + unit : 'Next ' + unit}<small>${esc(r.periods[i].title)}</small></button>`;
-    const sup = P.supportive.map((x, i) => `<details class="gc-xi ol-d up"${op('ol:s' + i + K + G.ol.idx)}><summary><b>${esc(x.area)}</b><em>${esc(x.tone)}</em></summary><p>${esc(x.why)}</p><p class="ol-use"><b>Make use of it.</b> ${esc(x.use)}</p></details>`).join('');
-    const cau = P.caution.map((x, i) => `<details class="gc-xi ol-d dn"${op('ol:c' + i + K + G.ol.idx)}><summary><b>${esc(x.area)}</b><em>${esc(x.tone)}</em></summary><p>${esc(x.why)}</p><p class="ol-use"><b>Care and focus.</b> ${esc(x.care)}</p></details>`).join('');
-    const up = P.events.filter(e => !e.past), past = P.events.filter(e => e.past);
-    const upBig = up.filter(e => e.big), upMin = up.filter(e => !e.big);
-    const mon = P.months && P.months.length ? `<h5 class="gc-sub">Month by month</h5><div class="ol-mon">${P.months.map(m => `<div class="ol-m"><b>${esc(m.month)}</b><em>${esc(m.tone)}</em><small>${m.support.length ? 'Supportive: ' + esc(m.support.join(', ')) : 'Few areas stand out'}${m.care.length ? '<br>Care: ' + esc(m.care.join(', ')) : ''}</small></div>`).join('')}</div>` : '';
-    const chg = r.change, ch = (arr, cls, t) => arr.length ? `<h5 class="gc-sub">${t}</h5>${arr.map(x => `<div class="ol-ch ${cls}"><b>${esc(x.area)}</b> <em>${esc(x.from)} to ${esc(x.to)}</em><small>${esc(x.why)}</small></div>`).join('')}` : '';
-    const chgTitle = G.ol.idx === 0 ? `How it changes in ${esc(other.title)}` : `Compared with ${esc(other.title)}`;
-    const dir = G.ol.idx === 0 ? [chg.better, chg.worse] : [chg.worse, chg.better];
-    const lbl = G.ol.idx === 0 ? ['Improving', 'Needing more care'] : ['Improving', 'Needing more care'];
-    const flags = P.flags.length ? `<details class="gc-xi"${op('ol:f' + K + G.ol.idx)}><summary><b>Special conditions in this ${unit}</b></summary>${P.flags.map(f => `<p class="ol-fl"><b>${esc(f.title)}</b> (${esc(f.span)}). ${esc(f.text)}</p>`).join('')}</details>` : '';
-    return `<h4 class="gc-h">Outlook <small>from your lagna and Moon, with the running dasa</small></h4>
-      <div class="ol-seg">${seg('month', 'Month')}${seg('year', 'Year')}</div><div class="ol-seg ol-per">${per(0)}${per(1)}</div>
-      <div class="ol-ov"><span class="ol-tone">${esc(P.tone)}</span><p>${esc(P.overview)}</p></div>
-      ${sup ? `<h5 class="gc-sub">Supportive areas</h5>${sup}` : ''}${cau ? `<h5 class="gc-sub">Areas that need care and focus</h5>${cau}` : ''}
-      ${P.steady.length ? `<p class="gc-note"><b>Steady, no strong push either way:</b> ${esc(P.steady.join(', '))}.</p>` : ''}
-      ${mon}
-      <h5 class="gc-sub">Dated changes and why<small>${K === 'month' ? 'the faster planets move the month' : 'the slow planets move the year'}</small></h5>
-      ${upBig.length || upMin.length ? `<ul class="ol-evs">${upBig.map(evHTML).join('')}${upMin.map(evHTML).join('')}</ul>` : '<p class="gc-note">No major sign change or station is due in the remaining part of this period.</p>'}
-      ${past.length ? `<details class="gc-xi"${op('ol:p' + K + G.ol.idx)}><summary><b>Already passed in this ${unit}</b> <small>${past.length}</small></summary><ul class="ol-evs">${past.map(evHTML).join('')}</ul></details>` : ''}
-      <details class="gc-xi"${op('ol:b' + K + G.ol.idx)}><summary><b>The slow-planet backdrop</b></summary>${li(P.backdrop)}${P.movers.length ? `<p class="gc-note">Faster planets this ${unit}:</p>${li(P.movers)}` : ''}</details>
-      <details class="gc-xi"${op('ol:d' + K + G.ol.idx)}><summary><b>Running dasa</b></summary>${P.dasa.map(x => `<p>${esc(x)}</p>`).join('')}</details>${flags}
-      <h5 class="gc-sub">${chgTitle}</h5><p class="ol-head">${esc(chg.head)}</p>${ch(chg.better, 'up', G.ol.idx === 0 ? 'Improving' : 'Eases back')}${ch(chg.worse, 'dn', G.ol.idx === 0 ? 'Needing more care' : 'Was heavier')}
-      <p class="gc-note">Indicative tendencies from classical Vedic texts for your lagna, Moon and dasa. Effort, choices and care change outcomes.</p>`;
+    const K = r.kind, P = r.periods[K === 'month' ? G.ol.idx : 0], unit = K === 'month' ? 'month' : 'year';
+    const rows = P.planets.map(p => {
+      const chip = p.moved ? '<em class="ol-chip mv">changes sign</em>' : p.turns ? `<em class="ol-chip mv">turns ${esc(p.turns)}</em>` : '';
+      const cls = p.fav_end ? 'up' : 'dn';
+      return `<details class="gc-xi ol-pl ${cls}"${op('olp:' + K + G.ol.idx + p.planet)}><summary><b>${GL[p.planet]} ${esc(p.planet)}</b><span>${esc(p.head)}</span>${chip}<em class="ol-chip ${cls}">${p.fav_end ? 'supportive' : 'needs care'}</em></summary>${p.paras.map(x => `<p>${esc(x)}</p>`).join('')}</details>`;
+    }).join('');
+    const ch = P.changes.length ? `<h5 class="gc-sub">What changes and when</h5><ul class="ol-evs">${P.changes.map(c => `<li class="ol-ev ${c.tone}"><b>${esc(c.when)}</b> <span>${esc(c.title)}</span><small>${esc(c.text)}</small></li>`).join('')}</ul>` : '';
+    return `<div class="ol-ov"><p>${esc(P.overview)}</p><p class="ol-bd">${esc(P.backdrop)}</p></div>${ch}
+      <h5 class="gc-sub">Planet by planet for ${esc(P.title)}<small>tap a planet</small></h5>${rows}
+      ${P.dasa ? `<details class="gc-xi"${op('olp:dasa' + K + G.ol.idx)}><summary><b>Running dasa</b></summary><p>${esc(P.dasa)}</p></details>` : ''}`;
   }
   function olPaint() {
     const el = document.getElementById('gcOl'); if (!el) return;
-    const o = G.ol, d = o.data[o.kind];
-    el.innerHTML = d ? olHTML(d) : (o.err ? `<p class="gc-msg">${esc(o.err)}</p>` : '<p class="gc-msg">Preparing your outlook...</p>');
+    const o = G.ol, seg = (k, t) => `<button type="button" class="ol-b${o.kind === k ? ' on' : ''}" data-olk="${k}">${t}</button>`;
+    const bar = `<h4 class="gc-h">Summary reading <small>consolidated from the planet by planet readings above</small></h4><div class="ol-seg">${seg('month', 'Monthly')}${seg('year', 'Yearly')}</div>`;
+    if (!o.kind) { el.innerHTML = bar; return; }
+    const d = o.data[o.kind];
+    const per = d && d.kind === 'month' ? `<div class="ol-seg ol-per">${d.periods.map((p, i) => `<button type="button" class="ol-b${o.idx === i ? ' on' : ''}" data-oli="${i}">${i === 0 ? 'This month' : 'Next month'}<small>${esc(p.title)}</small></button>`).join('')}</div>` : '';
+    el.innerHTML = bar + (d ? per + olHTML(d) + '<p class="gc-note">Indicative tendencies from classical Vedic texts for your lagna, Moon and dasa. Effort, choices and care change outcomes.</p>' : (o.err ? `<p class="gc-msg">${esc(o.err)}</p>` : '<p class="gc-msg">Preparing the summary...</p>'));
   }
   async function olLoad() {
-    const ctx = G.ctx; if (!ctx || !ctx.open) return;
+    const ctx = G.ctx, o = G.ol; if (!ctx || !ctx.open || !o.kind) return;
     let nb; try { nb = nativeBirth(); } catch (e) { return; }
-    const o = G.ol, k = o.kind, key = `${nb.key}|${JSON.stringify(nb.birth)}|${k}|${ctx.when.slice(0, 10)}|${JSON.stringify(G.params)}|${JSON.stringify(getCfg())}`;
+    const k = o.kind, key = `${nb.key}|${JSON.stringify(nb.birth)}|${k}|${ctx.when.slice(0, 10)}|${JSON.stringify(G.params)}|${JSON.stringify(getCfg())}`;
     if (o.keys && o.keys[k] === key && o.data[k]) return olPaint();
     if (o.busy === key) return;
     o.busy = key; o.err = ''; olPaint();
@@ -192,13 +178,13 @@ const Goc = (() => {
   }
   document.addEventListener('click', e => {
     const b = e.target.closest ? e.target.closest('#gcOl .ol-b') : null; if (!b) return;
-    if (b.dataset.olk) { G.ol.kind = b.dataset.olk; G.ol.idx = 0; olLoad(); olPaint(); }
+    if (b.dataset.olk) { G.ol.kind = G.ol.kind === b.dataset.olk ? '' : b.dataset.olk; G.ol.idx = 0; olPaint(); olLoad(); }
     else { G.ol.idx = +b.dataset.oli; olPaint(); }
   });
 
   function mainHTML(r) {
     return `<div class="gc-meta"><b>${esc(r.name || 'Chart')}</b> &middot; Lagna ${esc(r.lagna)} &middot; Moon ${esc(r.moon_sign)}, ${esc(r.moon_nak)} &middot; ${esc(r.when)}</div>
-      <div id="gcOl" class="gc-ol"></div><p class="gc-disc">These readings are indicative tendencies from classical Vedic texts for specific planetary placements. They are shared to help you prepare and take care, not to worry you. Your effort and choices change outcomes, and astrology only shows tendencies. For a reliable overall view, consult a professional astrologer who studies the whole pattern of your chart.</p>${todayHTML(r.today)}${flagsHTML(r.flags)}${domainsHTML(r)}${lensHTML(r)}${planetsHTML(r)}<div id="gcHow"></div>
+      <p class="gc-disc">These readings are indicative tendencies from classical Vedic texts for specific planetary placements. They are shared to help you prepare and take care, not to worry you. Your effort and choices change outcomes, and astrology only shows tendencies. For a reliable overall view, consult a professional astrologer who studies the whole pattern of your chart.</p>${todayHTML(r.today)}${flagsHTML(r.flags)}${domainsHTML(r)}${lensHTML(r)}${planetsHTML(r)}<div id="gcOl" class="gc-ol"></div><div id="gcHow"></div>
       <p class="gc-note">Traditional gochara rules, not tested against outcomes. Astrological only; predictive insights are indicative and may not apply to the real world. Created by Aryan Sankara Tejasvi.</p>`;
   }
 
@@ -218,7 +204,7 @@ const Goc = (() => {
       b = h.data ? mainHTML(h.data) : (h.err ? `<p class="gc-msg">${esc(h.err)}</p>` : '<p class="gc-msg">Reading the sky...</p>');
     }
     host.innerHTML = head(ctx.open) + b;
-    if (ctx.open && G.home.data) { olPaint(); olLoad(); }
+    if (ctx.open && G.home.data) { olPaint(); if (G.ol.kind) olLoad(); }
     const how = host.querySelector('#gcHow');
     if (how && h0()) howHTML().then(x => { how.innerHTML = x; wireSettings(how); });
   }
