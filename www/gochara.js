@@ -140,26 +140,24 @@ const Goc = (() => {
 
 
   /* ---------------------------------------------------------------- monthly and yearly summary (built from the Planet by planet readings) */
+  function olPeriod(P, K, i) {
+    const cards = P.cards.map((c, n) => `<details class="gc-xi ol-pl ${c.tone || ''}"${op('olc:' + K + i + n)}><summary><b>${esc(c.title)}</b><span>${esc(c.when)}</span></summary>${c.paras.map(x => `<p>${esc(x)}</p>`).join('')}</details>`).join('');
+    const areas = P.areas && P.areas.length ? `<h5 class="gc-sub">Areas of life the changes touch</h5>${P.areas.map(a => `<div class="ol-ar"><b>${esc(a.area)}</b><p>${esc(a.text)}</p></div>`).join('')}` : '';
+    const conj = P.conj && P.conj.length ? `<details class="gc-xi"${op('olj:' + K + i)}><summary><b>Planets meeting the slow planets</b></summary>${P.conj.map(c => `<p><b>${esc(c.when)}</b> ${esc(c.text)}</p>`).join('')}</details>` : '';
+    return `<div class="ol-ov"><p>${esc(P.overview)}</p></div>${areas}${cards ? `<h5 class="gc-sub">${K === 'month' ? 'Changes this month' : 'Turning points'}<small>tap for the reading</small></h5>${cards}` : ''}${conj}`;
+  }
   function olHTML(r) {
-    const K = r.kind, P = r.periods[K === 'month' ? G.ol.idx : 0], unit = K === 'month' ? 'month' : 'year';
-    const rows = P.planets.map(p => {
-      const chip = p.moved ? '<em class="ol-chip mv">changes sign</em>' : p.turns ? `<em class="ol-chip mv">turns ${esc(p.turns)}</em>` : '';
-      const cls = p.fav_end ? 'up' : 'dn';
-      return `<details class="gc-xi ol-pl ${cls}"${op('olp:' + K + G.ol.idx + p.planet)}><summary><b>${GL[p.planet]} ${esc(p.planet)}</b><span>${esc(p.head)}</span>${chip}<em class="ol-chip ${cls}">${p.fav_end ? 'supportive' : 'needs care'}</em></summary>${p.paras.map(x => `<p>${esc(x)}</p>`).join('')}</details>`;
-    }).join('');
-    const ch = P.changes.length ? `<h5 class="gc-sub">What changes and when</h5><ul class="ol-evs">${P.changes.map(c => `<li class="ol-ev ${c.tone}"><b>${esc(c.when)}</b> <span>${esc(c.title)}</span><small>${esc(c.text)}</small></li>`).join('')}</ul>` : '';
-    return `<div class="ol-ov"><p>${esc(P.overview)}</p><p class="ol-bd">${esc(P.backdrop)}</p></div>${ch}
-      <h5 class="gc-sub">Planet by planet for ${esc(P.title)}<small>tap a planet</small></h5>${rows}
-      ${P.dasa ? `<details class="gc-xi"${op('olp:dasa' + K + G.ol.idx)}><summary><b>Running dasa</b></summary><p>${esc(P.dasa)}</p></details>` : ''}`;
+    const K = r.kind, [A, B] = r.periods;
+    return `<div class="ol-cur"><h5 class="gc-sub">${esc(A.title)}</h5>${olPeriod(A, K, 0)}</div>
+      <details class="gc-xi ol-next"${op('oln:' + K)}><summary><b>${K === 'month' ? 'Next month' : 'Next year'}: ${esc(B.title)}</b></summary>${olPeriod(B, K, 1)}</details>`;
   }
   function olPaint() {
     const el = document.getElementById('gcOl'); if (!el) return;
-    const o = G.ol, seg = (k, t) => `<button type="button" class="ol-b${o.kind === k ? ' on' : ''}" data-olk="${k}">${t}</button>`;
-    const bar = `<h4 class="gc-h">Summary reading <small>consolidated from the planet by planet readings above</small></h4><div class="ol-seg">${seg('month', 'Monthly')}${seg('year', 'Yearly')}</div>`;
+    const o = G.ol, seg = (k, t) => `<button type="button" class="ol-b${o.kind === k ? ' on' : ''}" data-olk="${k}" aria-expanded="${o.kind === k}">${t}<i>${o.kind === k ? '▴' : '▾'}</i></button>`;
+    const bar = `<h4 class="gc-h">Summary reading <small>what changes, from the planet by planet readings above</small></h4><div class="ol-seg">${seg('month', 'Monthly')}${seg('year', 'Yearly')}</div>`;
     if (!o.kind) { el.innerHTML = bar; return; }
     const d = o.data[o.kind];
-    const per = d && d.kind === 'month' ? `<div class="ol-seg ol-per">${d.periods.map((p, i) => `<button type="button" class="ol-b${o.idx === i ? ' on' : ''}" data-oli="${i}">${i === 0 ? 'This month' : 'Next month'}<small>${esc(p.title)}</small></button>`).join('')}</div>` : '';
-    el.innerHTML = bar + (d ? per + olHTML(d) + '<p class="gc-note">Indicative tendencies from classical Vedic texts for your lagna, Moon and dasa. Effort, choices and care change outcomes.</p>' : (o.err ? `<p class="gc-msg">${esc(o.err)}</p>` : '<p class="gc-msg">Preparing the summary...</p>'));
+    el.innerHTML = bar + (d ? olHTML(d) + '<p class="gc-note">Indicative tendencies from classical Vedic texts for your lagna, Moon and dasa. Effort, choices and care change outcomes.</p>' : (o.err ? `<p class="gc-msg">${esc(o.err)}</p>` : '<p class="gc-msg">Preparing the summary...</p>'));
   }
   async function olLoad() {
     const ctx = G.ctx, o = G.ol; if (!ctx || !ctx.open || !o.kind) return;
@@ -178,8 +176,7 @@ const Goc = (() => {
   }
   document.addEventListener('click', e => {
     const b = e.target.closest ? e.target.closest('#gcOl .ol-b') : null; if (!b) return;
-    if (b.dataset.olk) { G.ol.kind = G.ol.kind === b.dataset.olk ? '' : b.dataset.olk; G.ol.idx = 0; olPaint(); olLoad(); }
-    else { G.ol.idx = +b.dataset.oli; olPaint(); }
+    G.ol.kind = G.ol.kind === b.dataset.olk ? '' : b.dataset.olk; olPaint(); olLoad();
   });
 
   function mainHTML(r) {

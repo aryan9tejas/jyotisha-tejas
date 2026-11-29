@@ -12,6 +12,10 @@ from .core import LOCK
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 SIGNS = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
 ORDER = ['Saturn', 'Jupiter', 'Rahu', 'Ketu', 'Mars', 'Sun', 'Venus', 'Mercury']
+SLOW4 = ['Saturn', 'Jupiter', 'Rahu', 'Ketu']
+THEME = {'Sun': 'authority, vitality and recognition', 'Moon': 'mind, comfort and the public', 'Mars': 'drive, courage and action',
+         'Mercury': 'thinking, trade and communication', 'Jupiter': 'growth, wisdom and guidance', 'Venus': 'relationships, comfort and money',
+         'Saturn': 'discipline, duty and patience', 'Rahu': 'ambition, change and the unconventional', 'Ketu': 'detachment, research and inner life'}
 FAST = ('Mars', 'Sun', 'Venus', 'Mercury')
 UTC = ZoneInfo('UTC')
 
@@ -103,164 +107,295 @@ def where(o):
     return f"{o['sign']}{r}, your {ordn(o['house_lagna'])} house from lagna ({o['area']}) and {ordn(o['house_moon'])} from Moon"
 
 
-def reading(o):
-    t = f"{where(o)}. {o['effect']}."
-    if o['notes']:
-        t += ' ' + '; '.join(n['text'] for n in o['notes']) + '.'
-    return t
-
-
 def shift(p, a, b):
-    """What an ingress changes, from the Planet by planet rows before (a) and after (b)."""
-    if p in ('Rahu', 'Ketu'):
-        tail = ' Ketu moves with it.' if p == 'Rahu' else ' Rahu moves with it.'
-    else:
-        tail = ''
     if a['fav'] and not b['fav']:
-        s = f"A supportive stretch gives way to a demanding one: the help around {a['area']} fades and {b['area']} needs care."
-    elif not a['fav'] and b['fav']:
-        s = f"This is an improvement: pressure around {a['area']} lifts and {b['area']} gains support."
-    elif b['fav']:
-        s = f"The support continues but its focus moves from {a['area']} to {b['area']}."
-    else:
-        s = f"It stays a demanding stretch, but the focus moves from {a['area']} to {b['area']}, so effort goes there now."
-    return s + tail
+        return f"A supportive stretch gives way to a demanding one: the help around {a['area']} fades and {b['area']} needs care."
+    if not a['fav'] and b['fav']:
+        return f"This is an improvement: pressure around {a['area']} lifts and {b['area']} gains support."
+    if b['fav']:
+        return f"The support continues but its focus moves from {a['area']} to {b['area']}."
+    return f"It stays a demanding stretch, but the focus moves from {a['area']} to {b['area']}, so effort goes there now."
 
 
-def planet_block(S, planet, jd0, jd1, compact):
-    tz = S.tz
-    lb = 35 if (jd1 - jd0) < 40 else 0                       # month view: look back so a very recent shift is explained
-    evs = scan(S, planet, jd0 - lb, jd1, 2 if not compact else 4)
-    pts = [jd0 - lb] + [e['jd'] for e in evs] + [jd1]
-    segs = []
-    for i in range(len(pts) - 1):
-        a, b = pts[i], pts[i + 1]
-        if b <= jd0:
+def pair(a, b):
+    return GT.PAIR.get((a, b)) or GT.PAIR.get((b, a)) or ('', '', '')
+
+
+def signs_at(S, jd):
+    with LOCK:
+        return {r['planet']: r['sign_idx'] for r in transit.snapshot(S.chart, jd)['rows']}
+
+
+def natal_conj(S, t, sign_idx, verb='joins'):
+    """Transit planet t in sign sign_idx meeting natal planets (and the natal lagna) there."""
+    pm, asc = S.chart['pmap'], S.chart['asc']['sign']
+    out = []
+    if asc == sign_idx:
+        out.append(f"{t} {verb} your natal lagna in {SIGNS[sign_idx]}, so the body, temperament and the way you present yourself feel its tone of {THEME[t]}. "
+                   f"{'Rahu and Ketu here bring restlessness or detachment around the self, so steady routines help.' if t in ('Rahu', 'Ketu') else 'Personal initiatives and health routines carry the weight now.'}")
+    for n in ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu']:
+        if pm[n]['sign'] != sign_idx:
             continue
-        a2 = max(a, jd0)
-        segs.append({'a': a, 'b': b, 'o': S.row((a2 + b) / 2 if b - a2 > 1 else a2 + 0.1, planet), 'ev': evs[i - 1] if i > 0 else None})
-    # segments that end before the period are kept only when they are the one just before it
-    out, items, changes = [], [], []
-    for i, sg in enumerate(segs):
-        o = sg['o']
-        starts_before = sg['a'] < jd0
-        prev = segs[i - 1]['o'] if i > 0 else None
-        e = sg['ev']
-        if e and (sg['a'] >= jd0 or True) and prev is not None:
+        h = pm[n]['house']
+        area = G.HOUSE_AREA[h - 1]
+        own = G.owned_houses(n, asc) if n not in ('Rahu', 'Ketu') else []
+        rules = f" and rules your {' and '.join(ordn(x) for x in own)} house{'s' if len(own) > 1 else ''}" if own else ''
+        if n == t:
+            out.append(f"{t} returns to its own natal place in {SIGNS[sign_idx]}, your {ordn(h)} house ({area}). The themes of {THEME[t]} that your birth chart promises around {area} are reactivated and tested now.")
+            continue
+        tag, gives, use = pair(t, n)
+        extra = ' Because the Moon is the mind, this is felt directly in mood and sleep.' if n == 'Moon' else ''
+        out.append(f"{t} {verb} your natal {n} in {SIGNS[sign_idx]}. Natal {n} stands for {THEME[n]}, sits in your {ordn(h)} house ({area}){rules}, so those matters are touched directly."
+                   + (f" Together: {gives} {use}" if gives else '') + extra)
+    return out
+
+
+def transit_conj(S, planet, sign_name, t0, t1, tz, skip=()):
+    """Other transiting planets that share the sign with `planet` between t0 and t1 (first date each is seen)."""
+    sign_idx = SIGNS.index(sign_name)
+    pts = sorted({t0 + 0.2} | {t for t in S.pts if t0 < t < t1})
+    seen = {}
+    for t in pts:
+        sg = signs_at(S, t)
+        for q, si in sg.items():
+            if q != planet and q != 'Moon' and q not in skip and si == sign_idx and q not in seen:
+                seen[q] = t
+    out = []
+    for q, t in seen.items():
+        tag, gives, use = pair(planet, q)
+        if gives:
+            out.append(f"{q} is in {sign_name} with {planet} from {fmt(t, tz) if t > t0 + 0.5 else 'the same day'}{' (' + tag + ')' if tag else ''}: {gives} {use}")
+    return out
+
+
+def row_at(S, jd, planet):
+    return S.row(jd, planet)
+
+
+def event_cards(S, planets, jd0, jd1, step):
+    """Cards for every sign change and direct/retrograde turn of `planets` inside [jd0, jd1)."""
+    tz = S.tz
+    cards = []
+    for p in planets:
+        evs = scan(S, p, jd0 - 3, jd1, step)
+        for e in evs:
+            if e['jd'] < jd0:
+                continue
+            before = row_at(S, e['jd'] - 0.6, p)
+            after = row_at(S, e['jd'] + 0.6, p)
+            nxt = [x['jd'] for x in evs if x['jd'] > e['jd'] and x['kind'] == 'ingress']
+            end = min(nxt + [jd1])
+            sign_idx = SIGNS.index(after['sign'])
             if e['kind'] == 'ingress':
-                txt = f"On {fmt(e['jd'], tz)} {planet} moves from {prev['sign']} into {o['sign']}. " + shift(planet, prev, o)
-                title = f"{planet} enters {o['sign']}"
+                title = f"{p} enters {after['sign']}"
+                paras = [f"{p} leaves {before['sign']}, where it touched {before['area']} ({ordn(before['house_lagna'])} from lagna, {ordn(before['house_moon'])} from Moon), and enters {where(after)}. {shift(p, before, after)}",
+                         f"{after['effect']}."]
+                tone = 'up' if (not before['fav'] and after['fav']) else ('dn' if (before['fav'] and not after['fav']) else '')
             else:
-                txt = f"On {fmt(e['jd'], tz)} {planet} turns {'retrograde' if e['retro'] else 'direct'} in {o['sign']}. " + (RETRO_TXT if e['retro'] else DIRECT_TXT)[planet]
-                title = f"{planet} turns {'retrograde' if e['retro'] else 'direct'}"
-            items.append(txt)
-            if e['jd'] >= jd0:
-                tone = 'up' if (not prev['fav'] and o['fav'] and e['kind'] == 'ingress') else ('dn' if (prev['fav'] and not o['fav'] and e['kind'] == 'ingress') else '')
-                changes.append({'jd': e['jd'], 'when': fmt(e['jd'], tz), 'title': title, 'tone': tone, 'text': txt, 'planet': planet})
-    return segs, items, changes
+                d = 'retrograde' if e['retro'] else 'direct'
+                title = f"{p} turns {d} in {after['sign']}"
+                paras = [f"{p} turns {d} in {where(after)}. " + (RETRO_TXT if e['retro'] else DIRECT_TXT)[p]]
+                tone = ''
+            paras += natal_conj(S, p, sign_idx, 'stations over' if e['kind'] == 'station' else 'joins')
+            paras += transit_conj(S, p, after['sign'], e['jd'], end, tz)
+            cards.append({'jd': e['jd'], 'when': fmt(e['jd'], tz), 'title': title, 'tone': tone, 'planet': p, 'kind': e['kind'], 'paras': paras,
+                          'area': after['area'], 'sign': after['sign'], 'fav': bool(after['fav'])})
+    # Rahu and Ketu change together: fold the Ketu side into the Rahu card
+    rahu = next((c for c in cards if c['planet'] == 'Rahu' and c['kind'] == 'ingress'), None)
+    ketu = next((c for c in cards if c['planet'] == 'Ketu' and c['kind'] == 'ingress'), None)
+    if rahu and ketu and abs(rahu['jd'] - ketu['jd']) < 3:
+        rahu['title'] = f"Rahu enters {rahu['sign']} and Ketu enters {ketu['sign']}"
+        rahu['paras'] += ['Ketu side. ' + ketu['paras'][0]] + ketu['paras'][1:]
+        rahu['tone'] = rahu['tone']
+        cards.remove(ketu)
+    order = {p: i for i, p in enumerate(ORDER)}
+    cards.sort(key=lambda c: (order[c['planet']] if c['planet'] in SLOW4 else 9, c['jd']))
+    return cards
 
 
-def period_view(S, kind, d0, d1, title):
+def steady_line(S, jd0, jd1, moved):
+    parts = []
+    for p in SLOW4[:3]:
+        if p in moved:
+            continue
+        o = S.row(jd0 + 0.5, p)
+        parts.append(f"{p} stays in {o['sign']} ({o['area']}, {'supportive' if o['fav'] else 'needs care'})")
+    return ('Steady backdrop: ' + '; '.join(parts) + '.') if parts else ''
+
+
+def month_view(S, d0, d1, title):
     tz = S.tz
     jd0, jd1 = to_jd(d0, tz, 0) + 0.04, to_jd(d1, tz, 0) + 0.04
-    compact_year = kind == 'year'
-    planets, changes = [], []
+    S.pts = []
     for p in ORDER:
-        fast = p in FAST
-        segs, items, ch = planet_block(S, p, jd0, jd1, compact_year and fast)
-        changes += ch
-        first = segs[0]['o']
-        paras = []
-        if compact_year and fast:
-            for sg in segs:
-                o = sg['o']
-                a = max(sg['a'], jd0)
-                paras.append(f"{fmt(a, tz)} to {fmt(min(sg['b'], jd1 - 0.5), tz)}: {o['sign']}{' (retrograde)' if o['retro'] else ''}, {ordn(o['house_lagna'])} from lagna ({o['area']}), {'supportive' if o['fav'] else 'demanding'}.")
-            if p == 'Sun':
-                paras.append('The Sun moves a sign each month, so the detail is in the Monthly view.')
-        else:
-            groups = []
-            for sg in segs:
-                if sg['b'] <= jd0 + 0.01:
-                    continue
-                if not groups or (sg['ev'] and sg['ev']['kind'] == 'ingress'):
-                    groups.append([sg])
-                else:
-                    groups[-1].append(sg)
-            for gi, grp in enumerate(groups):
-                sg = grp[0]
-                o = sg['o']
-                if len(groups) == 1:
-                    paras.append(reading(o))
-                elif gi + 1 < len(groups) and sg['a'] < jd0:
-                    paras.append(f"Until {fmt(grp[-1]['b'], tz)}: {reading(o)}")
-                elif gi + 1 < len(groups) and gi == 0:
-                    paras.append(f"Until {fmt(grp[-1]['b'], tz)}: {reading(o)}")
-                else:
-                    paras.append(f"From {fmt(sg['a'], tz)}: {reading(o)}")
-            if items:
-                paras.append(' '.join(items))
-            if kind == 'year' and len(segs) == 1:
-                paras[0] = f"Stays in {segs[0]['o']['sign']} through {d0.year}. " + paras[0]
-        path = []
-        for sg in segs:
-            if sg['b'] <= jd0 + 0.01:
-                continue
-            if not path or path[-1]['sign'] != sg['o']['sign']:
-                path.append({'sign': sg['o']['sign'], 'area': sg['o']['area'], 'fav': bool(sg['o']['fav'])})
-        state = segs[-1]['o'] if segs else first
-        moved = any(s['ev'] and s['ev']['kind'] == 'ingress' and s['ev']['jd'] >= jd0 for s in segs)
-        turns = [s['ev'] for s in segs if s['ev'] and s['ev']['kind'] == 'station' and s['ev']['jd'] >= jd0]
-        planets.append({'planet': p, 'sign': state['sign'], 'fav': bool(first['fav']) if not moved else None, 'fav_end': bool(state['fav']),
-                        'area': state['area'], 'path': path, 'moved': moved, 'turns': ('retrograde' if turns[-1]['retro'] else 'direct') if turns else '', 'paras': paras,
-                        'head': f"{first['sign']}" + (f" to {state['sign']}" if state['sign'] != first['sign'] and moved else '')})
-    changes.sort(key=lambda c: c['jd'])
-    # consolidated reading by area
-    mid = (jd0 + jd1) / 2
-    now = S.at(jd0 + 0.5)
-    def grp(lst):
-        d = {}
-        for p in lst:
-            d.setdefault(p['area'], []).append(p['planet'])
-        return '; '.join(f"{a} ({', '.join(n)})" for a, n in d.items())
-    sup = [p for p in planets if p['fav_end']]
-    dem = [p for p in planets if not p['fav_end']]
+        S.pts += [e['jd'] for e in scan(S, p, jd0, jd1, 3)]
+    cards = event_cards(S, ORDER, jd0, jd1, 2)
+    moved = {c['planet'] for c in cards if c['kind'] == 'ingress'}
     parts = []
-    if sup:
-        parts.append('Supportive: ' + grp(sup) + '.')
-    if dem:
-        parts.append('Care and focus: ' + grp(dem) + '.')
-    slow = [p for p in planets if p['planet'] in ('Saturn', 'Jupiter', 'Rahu')]
-    backdrop = ' '.join(f"{p['planet']} in {p['sign']}{(' (moves to ' + p['sign'] + ')') if False else ''}{(' (' + ', '.join(x for x in (('changes sign' if p['moved'] else ''), ('turns ' + p['turns']) if p['turns'] else '') if x) + ')') if (p['moved'] or p['turns']) else ''} {'supports' if p['fav_end'] else 'asks for care around'} {p['area']}." for p in slow)
-    lens = now['lens']['path']
-    l = lens[-1] if lens else None
-    dasa = f"Running dasa {' / '.join(x['lord'] for x in lens)}. " + (GT.combo_tone(l) if l else '') if lens else ''
-    if kind == 'year':
-        seq = []
-        for p in planets:
-            if p['planet'] not in ('Saturn', 'Jupiter', 'Rahu', 'Ketu'):
+    if cards:
+        big = [c for c in cards if c['planet'] in SLOW4]
+        small = [c for c in cards if c['planet'] not in SLOW4]
+        if big:
+            parts.append('The slow planets decide the tone: ' + '; '.join(f"{c['title']} on {c['when']}" for c in big) + '.')
+        if small:
+            parts.append('Faster changes: ' + '; '.join(f"{c['title']} ({c['when']})" for c in small) + '.')
+        up = []
+        dn = []
+        for c in cards:
+            if c['kind'] == 'ingress':
+                (up if c['fav'] else dn).append(c)
+        if up:
+            parts.append('Support arrives around ' + '; '.join(f"{c['area']} ({c['planet']} from {c['when']})" for c in up) + '.')
+        if dn:
+            parts.append('Care and focus around ' + '; '.join(f"{c['area']} ({c['planet']} from {c['when']})" for c in dn) + '.')
+    else:
+        parts.append('No planet changes sign or direction this month, so the Planet by planet readings hold throughout.')
+    st = steady_line(S, jd0, jd1, moved)
+    if st:
+        parts.append(st)
+    for c in cards:
+        c.pop('jd')
+    return {'title': title, 'overview': ' '.join(parts), 'cards': cards, 'areas': [], 'conj': []}
+
+
+# ---------------------------------------------------------------- yearly
+def influences(S, jd0, jd1, pts):
+    """Per house from lagna: the slow planets that sit in or look at it, with the time spans."""
+    ASP = {'Jupiter': (5, 7, 9), 'Saturn': (3, 7, 10)}
+    times = [jd0] + sorted({t for t in pts if jd0 < t < jd1}) + [jd1]
+    house = {}
+    for a, b in zip(times, times[1:]):
+        mid = (a + b) / 2
+        for p in SLOW4:
+            o = S.row(mid, p)
+            h = o['house_lagna']
+            ent = [(h, 'in', bool(o['fav']))]
+            for k in ASP.get(p, ()):
+                ent.append(((h + k - 2) % 12 + 1, 'look', p == 'Jupiter'))
+            for hh, kind, fav in ent:
+                L = house.setdefault(hh, [])
+                prev = next((x for x in reversed(L) if x['planet'] == p and x['kind'] == kind), None)
+                if prev and abs(prev['b'] - a) < 0.01:
+                    prev['b'] = b
+                else:
+                    L.append({'planet': p, 'kind': kind, 'fav': fav, 'a': a, 'b': b})
+    return house
+
+
+def span(a, b, jd0, jd1, tz):
+    if a <= jd0 + 0.5 and b >= jd1 - 0.5:
+        return 'all year'
+    if a <= jd0 + 0.5:
+        return f"until {fmt(b, tz)}"
+    if b >= jd1 - 0.5:
+        return f"from {fmt(a, tz)}"
+    return f"{fmt(a, tz)} to {fmt(b, tz)}"
+
+
+def year_view(S, d0, d1, title):
+    tz = S.tz
+    jd0, jd1 = to_jd(d0, tz, 0) + 0.04, to_jd(d1, tz, 0) + 0.04
+    S.pts = []
+    ing = []
+    for p in SLOW4:
+        for e in scan(S, p, jd0, jd1, 4):
+            S.pts.append(e['jd'])
+            if e['kind'] == 'ingress':
+                ing.append(e['jd'])
+    cards = event_cards(S, SLOW4, jd0, jd1, 4)
+    # path of each slow planet through the year
+    seq = []
+    for p in SLOW4:
+        ev = sorted(e['jd'] for e in scan(S, p, jd0, jd1, 4) if e['kind'] == 'ingress')
+        pts = [jd0] + ev + [jd1]
+        path = []
+        for a, b in zip(pts, pts[1:]):
+            o = S.row((a + b) / 2, p)
+            path.append((o, a, b))
+        stn = [c for c in cards if c['planet'] == p and c['kind'] == 'station']
+        if len(path) == 1:
+            o = path[0][0]
+            t = f"{p} stays in {o['sign']} all year, in your {ordn(o['house_lagna'])} house from lagna ({o['area']}) and {ordn(o['house_moon'])} from Moon, which {'supports' if o['fav'] else 'asks for care around'} it."
+            if stn:
+                t += ' ' + ' '.join(f"It turns {'retrograde' if 'retrograde' in c['title'] else 'direct'} on {c['when']}." for c in stn)
+        else:
+            t = f"{p} moves through " + ', then '.join(f"{o['sign']} ({o['area']}, {'supportive' if o['fav'] else 'needs care'}; {span(a, b, jd0, jd1, tz)})" for o, a, b in path) + '.'
+        seq.append(t)
+    # areas where influence changes through the year
+    inf = influences(S, jd0, jd1, ing)
+    areas = []
+    for h, L in inf.items():
+        keys = {(x['planet'], x['kind']) for x in L}
+        changing = any(not (x['a'] <= jd0 + 0.5 and x['b'] >= jd1 - 0.5) for x in L)
+        if not changing:
+            continue
+        bits = []
+        for x in L:
+            who = f"{x['planet']} sits here" if x['kind'] == 'in' else f"{x['planet']} looks at it"
+            tone = ('supportive' if x['fav'] else 'demanding') if x['kind'] == 'in' else ('a helpful gaze' if x['fav'] else 'a restraining gaze')
+            bits.append(f"{who} {span(x['a'], x['b'], jd0, jd1, tz)} ({tone})")
+        sup = [x for x in L if x['fav']]
+        hard = [x for x in L if not x['fav']]
+        end = ''
+        if sup and hard and not all(x['a'] <= jd0 + .5 and x['b'] >= jd1 - .5 for x in L):
+            x = sup[0]
+            end = f" Support and pressure meet here, and the help is most felt {span(x['a'], x['b'], jd0, jd1, tz)}."
+        elif sup and not hard:
+            end = ' The year improves this area as the help arrives.'
+        areas.append({'h': h, 'area': f"{G.HOUSE_AREA[h - 1].capitalize()} ({ordn(h)} house)", 'text': '; '.join(bits) + '.' + end, 'n': len(L)})
+    areas.sort(key=lambda a: (-a['n'], a['h']))
+    areas = areas[:6]
+    # conjunctions of the slow planets with other planets
+    wins = {}
+    t = jd0
+    while t < jd1:
+        sg = signs_at(S, t)
+        for p in SLOW4:
+            for q, si in sg.items():
+                if q == p or q == 'Moon' or (q in SLOW4 and SLOW4.index(q) < SLOW4.index(p)):
+                    continue
+                if si == sg[p]:
+                    w = wins.setdefault((p, q), [])
+                    if w and t - w[-1][1] < 7.5 and w[-1][2] == si:
+                        w[-1][1] = t
+                    else:
+                        w.append([t, t, si])
+        t += 5
+    conj = []
+    for (p, q), ws in wins.items():
+        for a, b, si in ws:
+            tag, gives, use = pair(p, q)
+            if not gives:
                 continue
-            st = lambda x: f"{x['sign']} ({x['area']}, {'supportive' if x['fav'] else 'needs care'})"
-            if len(p['path']) == 1:
-                x = p['path'][0]
-                seq.append(f"{p['planet']} stays in {st(x)} through {d0.year}" + (f" with a retrograde spell during the year" if p['turns'] else '') + '.')
-            else:
-                seq.append(f"{p['planet']} moves through " + ' then '.join(st(x) for x in p['path']) + '.')
-        parts = [' '.join(seq), 'Mars, the Sun, Venus and Mercury cross each sign in turn, and their stretches are listed under each planet below.']
-        changes = [c for c in changes if c['planet'] in ('Saturn', 'Jupiter', 'Rahu', 'Ketu')]
-        backdrop = ''
-    return {'title': title, 'overview': ' '.join(parts), 'backdrop': backdrop, 'dasa': dasa, 'planets': planets,
-            'changes': [{k: v for k, v in c.items() if k != 'jd'} for c in changes]}
+            sl = q in SLOW4
+            if not sl and b - a < 6:
+                continue
+            conj.append({'jd': a, 'slow': sl, 'when': f"{fmt(a, tz)} to {fmt(b, tz)}",
+                         'text': f"{q} with {p} in {SIGNS[si]}{' (' + tag + ')' if tag else ''}: {gives} {use}"})
+    conj.sort(key=lambda c: (not c['slow'], c['jd']))
+    conj = conj[:14]
+    parts = [' '.join(seq)]
+    sc = [c for c in conj if c['slow']]
+    if sc:
+        parts.append('Slow planets also meet this year: ' + ' '.join(f"{c['text']} ({c['when']})" for c in sc))
+    for c in cards:
+        c.pop('jd')
+    for c in conj:
+        c.pop('jd')
+    for a in areas:
+        a.pop('h'); a.pop('n')
+    return {'title': title, 'overview': ' '.join(parts), 'cards': cards, 'areas': areas, 'conj': conj}
 
 
 def build(chart, tz, params, when, kind):
     d = when
     S = Sampler(chart, tz, params)
+    S.pts = []
     if kind == 'month':
         a0 = datetime(d.year, d.month, 1).date()
         a1 = (datetime(d.year, d.month, 28).date() + timedelta(days=4)).replace(day=1)
         b1 = (datetime(a1.year, a1.month, 28).date() + timedelta(days=4)).replace(day=1)
-        spans = [(a0, a1, f"{MONTHS[a0.month - 1]} {a0.year}"), (a1, b1, f"{MONTHS[a1.month - 1]} {a1.year}")]
+        P = [month_view(S, a0, a1, f"{MONTHS[a0.month - 1]} {a0.year}"), month_view(S, a1, b1, f"{MONTHS[a1.month - 1]} {a1.year}")]
     else:
-        spans = [(datetime(d.year, 1, 1).date(), datetime(d.year + 1, 1, 1).date(), str(d.year))]
-    return {'kind': kind, 'periods': [period_view(S, kind, *s) for s in spans], 'today': d.strftime('%Y-%m-%d')}
+        P = [year_view(S, datetime(d.year + i, 1, 1).date(), datetime(d.year + i + 1, 1, 1).date(), str(d.year + i)) for i in (0, 1)]
+    return {'kind': kind, 'periods': P, 'today': d.strftime('%Y-%m-%d')}
