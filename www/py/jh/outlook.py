@@ -107,7 +107,51 @@ def where(o):
     return f"{o['sign']}{r}, your {ordn(o['house_lagna'])} house from lagna ({o['area']}) and {ordn(o['house_moon'])} from Moon"
 
 
+def sides(o):
+    m = next((x['pts'] for x in o['steps'] if x['layer'] == 'From Moon'), 0)
+    return m, G.lagna_support(o['planet'], o['house_lagna'])
+
+
+def tone_of(o):
+    """'up', 'dn', or 'mx' when the lagna and the Moon pull in opposite directions."""
+    m, l = sides(o)
+    if (m > 0 and l < 0) or (m < 0 and l > 0):
+        return 'mx'
+    return 'up' if o['fav'] else 'dn'
+
+
+WORD = {'up': 'supportive', 'dn': 'needs care', 'mx': 'mixed'}
+
+
+def mix_text(o):
+    m, l = sides(o)
+    lag = f"From lagna ({ordn(o['house_lagna'])} house, {o['area']}) it {'helps' if l > 0 else 'strains things'}"
+    moon = f"from Moon ({ordn(o['house_moon'])}) it {'helps' if m > 0 else 'is demanding'}"
+    if m > 0:
+        end = 'The mind copes and recovers well even when circumstances press, so the pressure is workable.'
+    else:
+        end = 'Circumstances favour you but the mind may feel pressed or restless, so rest and perspective help you use the openings.'
+    return f"{lag}, {moon}. {end}"
+
+
 def shift(p, a, b):
+    ka, kb = tone_of(a), tone_of(b)
+    if kb == 'mx':
+        return f"A mixed stretch around {b['area']}. " + mix_text(b)
+    if ka == 'mx' and kb == 'up':
+        return f"The mixed picture clears into support around {b['area']}."
+    if ka == 'mx' and kb == 'dn':
+        return f"The mixed picture tightens: {b['area']} needs care."
+    if ka == 'up' and kb == 'dn':
+        return f"A supportive stretch gives way to a demanding one: the help around {a['area']} fades and {b['area']} needs care."
+    if ka == 'dn' and kb == 'up':
+        return f"This is an improvement: pressure around {a['area']} lifts and {b['area']} gains support."
+    if kb == 'up':
+        return f"The support continues but its focus moves from {a['area']} to {b['area']}."
+    return f"It stays a demanding stretch, but the focus moves from {a['area']} to {b['area']}, so effort goes there now."
+
+
+def _old_shift(p, a, b):
     if a['fav'] and not b['fav']:
         return f"A supportive stretch gives way to a demanding one: the help around {a['area']} fades and {b['area']} needs care."
     if not a['fav'] and b['fav']:
@@ -190,7 +234,7 @@ def event_cards(S, planets, jd0, jd1, step):
                 title = f"{p} enters {after['sign']}"
                 paras = [f"{p} leaves {before['sign']}, where it touched {before['area']} ({ordn(before['house_lagna'])} from lagna, {ordn(before['house_moon'])} from Moon), and enters {where(after)}. {shift(p, before, after)}",
                          f"{after['effect']}."]
-                tone = 'up' if (not before['fav'] and after['fav']) else ('dn' if (before['fav'] and not after['fav']) else '')
+                tone = tone_of(after) if tone_of(before) != tone_of(after) else ''
             else:
                 d = 'retrograde' if e['retro'] else 'direct'
                 title = f"{p} turns {d} in {after['sign']}"
@@ -199,7 +243,7 @@ def event_cards(S, planets, jd0, jd1, step):
             paras += natal_conj(S, p, sign_idx, 'stations over' if e['kind'] == 'station' else 'joins')
             paras += transit_conj(S, p, after['sign'], e['jd'], end, tz)
             cards.append({'jd': e['jd'], 'when': fmt(e['jd'], tz), 'title': title, 'tone': tone, 'planet': p, 'kind': e['kind'], 'paras': paras,
-                          'area': after['area'], 'sign': after['sign'], 'fav': bool(after['fav'])})
+                          'area': after['area'], 'sign': after['sign'], 'fav': bool(after['fav']), 'k': tone_of(after)})
     # Rahu and Ketu change together: fold the Ketu side into the Rahu card
     rahu = next((c for c in cards if c['planet'] == 'Rahu' and c['kind'] == 'ingress'), None)
     ketu = next((c for c in cards if c['planet'] == 'Ketu' and c['kind'] == 'ingress'), None)
@@ -219,7 +263,7 @@ def steady_line(S, jd0, jd1, moved):
         if p in moved:
             continue
         o = S.row(jd0 + 0.5, p)
-        parts.append(f"{p} stays in {o['sign']} ({o['area']}, {'supportive' if o['fav'] else 'needs care'})")
+        parts.append(f"{p} stays in {o['sign']} ({o['area']}, {WORD[tone_of(o)]})")
     return ('Steady backdrop: ' + '; '.join(parts) + '.') if parts else ''
 
 
@@ -239,13 +283,14 @@ def month_view(S, d0, d1, title):
             parts.append('The slow planets decide the tone: ' + '; '.join(f"{c['title']} on {c['when']}" for c in big) + '.')
         if small:
             parts.append('Faster changes: ' + '; '.join(f"{c['title']} ({c['when']})" for c in small) + '.')
-        up = []
-        dn = []
+        up, dn, mx = [], [], []
         for c in cards:
             if c['kind'] == 'ingress':
-                (up if c['fav'] else dn).append(c)
+                {'up': up, 'dn': dn, 'mx': mx}[c['k']].append(c)
         if up:
             parts.append('Support arrives around ' + '; '.join(f"{c['area']} ({c['planet']} from {c['when']})" for c in up) + '.')
+        if mx:
+            parts.append('Mixed, with lagna and Moon pulling different ways, around ' + '; '.join(f"{c['area']} ({c['planet']} from {c['when']})" for c in mx) + '.')
         if dn:
             parts.append('Care and focus around ' + '; '.join(f"{c['area']} ({c['planet']} from {c['when']})" for c in dn) + '.')
     else:
@@ -269,9 +314,9 @@ def influences(S, jd0, jd1, pts):
         for p in SLOW4:
             o = S.row(mid, p)
             h = o['house_lagna']
-            ent = [(h, 'in', bool(o['fav']))]
+            ent = [(h, 'in', tone_of(o))]
             for k in ASP.get(p, ()):
-                ent.append(((h + k - 2) % 12 + 1, 'look', p == 'Jupiter'))
+                ent.append(((h + k - 2) % 12 + 1, 'look', 'up' if p == 'Jupiter' else 'dn'))
             for hh, kind, fav in ent:
                 L = house.setdefault(hh, [])
                 prev = next((x for x in reversed(L) if x['planet'] == p and x['kind'] == kind), None)
@@ -315,11 +360,11 @@ def year_view(S, d0, d1, title):
         stn = [c for c in cards if c['planet'] == p and c['kind'] == 'station']
         if len(path) == 1:
             o = path[0][0]
-            t = f"{p} stays in {o['sign']} all year, in your {ordn(o['house_lagna'])} house from lagna ({o['area']}) and {ordn(o['house_moon'])} from Moon, which {'supports' if o['fav'] else 'asks for care around'} it."
+            t = f"{p} stays in {o['sign']} all year, in your {ordn(o['house_lagna'])} house from lagna ({o['area']}) and {ordn(o['house_moon'])} from Moon, which {'supports it' if tone_of(o) == 'up' else 'gives a mixed result there' if tone_of(o) == 'mx' else 'asks for care around it'}."
             if stn:
                 t += ' ' + ' '.join(f"It turns {'retrograde' if 'retrograde' in c['title'] else 'direct'} on {c['when']}." for c in stn)
         else:
-            t = f"{p} moves through " + ', then '.join(f"{o['sign']} ({o['area']}, {'supportive' if o['fav'] else 'needs care'}; {span(a, b, jd0, jd1, tz)})" for o, a, b in path) + '.'
+            t = f"{p} moves through " + ', then '.join(f"{o['sign']} ({o['area']}, {WORD[tone_of(o)]}; {span(a, b, jd0, jd1, tz)})" for o, a, b in path) + '.'
         seq.append(t)
     # areas where influence changes through the year
     inf = influences(S, jd0, jd1, ing)
@@ -332,10 +377,10 @@ def year_view(S, d0, d1, title):
         bits = []
         for x in L:
             who = f"{x['planet']} sits here" if x['kind'] == 'in' else f"{x['planet']} looks at it"
-            tone = ('supportive' if x['fav'] else 'demanding') if x['kind'] == 'in' else ('a helpful gaze' if x['fav'] else 'a restraining gaze')
+            tone = {'up': 'supportive', 'dn': 'demanding', 'mx': 'mixed'}[x['fav']] if x['kind'] == 'in' else ('a helpful gaze' if x['fav'] == 'up' else 'a restraining gaze')
             bits.append(f"{who} {span(x['a'], x['b'], jd0, jd1, tz)} ({tone})")
-        sup = [x for x in L if x['fav']]
-        hard = [x for x in L if not x['fav']]
+        sup = [x for x in L if x['fav'] == 'up']
+        hard = [x for x in L if x['fav'] == 'dn']
         end = ''
         if sup and hard and not all(x['a'] <= jd0 + .5 and x['b'] >= jd1 - .5 for x in L):
             x = sup[0]
