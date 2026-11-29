@@ -22,8 +22,8 @@ class _Lazy:
         return getattr(importlib.import_module('jh.' + self._n), a)
 
 
-strength, dasa, transit, kp, tajaka, prasna, movetools, muhurta, market, cal, gochara, world = (
-    _Lazy(n) for n in ('strength', 'dasa', 'transit', 'kp', 'tajaka', 'prasna', 'movetools', 'muhurta', 'market', 'cal', 'gochara', 'world'))
+strength, dasa, transit, kp, tajaka, prasna, movetools, muhurta, market, cal, gochara, world, outlook = (
+    _Lazy(n) for n in ('strength', 'dasa', 'transit', 'kp', 'tajaka', 'prasna', 'movetools', 'muhurta', 'market', 'cal', 'gochara', 'world', 'outlook'))
 _PRELOAD = ['cal', 'muhurta', 'market', 'tajaka', 'kp', 'prasna', 'strength', 'dasa', 'transit', 'gochara', 'world', 'movetools']
 
 
@@ -700,6 +700,18 @@ def api_gochara_view():
 
 
 # ---------------------------------------------------------------- world outlook (mundane)
+@route('/api/gochara/outlook')
+def api_gochara_outlook():
+    try:
+        d = request.get_json()
+        c = get_chart(d)
+        tz = d.get('tz') or c['meta']['input'].get('tz')
+        _, dt = _now_jd(tz, d.get('when'))
+        return jsonify(outlook.build(c, tz, d.get('params'), dt.date(), 'year' if d.get('kind') == 'year' else 'month'))
+    except Exception as e:
+        return err(e)
+
+
 @route('/api/world/view')
 def api_world_view():
     try:

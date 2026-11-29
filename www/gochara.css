@@ -95,3 +95,27 @@
 
 .gc-disc{margin:.35rem 0 .5rem;padding:.45rem .6rem;border-left:3px solid currentColor;border-radius:4px;font-size:.78rem;line-height:1.4;opacity:.85;background:rgba(127,127,127,.08)}
 .gc-n.with{background:rgba(120,140,200,.25)}
+
+/* Outlook */
+.gc-ol{margin-top:14px}
+.ol-seg{display:flex;gap:6px;margin:8px 0}
+.ol-b{flex:1;border:1px solid var(--bd,#3a3a4a);background:transparent;color:inherit;border-radius:10px;padding:8px 6px;font:inherit;font-size:13px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.ol-b small{font-size:11px;opacity:.7}
+.ol-b.on{background:rgba(212,160,23,.18);border-color:#d4a017}
+.ol-ov{margin:10px 0}
+.ol-ov p{margin:6px 0;line-height:1.5}
+.ol-tone{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(212,160,23,.18);border:1px solid #d4a017}
+.ol-d.up>summary em,.ol-d.dn>summary em{font-style:normal;font-size:11px;opacity:.75;margin-left:8px}
+.ol-d.up{border-left:3px solid #3fa66b}.ol-d.dn{border-left:3px solid #c9803a}
+.ol-use{font-size:13px;opacity:.9}
+.ol-evs{list-style:none;margin:6px 0;padding:0}
+.ol-ev{padding:7px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:13px}
+.ol-ev b{margin-right:6px}.ol-ev small{display:block;opacity:.75;margin-top:2px;line-height:1.4}
+.ol-ev:not(.big){opacity:.78}.ol-ev.past{opacity:.6}
+.ol-mon{display:grid;gap:6px}
+.ol-m{border:1px solid rgba(128,128,128,.25);border-radius:10px;padding:8px 10px;font-size:13px}
+.ol-m em{font-style:normal;font-size:11px;opacity:.75;margin-left:8px}.ol-m small{display:block;opacity:.8;margin-top:3px;line-height:1.4}
+.ol-ch{padding:6px 0;font-size:13px}.ol-ch small{display:block;opacity:.75}.ol-ch em{font-style:normal;opacity:.7}
+.ol-ch.up b{color:#3fa66b}.ol-ch.dn b{color:#c9803a}
+.ol-head{font-size:13px;line-height:1.5}
+.ol-fl{font-size:13px;line-height:1.45}
