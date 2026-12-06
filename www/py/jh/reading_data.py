@@ -517,6 +517,20 @@ NAKS = {
 "yoni": "Elephant"
 }
 }
+SIGNFLAV = {
+"Aries": "direct and pioneering with quick initiative",
+"Taurus": "steady and sensual with a need for security",
+"Gemini": "curious and communicative with a versatile mind",
+"Cancer": "protective and emotional with a strong sense of home",
+"Leo": "warm and proud with a need for recognition",
+"Virgo": "analytical and practical with a service instinct",
+"Libra": "balanced and diplomatic with a relationship focus",
+"Scorpio": "intense and private with a probing depth",
+"Sagittarius": "optimistic and philosophical with a wish to expand",
+"Capricorn": "disciplined and ambitious with patience for the long road",
+"Aquarius": "systems-minded and detached with a future-facing outlook",
+"Pisces": "imaginative and compassionate with porous boundaries"
+}
 RULES = [
 {
 "id": "PH-MOON-3",
