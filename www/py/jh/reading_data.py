@@ -25846,5 +25846,174 @@ RULES = [
 "tier": "tradition",
 "src": "Nakshatra lord (star lord) principle, tradition (source to add)",
 "status": "draft"
+},
+{
+"id": "FOR-12L-STRONG-KENDRA",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+17
+],
+"cond": "dignity(lord(12)) in ('own','exalted') and house(lord(12)) in (1,4,7,10)",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 12th lord, {lord:12}, is strong in a kendra: foreign and distant links are an asset. Career, home or reputation can be built abroad, in other cultures, or through remote and cross-border work.",
+"tier": "classical-general",
+"src": "12th lord principle, BPHS (chapter to confirm)",
+"status": "draft"
+},
+{
+"id": "FOR-12L-10",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13
+],
+"cond": "house(lord(12)) == 10 and dignity(lord(12)) not in ('own','exalted')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord, {lord:12}, is in the 10th: career is linked to foreign, distant or remote settings, with effort and expense attached.",
+"tier": "classical-general",
+"src": "12th lord principle, BPHS (chapter to confirm)",
+"status": "draft"
+},
+{
+"id": "FOR-12L-9",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+5
+],
+"cond": "house(lord(12)) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord is in the 9th: fortune and learning connect with foreign places, long journeys and other cultures.",
+"tier": "classical-general",
+"src": "12th lord principle, BPHS (chapter to confirm)",
+"status": "draft"
+},
+{
+"id": "FOR-9L-12",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+5
+],
+"cond": "house(lord(9)) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 9th lord is in the 12th: fortune is found away from the place of birth, though it comes with expense, distance and some solitude.",
+"tier": "classical-general",
+"src": "9th lord principle, BPHS (chapter to confirm)",
+"status": "draft"
+},
+{
+"id": "FOR-4L-12",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+17
+],
+"cond": "house(lord(4)) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 4th lord, {lord:4}, is in the 12th: home is likely to be made away from where you began. Settling in a foreign or distant place suits the chart, and roots are lived privately.",
+"tier": "classical-general",
+"src": "4th lord principle, BPHS (chapter to confirm)",
+"status": "draft"
+},
+{
+"id": "FOR-RAHU-11",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+8,
+7
+],
+"cond": "house('Rahu') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 11th: foreign, cross-border and unconventional networks bring gains. Friends and contacts from other cultures or fields matter, and trust needs care.",
+"tier": "classical-general",
+"src": "Rahu in houses, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "FOR-RAHU-9",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13
+],
+"cond": "house('Rahu') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 9th: a strong pull towards foreign places, other cultures and long journeys, with beliefs and mentors that come from outside the family tradition.",
+"tier": "classical-general",
+"src": "Rahu in houses, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "FOR-RAHU-12",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13
+],
+"cond": "house('Rahu') == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 12th: a strong pull towards foreign residence and distant settings, with restlessness, expense and a private inner life.",
+"tier": "classical-general",
+"src": "Rahu in houses, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "FOR-12-PLANETS",
+"chart": "D1",
+"sec": [
+11,
+9,
+12,
+13,
+1
+],
+"cond": "count_in(12) >= 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Three or more planets in the 12th: a strong emphasis on foreign residence, solitude and private life, with energy often spent at a distance.",
+"tier": "classical-general",
+"src": "12th house emphasis, tradition (source to add)",
+"status": "draft"
 }
 ]

@@ -9,7 +9,7 @@ D.HOUSES = {int(k): v for k, v in D.HOUSES.items()}
 
 FUNCS = {'sign', 'house', 'house_moon', 'lagna', 'lord', 'owns', 'dignity', 'vargottama', 'combust', 'retro', 'conj', 'aspects',
          'kendra_from', 'nb_kendra', 'pair_rel', 'dispositor', 'dasa_lord', 'antar_lord', 'aspects_pl', 'house_from', 'planets_in',
-         'orb', 'hsign', 'owned', 'nak', 'nak_lord', 'pada', 'lagna_nak', 'gana', 'yoni'}
+         'orb', 'hsign', 'owned', 'nak', 'nak_lord', 'pada', 'lagna_nak', 'gana', 'yoni', 'count_in'}
 _OK = (ast.Expression, ast.BoolOp, ast.And, ast.Or, ast.UnaryOp, ast.Not, ast.Compare, ast.Eq, ast.NotEq, ast.Lt, ast.LtE, ast.Gt, ast.GtE,
        ast.In, ast.NotIn, ast.Call, ast.Name, ast.Load, ast.Constant, ast.Tuple, ast.List, ast.USub, ast.BinOp, ast.Add, ast.Sub)
 _CODE = {}
@@ -96,7 +96,7 @@ def env_for(chart, jd=None):
         kendra_from=lambda p, q, ch='D1': (cs(p, ch) - cs(q, ch)) % 12 in (0, 3, 6, 9), nb_kendra=nb_kendra,
         pair_rel=lambda: (asc9 - asc1) % 12 + 1, dispositor=lambda p, ch='D1': LORD[cs(p, ch)],
         dasa_lord=lambda: path[0]['lord'] if path else '', antar_lord=lambda: path[1]['lord'] if len(path) > 1 else '',
-        aspects_pl=aspects_pl, planets_in=planets_in, house_from=lambda p, q, ch='D1': (cs(p, ch) - cs(q, ch)) % 12 + 1)
+        aspects_pl=aspects_pl, planets_in=planets_in, count_in=lambda h, ch='D1': len(planets_in(h, ch)), house_from=lambda p, q, ch='D1': (cs(p, ch) - cs(q, ch)) % 12 + 1)
 
 
 def _dig_label(p, s):
@@ -260,6 +260,12 @@ def _nature(own):
     return 'mixed'
 
 
+def _owns_txt(o):
+    if not o:
+        return ' and owns no house (a node, so it acts through its sign lord)'
+    return ' and owns the ' + ' and '.join(_o(x) for x in o) + (' houses' if len(o) > 1 else ' house')
+
+
 def _profile(chart, d9, env, p):
     pm = chart['pmap']
     lag = chart['asc']['sign']
@@ -286,9 +292,47 @@ def _profile(chart, d9, env, p):
     areas = list(dict.fromkeys(areas))
     return {'lord': p, 'owns': own, 'house': h, 'sign': SIGNS[s1], 'condition': ', '.join(cond) or 'no special dignity',
             'links_rasi': lk(w1, a1), 'navamsa': f"{SIGNS[s9]}, {_o((s9 - d9['asc']) % 12 + 1)} house" + (f", {_dig_label(p, s9)}" if _dig_label(p, s9) else ''),
-            'links_navamsa': lk(w9, a9), 'vargottama': s1 == s9, 'nature': nat, 'nature_text': (f"{p} acts through its sign lord {disp}, which is " if node else f"{p} is ") + NATURE[nat],
-            'areas': areas, 'route': f"{pm[p]['nak']} nakshatra, pada {pm[p]['pada']}, ruled by {sl}" + (' (its own star: results arrive directly)' if sl == p else f", which stands in the {_o(slh)} house and owns the {', '.join(_o(x) for x in [y for y in range(1, 13) if LORD[(lag + y - 1) % 12] == sl]) or 'no'} house{'s' if len([y for y in range(1, 13) if LORD[(lag + y - 1) % 12] == sl]) != 1 else ''}"),
+            'links_navamsa': lk(w9, a9), 'vargottama': s1 == s9, 'nature': nat, 'nature_text': _nature_text(p, node, disp, nat, base, s1, h, own),
+            'areas': areas, 'route': f"{pm[p]['nak']} nakshatra, pada {pm[p]['pada']}, ruled by {sl}" + (' (its own star: results arrive directly)' if sl == p else f", which stands in the {_o(slh)} house" + (_owns_txt([y for y in range(1, 13) if LORD[(lag + y - 1) % 12] == sl])) + ('; the delivery tends to run through foreign, distant or behind-the-scenes channels' if slh == 12 else '')),
             'sign_i': s1}
+
+
+_HKIND = {1: 'the lagna', 2: 'a wealth house', 3: 'an upachaya house', 4: 'a kendra', 5: 'a trikona', 6: 'a dusthana', 7: 'a kendra', 8: 'a dusthana', 9: 'a trikona', 10: 'a kendra', 11: 'an upachaya and gains house', 12: 'a dusthana'}
+
+
+def _own_desc(hs):
+    bits = [f"the {_o(x)} ({_HKIND[x]})" for x in hs]
+    return 'it owns ' + (bits[0] if len(bits) == 1 else ' and '.join(bits)) if bits else ''
+
+
+def _strength(p, s1, s9):
+    """Strong, weak or neither, from dignity in the Rasi and Navamsa. Returns (kind, phrase)."""
+    d1, d9 = _dig_label(p, s1), _dig_label(p, s9)
+    parts = []
+    if d1:
+        parts.append(f"{d1} in the Rasi")
+    if d9 and d9 != d1:
+        parts.append(f"{d9} in the Navamsa")
+    if s1 == s9:
+        parts.append('vargottama')
+    ph = ', '.join(parts)
+    strong = d1 in ('exalted', 'own sign') or d9 == 'exalted' or (s1 == s9 and d1 != 'debilitated')
+    weak = (d1 == 'debilitated' and d9 != 'exalted' and s1 != s9) or (d9 == 'debilitated' and d1 not in ('exalted', 'own sign'))
+    if d1 == 'debilitated' and d9 == 'exalted':
+        return 'mixed', ph
+    return ('strong' if strong and not weak else 'weak' if weak else ''), ph
+
+
+_NADJ = {'yogakaraka': ('a yogakaraka', 'its periods tend to lift status and opportunity'), 'benefic': ('a functional benefic', 'its periods tend to be supportive'),
+         'challenging': ('a functionally demanding planet', 'its periods ask for effort and care'), 'mixed': ('a mixed-nature planet', 'its results depend on its placement and condition')}
+
+
+def _nature_text(p, node, disp, nat, base, s1, h, own):
+    adj, tail = _NADJ[nat]
+    lead = f"{p} acts through its sign lord {disp}, which is " if node else f"{p} is "
+    ho = base if node else own
+    d = _own_desc(ho)
+    return f"{lead}{adj} for this lagna" + (f": {d}, so {tail}" if d else f", so {tail}")
 
 
 def _relation(pm, a, b):
@@ -326,10 +370,10 @@ def _surfacing(hits, env, lords, limit=5, must=None):
         if k and (must is None or must in inv):
             rows.append((-k, -r['w'], 0 if r['tier'] == 'user-notes' else 1, r['id'], r))
     rows.sort(key=lambda x: x[:4])
-    out = {'supportive': [], 'testing': [], 'mixed': []}
-    cnt = {'supportive': 0, 'testing': 0, 'mixed': 0}
+    out = {'supportive': [], 'testing': [], 'mixed': [], 'foreign': []}
+    cnt = {'supportive': 0, 'testing': 0, 'mixed': 0, 'foreign': 0}
     for _, _, _, _, r in rows:
-        g = {'+': 'supportive', '-': 'testing', '~': 'mixed'}[r['tone']]
+        g = 'foreign' if r['id'].startswith('FOR-') else {'+': 'supportive', '-': 'testing', '~': 'mixed'}[r['tone']]
         cnt[g] += 1
         if len(out[g]) < limit:
             out[g].append({'id': r['id'], 'chart': r['chart'], 'text': _fill(r['text'], env), 'tier': r['tier'], 'src': r['src'], 'status': r['status']})
@@ -373,8 +417,24 @@ def _period(chart, d9, env, hits, jd, off, lord, start, end, level, parent=None,
            'areas': prof['areas'], 'route': prof['route'], 'condition': prof['condition'], 'nature': prof['nature_text'],
            'rasi': f"{prof['sign']}, {_o(prof['house'])} house", 'rasi_links': prof['links_rasi'], 'navamsa': prof['navamsa'], 'navamsa_links': prof['links_navamsa'],
            'vargottama': prof['vargottama'], 'surfacing': sup, 'counts': cnt}
+    kind, ph = _strength(lord, pm[lord]['sign'], d9['planets'][lord])
+    if kind == 'strong' and prof['nature'] == 'mixed':
+        row['nature'] += f", and here it is strong ({ph}), which supports its delivery"
+    elif kind == 'weak' and prof['nature'] == 'mixed':
+        row['nature'] += f", and here it is weak ({ph}), which weakens its delivery"
     if parent:
         row['tone'], row['tone_text'] = _relation(pm, parent, lord)
+        tn = row['tone']
+        if kind == 'strong':
+            row['tone_label'] = {'Demanding': f"Demanding, but strongly delivered ({ph}): the effort and expense tend to pay off.",
+                                 'Mixed': f"Mixed, leaning positive: {lord} is strong ({ph}).",
+                                 'Supportive': f"Supportive and strongly placed ({ph})."}[tn]
+        elif kind == 'weak':
+            row['tone_label'] = {'Demanding': f"Demanding, and {lord} is weakly placed ({ph}): extra care is needed.",
+                                 'Mixed': f"Mixed, leaning demanding: {lord} is weakly placed ({ph}).",
+                                 'Supportive': f"Supportive, but {lord} is weakly placed ({ph}): help comes with effort or delay."}[tn]
+        elif kind == 'mixed':
+            row['tone_label'] = f"{tn}; {lord} is weak in the Rasi but exalted in the Navamsa ({ph}): results improve with time."
     return row
 
 

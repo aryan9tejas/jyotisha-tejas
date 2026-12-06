@@ -36,9 +36,9 @@ const Rd = (() => {
     const kvs = [['Areas activated', x.areas.join('; ')], ['Delivery route', x.route], ['Condition (Rasi)', `${x.rasi}; ${x.condition}; ${x.rasi_links}`],
       ['Navamsa', `${x.navamsa}${x.vargottama ? ', vargottama' : ''}; ${x.navamsa_links}`], ['Nature for this lagna', x.nature]];
     const s = x.surfacing, c = x.counts;
-    return (x.tone_text ? `<p class="rd-pt"><b>${esc(x.tone)}.</b> ${esc(x.tone_text)}</p>` : '') + kv(kvs)
+    return (x.tone_text ? `<p class="rd-pt"><b>${esc(x.tone_label || x.tone + '.')}</b> ${esc(x.tone_text)}</p>` : '') + kv(kvs)
       + `<h5 class="rd-g nt">Natal indications surfacing</h5>`
-      + sgroup('Supportive', s.supportive, c.supportive, 'st') + sgroup('Testing', s.testing, c.testing, 'gr') + sgroup('Mixed or conditional', s.mixed, c.mixed, 'mx')
+      + sgroup('Supportive', s.supportive, c.supportive, 'st') + sgroup('Testing', s.testing, c.testing, 'gr') + sgroup('Mixed or conditional', s.mixed, c.mixed, 'mx') + sgroup('Foreign and distance links', s.foreign || [], c.foreign || 0, 'fr')
       + (x.guidance ? `<p class="note"><b>Practical guidance:</b> ${esc(x.guidance)}</p>` : '');
   }
   function nowHTML(n) {
@@ -47,7 +47,7 @@ const Rd = (() => {
     const ad = (md.antardasas || [])[0];
     return `<h5 class="rd-g tm">Running now: ${esc(md.lord)} mahadasa${ad ? ' / ' + esc(ad.lord) + ' antardasa ' + tpill(ad.tone) : ''}</h5>`
       + `<p class="rd-pt">Areas activated: ${esc(md.areas.join('; '))}.${ad ? ' Sub-period: ' + esc(ad.areas.join('; ')) + '.' : ''}</p>`
-      + (ad ? `<p class="rd-pt">${esc(ad.tone_text)}</p>` : '')
+      + (ad ? `<p class="rd-pt">${ad.tone_label ? '<b>' + esc(ad.tone_label) + '</b> ' : ''}${esc(ad.tone_text)}</p>` : '')
       + `<p class="note">The <a href="#" class="rd-godasa">Dasa reading</a> tab shows every antardasa, the natal indications that surface in each, and the transit triggers.</p>`;
   }
   function timingHTML(t) {

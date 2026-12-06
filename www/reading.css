@@ -16,7 +16,7 @@ details.rd-sec[open]>summary::before{content:"\25BE"}
 .rd-q{font-style:italic;color:var(--mut);margin:4px 0}
 .rd-pt{margin:4px 0 6px}
 .rd-g{margin:12px 0 4px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
-.rd-g.st{color:var(--good)}.rd-g.gr{color:#b9651a}.rd-g.mx{color:#8a6d00}.rd-g.tm{color:var(--acc)}
+.rd-g.st{color:var(--good)}.rd-g.gr{color:#b9651a}.rd-g.mx{color:#8a6d00}.rd-g.fr{color:#2a6f9e}.rd-g.tm{color:var(--acc)}
 .rd-ul{margin:2px 0 0;padding-left:18px}.rd-ul li{margin:4px 0}
 .rd-b{display:inline-block;font-size:10px;padding:0 6px;border-radius:8px;margin-right:4px;vertical-align:1px;background:var(--sec-bg);color:var(--acc);border:1px solid var(--sec-line)}
 .rd-b.D9{background:rgba(20,150,170,.15)}.rd-b.BOTH{background:rgba(226,181,58,.2)}
