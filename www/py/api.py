@@ -22,8 +22,8 @@ class _Lazy:
         return getattr(importlib.import_module('jh.' + self._n), a)
 
 
-strength, dasa, transit, kp, tajaka, prasna, movetools, muhurta, market, cal, gochara, world, outlook = (
-    _Lazy(n) for n in ('strength', 'dasa', 'transit', 'kp', 'tajaka', 'prasna', 'movetools', 'muhurta', 'market', 'cal', 'gochara', 'world', 'outlook'))
+strength, dasa, transit, kp, tajaka, prasna, movetools, muhurta, market, cal, gochara, world, outlook, reading = (
+    _Lazy(n) for n in ('strength', 'dasa', 'transit', 'kp', 'tajaka', 'prasna', 'movetools', 'muhurta', 'market', 'cal', 'gochara', 'world', 'outlook', 'reading'))
 _PRELOAD = ['cal', 'muhurta', 'market', 'tajaka', 'kp', 'prasna', 'strength', 'dasa', 'transit', 'gochara', 'world', 'movetools']
 
 
@@ -708,6 +708,18 @@ def api_gochara_outlook():
         tz = d.get('tz') or c['meta']['input'].get('tz')
         _, dt = _now_jd(tz, d.get('when'))
         return jsonify(outlook.build(c, tz, d.get('params'), dt.date(), 'year' if d.get('kind') == 'year' else 'month'))
+    except Exception as e:
+        return err(e)
+
+
+@route('/api/reading')
+def api_reading():
+    try:
+        d = request.get_json()
+        c = get_chart(d)
+        tz = d.get('tz') or c['meta']['input'].get('tz')
+        jd, dt = _now_jd(tz, d.get('when'))
+        return jsonify(reading.build(c, jd, tz, dt.strftime('%Y-%m-%d')))
     except Exception as e:
         return err(e)
 

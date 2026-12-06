@@ -305,6 +305,7 @@ const TABS = [
   {id: 'charts', title: 'Charts', load: loadCharts},
   {id: 'lagnas', title: 'Lagnas & Arudhas', load: loadLagnas},
   {id: 'strength', title: 'Strengths', load: loadStrength},
+  {id: 'reading', title: 'Life reading', load: p => Rd.load(p), lazy: true},
   {id: 'panchanga', title: 'Panchanga', load: loadPanchanga, lazy: true},
   {id: 'dasa', title: 'Vimsottari Dasa', load: loadDasa, lazy: true},
   {id: 'transit', title: 'Transits', load: loadTransit, lazy: true},
