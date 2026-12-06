@@ -23,3 +23,8 @@ details.rd-sec[open]>summary::before{content:"\25BE"}
 .rd-id{font-size:10px;opacity:.6;margin-left:4px}
 details.rd-more{margin:8px 0}details.rd-more>summary{cursor:pointer;color:var(--acc);font-size:12.5px}
 .rd-cur{margin:2px 0 6px}
+
+.rd-dt{font-size:12px;color:var(--mute,#888);font-weight:400;margin-left:4px}
+.rd-cnt{font-size:11px;font-weight:400;color:var(--mute,#888)}
+.rd-ad{margin:6px 0 6px 8px}
+.rd-pr{margin:2px 0 6px;font-size:13px}.rd-g.rs,.rd-g.nv,.rd-g.cb{text-transform:uppercase;letter-spacing:.04em}.rd-lab{list-style:none;padding-left:4px}.rd-lab li{margin:2px 0}

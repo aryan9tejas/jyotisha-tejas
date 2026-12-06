@@ -724,6 +724,18 @@ def api_reading():
         return err(e)
 
 
+@route('/api/dasa_reading')
+def api_dasa_reading():
+    try:
+        d = request.get_json()
+        c = get_chart(d)
+        tz = d.get('tz') or c['meta']['input'].get('tz')
+        jd, dt = _now_jd(tz, d.get('when'))
+        return jsonify(reading.dasa_reading(c, jd, tz, dt.strftime('%Y-%m-%d')))
+    except Exception as e:
+        return err(e)
+
+
 @route('/api/world/view')
 def api_world_view():
     try:

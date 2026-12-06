@@ -38,6 +38,7 @@ SECTIONS = [
 "title": "Sexuality, sensuality and intimacy",
 "q": "How does this person experience desire, pleasure, intimacy and attachment?",
 "houses": [
+2,
 5,
 7,
 8,
@@ -249,6 +250,71 @@ SECTIONS = [
 "Jupiter",
 "Ketu"
 ]
+},
+{
+"id": 16,
+"title": "Communication and speech",
+"q": "How does this person speak, write, persuade and listen?",
+"houses": [
+2,
+3,
+5
+],
+"planets": [
+"Mercury",
+"Venus",
+"Jupiter"
+]
+},
+{
+"id": 17,
+"title": "Family, home and emotional roots",
+"q": "What do home, parents, siblings and children mean to this person, and where do they find emotional security?",
+"houses": [
+4,
+9,
+5,
+3,
+2
+],
+"planets": [
+"Moon",
+"Sun",
+"Jupiter"
+]
+},
+{
+"id": 18,
+"title": "Marriage and life partner",
+"q": "What is the partner and the marriage likely to be like, and how does this person show up in a lifelong partnership?",
+"houses": [
+7,
+2,
+8,
+12
+],
+"planets": [
+"Venus",
+"Jupiter",
+"Mars"
+]
+},
+{
+"id": 19,
+"title": "Health, vitality and stress response",
+"q": "How does this person hold energy, recover, and respond to stress, and what care helps most?",
+"houses": [
+1,
+6,
+8,
+12
+],
+"planets": [
+"Sun",
+"Moon",
+"Saturn",
+"Mars"
+]
 }
 ]
 HOUSES = {
@@ -276,6 +342,181 @@ DASA_THEMES = {
 "Ketu": "detachment, research, closure",
 "Venus": "relationships, comfort, finances"
 }
+DASA_GUIDE = {
+"Sun": "Step into visible responsibility, protect your health, and share credit so authority stays collaborative.",
+"Moon": "Protect sleep and routine, nurture close relationships, and make big decisions after the mood settles.",
+"Mars": "Channel energy into planned projects and exercise, and pause before confrontations or risky moves.",
+"Rahu": "Pursue new directions with verification and clear boundaries, and avoid shortcuts or inflated promises.",
+"Jupiter": "Study, teach and seek good counsel, expand steadily, and keep commitments realistic.",
+"Saturn": "Build slowly with routine and patience, take responsibility early, and rest before fatigue builds.",
+"Mercury": "Learn, write and negotiate, keep records tidy, and limit multitasking and over-thinking.",
+"Ketu": "Simplify, finish old business, and make room for study and practice instead of forcing new ventures.",
+"Venus": "Invest in relationships and craft, enjoy comfort in moderation, and keep spending and commitments honest."
+}
+NAKS = {
+"Ashwini": {
+"lord": "Ketu",
+"deity": "Ashwini Kumaras",
+"gana": "Deva",
+"yoni": "Horse"
+},
+"Bharani": {
+"lord": "Venus",
+"deity": "Yama",
+"gana": "Manushya",
+"yoni": "Elephant"
+},
+"Krittika": {
+"lord": "Sun",
+"deity": "Agni",
+"gana": "Rakshasa",
+"yoni": "Sheep"
+},
+"Rohini": {
+"lord": "Moon",
+"deity": "Brahma",
+"gana": "Manushya",
+"yoni": "Serpent"
+},
+"Mrigashira": {
+"lord": "Mars",
+"deity": "Soma",
+"gana": "Deva",
+"yoni": "Serpent"
+},
+"Ardra": {
+"lord": "Rahu",
+"deity": "Rudra",
+"gana": "Manushya",
+"yoni": "Dog"
+},
+"Punarvasu": {
+"lord": "Jupiter",
+"deity": "Aditi",
+"gana": "Deva",
+"yoni": "Cat"
+},
+"Pushya": {
+"lord": "Saturn",
+"deity": "Brihaspati",
+"gana": "Deva",
+"yoni": "Sheep"
+},
+"Ashlesha": {
+"lord": "Mercury",
+"deity": "Nagas",
+"gana": "Rakshasa",
+"yoni": "Cat"
+},
+"Magha": {
+"lord": "Ketu",
+"deity": "Pitris",
+"gana": "Rakshasa",
+"yoni": "Rat"
+},
+"Purva Phalguni": {
+"lord": "Venus",
+"deity": "Bhaga",
+"gana": "Manushya",
+"yoni": "Rat"
+},
+"Uttara Phalguni": {
+"lord": "Sun",
+"deity": "Aryaman",
+"gana": "Manushya",
+"yoni": "Cow"
+},
+"Hasta": {
+"lord": "Moon",
+"deity": "Savitar",
+"gana": "Deva",
+"yoni": "Buffalo"
+},
+"Chitra": {
+"lord": "Mars",
+"deity": "Tvashta",
+"gana": "Rakshasa",
+"yoni": "Tiger"
+},
+"Swati": {
+"lord": "Rahu",
+"deity": "Vayu",
+"gana": "Deva",
+"yoni": "Buffalo"
+},
+"Vishakha": {
+"lord": "Jupiter",
+"deity": "Indra and Agni",
+"gana": "Rakshasa",
+"yoni": "Tiger"
+},
+"Anuradha": {
+"lord": "Saturn",
+"deity": "Mitra",
+"gana": "Deva",
+"yoni": "Deer"
+},
+"Jyeshtha": {
+"lord": "Mercury",
+"deity": "Indra",
+"gana": "Rakshasa",
+"yoni": "Deer"
+},
+"Mula": {
+"lord": "Ketu",
+"deity": "Nirriti",
+"gana": "Rakshasa",
+"yoni": "Dog"
+},
+"Purva Ashadha": {
+"lord": "Venus",
+"deity": "Apas",
+"gana": "Manushya",
+"yoni": "Monkey"
+},
+"Uttara Ashadha": {
+"lord": "Sun",
+"deity": "Vishvadevas",
+"gana": "Manushya",
+"yoni": "Mongoose"
+},
+"Shravana": {
+"lord": "Moon",
+"deity": "Vishnu",
+"gana": "Deva",
+"yoni": "Monkey"
+},
+"Dhanishta": {
+"lord": "Mars",
+"deity": "Vasus",
+"gana": "Rakshasa",
+"yoni": "Lion"
+},
+"Shatabhisha": {
+"lord": "Rahu",
+"deity": "Varuna",
+"gana": "Rakshasa",
+"yoni": "Horse"
+},
+"Purva Bhadrapada": {
+"lord": "Jupiter",
+"deity": "Aja Ekapada",
+"gana": "Manushya",
+"yoni": "Lion"
+},
+"Uttara Bhadrapada": {
+"lord": "Saturn",
+"deity": "Ahir Budhnya",
+"gana": "Manushya",
+"yoni": "Cow"
+},
+"Revati": {
+"lord": "Mercury",
+"deity": "Pushan",
+"gana": "Deva",
+"yoni": "Elephant"
+}
+}
 RULES = [
 {
 "id": "PH-MOON-3",
@@ -288,6 +529,7 @@ RULES = [
 "cond": "house('Moon') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Moon in the 3rd: a communicative, self-made temperament with initiative and a pull towards writing, speaking and short journeys.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -304,6 +546,7 @@ RULES = [
 "cond": "house('Sun') == 12",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Sun in the 12th: authority and ego work out of sight, and recognition tends to come at a distance, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -320,6 +563,7 @@ RULES = [
 "cond": "house('Mars') == 12",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Mars in the 12th: a strong private drive and surplus energy that needs outlets, with effort and expense tied to distant places.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -331,11 +575,13 @@ RULES = [
 "sec": [
 1,
 4,
-11
+11,
+16
 ],
 "cond": "house('Mercury') == 12",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Mercury in the 12th: much of the thinking happens privately. Imagination, analysis and foreign or remote work are favoured, and expression can lag thought.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -352,6 +598,7 @@ RULES = [
 "cond": "house('Jupiter') == 8",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Jupiter in the 8th: interest in hidden and esoteric subjects, beliefs tested through sudden change, and support in a crisis.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -367,6 +614,7 @@ RULES = [
 "cond": "house('Venus') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Venus in the 10th: charm, taste and credibility in public work. Arts, design, finance and people-facing roles do well.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -383,6 +631,7 @@ RULES = [
 "cond": "house('Saturn') == 6",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Saturn in the 6th: strength to outlast competition and difficulty, with methodical service and health discipline.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -399,6 +648,7 @@ RULES = [
 "cond": "house('Rahu') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Rahu in the 11th: gains through networks, technology and unconventional contacts. Ambitions are large and trust needs care.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -415,6 +665,7 @@ RULES = [
 "cond": "house('Ketu') == 5",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Ketu in the 5th: detached from display and novelty, with intuition, research and mantra aptitude. Creativity and children are handled with reserve.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -425,11 +676,13 @@ RULES = [
 "chart": "D1",
 "sec": [
 1,
-4
+4,
+16
 ],
 "cond": "combust('Mercury')",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Combust Mercury: a sharp mind that under-expresses. Clarity improves with drafting and practice.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -445,6 +698,7 @@ RULES = [
 "cond": "combust('Mars')",
 "tone": "-",
 "w": 1,
+"tpl": 0,
 "text": "Combust Mars: drive turns inward, with hesitation or frustration before action.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -461,6 +715,7 @@ RULES = [
 "cond": "dignity('Venus') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Exalted Venus: refined taste, warmth and good fortune in relationships and comfort.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -472,11 +727,13 @@ RULES = [
 "sec": [
 5,
 6,
-8
+8,
+17
 ],
 "cond": "dignity('Jupiter') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Debilitated Jupiter: belief, guidance and expansion arrive through testing rather than ease.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -486,11 +743,13 @@ RULES = [
 "id": "DS-LAGNALORD-COMBUST",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "combust(lord(1))",
 "tone": "-",
 "w": 1,
+"tpl": 0,
 "text": "Combust lagna lord: the self is partly overshadowed. Vitality and self-expression need conscious building.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -506,6 +765,7 @@ RULES = [
 "cond": "retro('Saturn')",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Retrograde Saturn: delayed, internalised results that mature through revision and patience.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -522,6 +782,7 @@ RULES = [
 "cond": "dignity('Venus') in ('own','exalted') and house('Venus') in (1,4,7,10)",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Malavya yoga (Venus in a kendra in own or exalted sign): refinement, comfort, charm and public credibility.",
 "tier": "classical-general",
 "src": "Pancha Mahapurusha yogas, BPHS (chapter to confirm)",
@@ -539,6 +800,7 @@ RULES = [
 "cond": "dignity('Jupiter') in ('own','exalted') and house('Jupiter') in (1,4,7,10)",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Hamsa yoga (Jupiter in a kendra in own or exalted sign): wisdom, goodwill and respected standing.",
 "tier": "classical-general",
 "src": "Pancha Mahapurusha yogas, BPHS (chapter to confirm)",
@@ -555,6 +817,7 @@ RULES = [
 "cond": "dignity('Saturn') in ('own','exalted') and house('Saturn') in (1,4,7,10)",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Sasa yoga (Saturn in a kendra in own or exalted sign): authority through discipline, endurance and command of systems.",
 "tier": "classical-general",
 "src": "Pancha Mahapurusha yogas, BPHS (chapter to confirm)",
@@ -571,6 +834,7 @@ RULES = [
 "cond": "dignity('Mars') in ('own','exalted') and house('Mars') in (1,4,7,10)",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Ruchaka yoga (Mars in a kendra in own or exalted sign): courage, leadership and decisive energy.",
 "tier": "classical-general",
 "src": "Pancha Mahapurusha yogas, BPHS (chapter to confirm)",
@@ -587,6 +851,7 @@ RULES = [
 "cond": "dignity('Mercury') in ('own','exalted') and house('Mercury') in (1,4,7,10)",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Bhadra yoga (Mercury in a kendra in own or exalted sign): sharp intellect, eloquence and business sense.",
 "tier": "classical-general",
 "src": "Pancha Mahapurusha yogas, BPHS (chapter to confirm)",
@@ -603,6 +868,7 @@ RULES = [
 "cond": "kendra_from('Jupiter','Moon')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Gajakesari yoga (Jupiter in a kendra from the Moon): goodwill, protection and a lasting good name.",
 "tier": "classical-general",
 "src": "Classical yoga, citation to add",
@@ -612,12 +878,30 @@ RULES = [
 "id": "YG-BUDHADITYA",
 "chart": "D1",
 "sec": [
-4
+4,
+16
 ],
-"cond": "conj('Sun','Mercury')",
+"cond": "conj('Sun','Mercury') and not combust('Mercury')",
 "tone": "+",
 "w": 1,
-"text": "Budhaditya yoga (Sun with Mercury): an analytical, authoritative mind. Strength depends on how far Mercury is from the Sun.",
+"tpl": 0,
+"text": "Budhaditya yoga (Sun with Mercury, Mercury clear of combustion): an analytical, authoritative mind and a credible voice.",
+"tier": "classical-general",
+"src": "Standard result, citation to add",
+"status": "draft"
+},
+{
+"id": "YG-BUDHADITYA-COMBUST",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "conj('Sun','Mercury') and combust('Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Budhaditya combination, but Mercury is within combustion range of the Sun: the intellect and authority are present, while expression is overshadowed by ego and eases as the two planets separate.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
 "status": "draft"
@@ -633,6 +917,7 @@ RULES = [
 "cond": "nb_kendra('Sun')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Sun is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -649,6 +934,7 @@ RULES = [
 "cond": "nb_kendra('Moon')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Moon is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -665,6 +951,7 @@ RULES = [
 "cond": "nb_kendra('Mars')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mars is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -681,6 +968,7 @@ RULES = [
 "cond": "nb_kendra('Mercury')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mercury is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -697,6 +985,7 @@ RULES = [
 "cond": "nb_kendra('Jupiter')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Jupiter is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -713,6 +1002,7 @@ RULES = [
 "cond": "nb_kendra('Venus')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Venus is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -729,6 +1019,7 @@ RULES = [
 "cond": "nb_kendra('Saturn')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Saturn is debilitated but its weakness is largely cancelled (its dispositor stands in a kendra from the lagna or the Moon). Early tests turn into lasting capacity.",
 "tier": "classical-general",
 "src": "Neecha bhanga rules, BPHS (chapter to confirm)",
@@ -744,6 +1035,7 @@ RULES = [
 "cond": "vargottama('Sun')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Sun is vargottama (same sign in Rasi and Navamsa): stable, resilient results for authority, vitality and recognition.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -759,6 +1051,7 @@ RULES = [
 "cond": "dignity('Sun','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Sun exalted in the Navamsa: inner strength for authority, vitality and recognition, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -775,6 +1068,7 @@ RULES = [
 "cond": "dignity('Sun','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Sun debilitated in the Navamsa: inner support for authority, vitality and recognition needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -791,6 +1085,7 @@ RULES = [
 "cond": "dignity('Sun') == 'debilitated' and dignity('Sun','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Sun is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for authority, vitality and recognition.",
 "tier": "user-notes",
 "src": "User notes",
@@ -808,6 +1103,7 @@ RULES = [
 "cond": "dignity('Sun') == 'exalted' and dignity('Sun','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Sun is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for authority, vitality and recognition that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -824,6 +1120,7 @@ RULES = [
 "cond": "vargottama('Moon')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Moon is vargottama (same sign in Rasi and Navamsa): stable, resilient results for mind, comfort and public support.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -840,6 +1137,7 @@ RULES = [
 "cond": "dignity('Moon','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Moon exalted in the Navamsa: inner strength for mind, comfort and public support, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -857,6 +1155,7 @@ RULES = [
 "cond": "dignity('Moon','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Moon debilitated in the Navamsa: inner support for mind, comfort and public support needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -874,6 +1173,7 @@ RULES = [
 "cond": "dignity('Moon') == 'debilitated' and dignity('Moon','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Moon is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for mind, comfort and public support.",
 "tier": "user-notes",
 "src": "User notes",
@@ -892,6 +1192,7 @@ RULES = [
 "cond": "dignity('Moon') == 'exalted' and dignity('Moon','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Moon is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for mind, comfort and public support that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -907,6 +1208,7 @@ RULES = [
 "cond": "vargottama('Mars')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mars is vargottama (same sign in Rasi and Navamsa): stable, resilient results for drive, courage and action.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -922,6 +1224,7 @@ RULES = [
 "cond": "dignity('Mars','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mars exalted in the Navamsa: inner strength for drive, courage and action, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -938,6 +1241,7 @@ RULES = [
 "cond": "dignity('Mars','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Mars debilitated in the Navamsa: inner support for drive, courage and action needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -954,6 +1258,7 @@ RULES = [
 "cond": "dignity('Mars') == 'debilitated' and dignity('Mars','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Mars is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for drive, courage and action.",
 "tier": "user-notes",
 "src": "User notes",
@@ -971,6 +1276,7 @@ RULES = [
 "cond": "dignity('Mars') == 'exalted' and dignity('Mars','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Mars is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for drive, courage and action that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -981,11 +1287,13 @@ RULES = [
 "chart": "BOTH",
 "sec": [
 4,
-1
+1,
+16
 ],
 "cond": "vargottama('Mercury')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mercury is vargottama (same sign in Rasi and Navamsa): stable, resilient results for intellect and communication.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -996,11 +1304,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 4,
-1
+1,
+16
 ],
 "cond": "dignity('Mercury','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Mercury exalted in the Navamsa: inner strength for intellect and communication, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -1012,11 +1322,13 @@ RULES = [
 "sec": [
 4,
 1,
+16,
 14
 ],
 "cond": "dignity('Mercury','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Mercury debilitated in the Navamsa: inner support for intellect and communication needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1028,11 +1340,13 @@ RULES = [
 "sec": [
 4,
 1,
+16,
 12
 ],
 "cond": "dignity('Mercury') == 'debilitated' and dignity('Mercury','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Mercury is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for intellect and communication.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1044,12 +1358,14 @@ RULES = [
 "sec": [
 4,
 1,
+16,
 12,
 14
 ],
 "cond": "dignity('Mercury') == 'exalted' and dignity('Mercury','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Mercury is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for intellect and communication that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -1061,11 +1377,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+18
 ],
 "cond": "vargottama('Jupiter')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Jupiter is vargottama (same sign in Rasi and Navamsa): stable, resilient results for wisdom, growth and guidance.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -1077,11 +1395,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+18
 ],
 "cond": "dignity('Jupiter','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Jupiter exalted in the Navamsa: inner strength for wisdom, growth and guidance, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -1094,11 +1414,13 @@ RULES = [
 5,
 6,
 15,
+18,
 14
 ],
 "cond": "dignity('Jupiter','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Jupiter debilitated in the Navamsa: inner support for wisdom, growth and guidance needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1111,11 +1433,13 @@ RULES = [
 5,
 6,
 15,
+18,
 12
 ],
 "cond": "dignity('Jupiter') == 'debilitated' and dignity('Jupiter','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Jupiter is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for wisdom, growth and guidance.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1128,12 +1452,14 @@ RULES = [
 5,
 6,
 15,
+18,
 12,
 14
 ],
 "cond": "dignity('Jupiter') == 'exalted' and dignity('Jupiter','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Jupiter is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for wisdom, growth and guidance that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -1145,11 +1471,13 @@ RULES = [
 "sec": [
 2,
 7,
-8
+8,
+18
 ],
 "cond": "vargottama('Venus')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Venus is vargottama (same sign in Rasi and Navamsa): stable, resilient results for relationships, comfort and finances.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -1161,11 +1489,13 @@ RULES = [
 "sec": [
 2,
 7,
-8
+8,
+18
 ],
 "cond": "dignity('Venus','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Venus exalted in the Navamsa: inner strength for relationships, comfort and finances, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -1178,11 +1508,13 @@ RULES = [
 2,
 7,
 8,
+18,
 14
 ],
 "cond": "dignity('Venus','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Venus debilitated in the Navamsa: inner support for relationships, comfort and finances needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1195,11 +1527,13 @@ RULES = [
 2,
 7,
 8,
+18,
 12
 ],
 "cond": "dignity('Venus') == 'debilitated' and dignity('Venus','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Venus is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for relationships, comfort and finances.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1212,12 +1546,14 @@ RULES = [
 2,
 7,
 8,
+18,
 12,
 14
 ],
 "cond": "dignity('Venus') == 'exalted' and dignity('Venus','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Venus is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for relationships, comfort and finances that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -1234,6 +1570,7 @@ RULES = [
 "cond": "vargottama('Saturn')",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Saturn is vargottama (same sign in Rasi and Navamsa): stable, resilient results for discipline, duty and endurance.",
 "tier": "user-notes",
 "src": "User notes: vargottama gains stability and resilience",
@@ -1250,6 +1587,7 @@ RULES = [
 "cond": "dignity('Saturn','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Saturn exalted in the Navamsa: inner strength for discipline, duty and endurance, ripening after about thirty.",
 "tier": "user-notes",
 "src": "User notes: Navamsa shows inner reality and matures after 30",
@@ -1267,6 +1605,7 @@ RULES = [
 "cond": "dignity('Saturn','D9') == 'debilitated'",
 "tone": "-",
 "w": 2,
+"tpl": 0,
 "text": "Saturn debilitated in the Navamsa: inner support for discipline, duty and endurance needs conscious building.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1284,6 +1623,7 @@ RULES = [
 "cond": "dignity('Saturn') == 'debilitated' and dignity('Saturn','D9') == 'exalted'",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "Saturn is weak in the Rasi but exalted in the Navamsa: a late-maturing strength. Early tests become lasting capacity for discipline, duty and endurance.",
 "tier": "user-notes",
 "src": "User notes",
@@ -1302,6 +1642,7 @@ RULES = [
 "cond": "dignity('Saturn') == 'exalted' and dignity('Saturn','D9') == 'debilitated'",
 "tone": "~",
 "w": 3,
+"tpl": 0,
 "text": "Saturn is exalted in the Rasi but debilitated in the Navamsa: promising early visibility for discipline, duty and endurance that needs inner work to sustain.",
 "tier": "user-notes",
 "src": "User notes: exalted in D1 but debilitated in D9",
@@ -1318,6 +1659,7 @@ RULES = [
 "cond": "dignity(lord(1),'D9') in ('own','exalted') or house(lord(1),'D9') == 1",
 "tone": "+",
 "w": 3,
+"tpl": 0,
 "text": "The Rasi lagna lord is strong in the Navamsa: the outer personality matures into focused, principled wisdom.",
 "tier": "user-notes",
 "src": "User notes: lagna lords across both charts",
@@ -1333,6 +1675,7 @@ RULES = [
 "cond": "house('Jupiter','D9') == 7 and dignity('Jupiter','D9') == 'exalted'",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Exalted Jupiter in the Navamsa 7th: a broad partnership matures into deep emotional bonding.",
 "tier": "user-notes",
 "src": "User notes: D9 7th house reading",
@@ -1349,6 +1692,7 @@ RULES = [
 "cond": "pair_rel() == 1",
 "tone": "+",
 "w": 2,
+"tpl": 0,
 "text": "Same sign: the Navamsa lagna equals the Rasi lagna (vargottama lagna). Outer and inner self agree, which gives steadiness.",
 "tier": "classical-general",
 "src": "To add",
@@ -1365,6 +1709,7 @@ RULES = [
 "cond": "pair_rel() == 6",
 "tone": "~",
 "w": 2,
+"tpl": 0,
 "text": "The Navamsa lagna is the 6th sign from the Rasi lagna: inner maturity is built through service, effort and handling friction, and the Rasi lagna sits in the Navamsa 8th.",
 "tier": "classical-general",
 "src": "To add",
@@ -1381,6 +1726,7 @@ RULES = [
 "cond": "pair_rel() == 8",
 "tone": "~",
 "w": 2,
+"tpl": 0,
 "text": "The Navamsa lagna is the 8th sign from the Rasi lagna (a 1-8 relationship): deeper growth and dharmic maturation come through transformation, crisis management, research or deep restructuring rather than effortless continuity. The Rasi lagna sits in the Navamsa 6th, so daily work, problem solving and friction are the vehicles of inner maturity.",
 "tier": "user-notes",
 "src": "User notes: D1/D9 lagna pairing",
@@ -1397,6 +1743,7 @@ RULES = [
 "cond": "pair_rel() == 12",
 "tone": "~",
 "w": 2,
+"tpl": 0,
 "text": "The Navamsa lagna is the 12th sign from the Rasi lagna: the inner self works behind the scenes and the visible persona differs from the private one.",
 "tier": "classical-general",
 "src": "To add",
@@ -1406,11 +1753,13 @@ RULES = [
 "id": "LL-01",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 1st: a strong, self-reliant identity and good vitality.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1420,11 +1769,13 @@ RULES = [
 "id": "LL-02",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 2",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 2nd: self-made through speech, skills and family resources.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1434,11 +1785,13 @@ RULES = [
 "id": "LL-03",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 3",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 3rd: effort, courage and communication define the personality.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1448,11 +1801,13 @@ RULES = [
 "id": "LL-04",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 4th: home, education and inner peace are central to identity.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1462,11 +1817,13 @@ RULES = [
 "id": "LL-05",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 5th: intelligence, creativity and fortune support the self.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1476,11 +1833,13 @@ RULES = [
 "id": "LL-06",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 6",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 6th: the self is shaped by overcoming obstacles, service and health attention.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1490,11 +1849,13 @@ RULES = [
 "id": "LL-07",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 7",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 7th: partnership-centred and outward-facing, defined through relationships.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1504,11 +1865,13 @@ RULES = [
 "id": "LL-08",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 8",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 8th: transformation, research and sensitivity to sudden change shape the personality.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1518,11 +1881,13 @@ RULES = [
 "id": "LL-09",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 9th: fortunate, principled and drawn to higher learning.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1532,11 +1897,13 @@ RULES = [
 "id": "LL-10",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 10th: career-driven, with identity tied to public work.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1546,11 +1913,13 @@ RULES = [
 "id": "LL-11",
 "chart": "D1",
 "sec": [
-1
+1,
+19
 ],
 "cond": "house(lord(1)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 11th: gains and networks support the self.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1561,11 +1930,13 @@ RULES = [
 "chart": "D1",
 "sec": [
 1,
-11
+11,
+19
 ],
 "cond": "house(lord(1)) == 12",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Lagna lord in the 12th: much happens privately or away from home. Foreign links, retreat and imagination feature, and the self is less visible.",
 "tier": "classical-general",
 "src": "Standard result, citation to add",
@@ -1576,11 +1947,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 1st: the area of wealth and family is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1591,11 +1965,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 2nd: the area of wealth and family is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1606,11 +1983,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 3rd: the area of wealth and family is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1621,11 +2001,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 4th: the area of wealth and family is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1636,11 +2019,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 5th: the area of wealth and family is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1651,11 +2037,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 6th: the area of wealth and family is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1666,11 +2055,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 7th: the area of wealth and family is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1681,11 +2073,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 8th: the area of wealth and family is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1696,11 +2091,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 9th: the area of wealth and family is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1711,11 +2109,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 10th: the area of wealth and family is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1726,11 +2127,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 11th: the area of wealth and family is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1741,11 +2145,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 8,
-10
+10,
+16,
+17
 ],
 "cond": "house(lord(2)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 2nd lord (wealth and family) sits in the 12th: the area of wealth and family is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1756,11 +2163,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 1st: the area of effort and skills is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1771,11 +2181,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 2nd: the area of effort and skills is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1786,11 +2199,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 3rd: the area of effort and skills is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1801,11 +2217,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 4th: the area of effort and skills is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1816,11 +2235,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 5th: the area of effort and skills is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1831,11 +2253,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 6th: the area of effort and skills is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1846,11 +2271,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 7th: the area of effort and skills is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1861,11 +2289,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 8th: the area of effort and skills is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1876,11 +2307,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 9th: the area of effort and skills is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1891,11 +2325,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 10th: the area of effort and skills is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1906,11 +2343,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 11th: the area of effort and skills is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1921,11 +2361,14 @@ RULES = [
 "chart": "D1",
 "sec": [
 3,
-4
+4,
+16,
+17
 ],
 "cond": "house(lord(3)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 3rd lord (effort and skills) sits in the 12th: the area of effort and skills is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1937,11 +2380,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 1st: the area of home and learning is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1953,11 +2398,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 2nd: the area of home and learning is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1969,11 +2416,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 3rd: the area of home and learning is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -1985,11 +2434,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 4th: the area of home and learning is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2001,11 +2452,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 5th: the area of home and learning is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2017,11 +2470,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 6th: the area of home and learning is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2033,11 +2488,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 7th: the area of home and learning is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2049,11 +2506,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 8th: the area of home and learning is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2065,11 +2524,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 9th: the area of home and learning is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2081,11 +2542,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 10th: the area of home and learning is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2097,11 +2560,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 11th: the area of home and learning is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2113,11 +2578,13 @@ RULES = [
 "sec": [
 4,
 11,
-10
+10,
+17
 ],
 "cond": "house(lord(4)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 4th lord (home and learning) sits in the 12th: the area of home and learning is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2130,11 +2597,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 1st: the area of creativity and merit is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2147,11 +2616,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 2nd: the area of creativity and merit is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2164,11 +2635,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 3rd: the area of creativity and merit is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2181,11 +2654,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 4th: the area of creativity and merit is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2198,11 +2673,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 5th: the area of creativity and merit is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2215,11 +2692,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 6th: the area of creativity and merit is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2232,11 +2711,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 7th: the area of creativity and merit is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2249,11 +2730,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 8th: the area of creativity and merit is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2266,11 +2749,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 9th: the area of creativity and merit is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2283,11 +2768,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 10th: the area of creativity and merit is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2300,11 +2787,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 11th: the area of creativity and merit is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2317,11 +2806,13 @@ RULES = [
 3,
 4,
 5,
-15
+15,
+17
 ],
 "cond": "house(lord(5)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 5th lord (creativity and merit) sits in the 12th: the area of creativity and merit is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2333,11 +2824,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 1",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 1st: the area of work and obstacles is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2349,11 +2842,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 2nd: the area of work and obstacles is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2365,11 +2860,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 3rd: the area of work and obstacles is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2381,11 +2878,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 4",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 4th: the area of work and obstacles is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2397,11 +2896,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 5th: the area of work and obstacles is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2413,11 +2914,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 6th: the area of work and obstacles is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2429,11 +2932,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 7th: the area of work and obstacles is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2445,11 +2950,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 8",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 8th: the area of work and obstacles is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2461,11 +2968,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 9th: the area of work and obstacles is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2477,11 +2986,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 10",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 10th: the area of work and obstacles is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2493,11 +3004,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 11th: the area of work and obstacles is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2509,11 +3022,13 @@ RULES = [
 "sec": [
 9,
 14,
-10
+10,
+19
 ],
 "cond": "house(lord(6)) == 12",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 6th lord (work and obstacles) sits in the 12th: the area of work and obstacles is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2523,12 +3038,12 @@ RULES = [
 "id": "LH-07-01",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 1st: the area of partnerships is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2538,12 +3053,12 @@ RULES = [
 "id": "LH-07-02",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 2nd: the area of partnerships is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2553,12 +3068,12 @@ RULES = [
 "id": "LH-07-03",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 3rd: the area of partnerships is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2568,12 +3083,12 @@ RULES = [
 "id": "LH-07-04",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 4th: the area of partnerships is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2583,12 +3098,12 @@ RULES = [
 "id": "LH-07-05",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 5th: the area of partnerships is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2598,12 +3113,12 @@ RULES = [
 "id": "LH-07-06",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 6th: the area of partnerships is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2613,12 +3128,12 @@ RULES = [
 "id": "LH-07-07",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 7th: the area of partnerships is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2628,12 +3143,12 @@ RULES = [
 "id": "LH-07-08",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 8th: the area of partnerships is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2643,12 +3158,12 @@ RULES = [
 "id": "LH-07-09",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 9th: the area of partnerships is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2658,12 +3173,12 @@ RULES = [
 "id": "LH-07-10",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 10th: the area of partnerships is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2673,12 +3188,12 @@ RULES = [
 "id": "LH-07-11",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 11th: the area of partnerships is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2688,12 +3203,12 @@ RULES = [
 "id": "LH-07-12",
 "chart": "D1",
 "sec": [
-7,
-2
+7
 ],
 "cond": "house(lord(7)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 7th lord (partnerships) sits in the 12th: the area of partnerships is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2705,11 +3220,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 1",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 1st: the area of transformation is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2721,11 +3238,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 2nd: the area of transformation is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2737,11 +3256,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 3rd: the area of transformation is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2753,11 +3274,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 4",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 4th: the area of transformation is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2769,11 +3292,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 5th: the area of transformation is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2785,11 +3310,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 6th: the area of transformation is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2801,11 +3328,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 7th: the area of transformation is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2817,11 +3346,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 8",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 8th: the area of transformation is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2833,11 +3364,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 9th: the area of transformation is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2849,11 +3382,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 10",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 10th: the area of transformation is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2865,11 +3400,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 11th: the area of transformation is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2881,11 +3418,13 @@ RULES = [
 "sec": [
 12,
 14,
-6
+6,
+19
 ],
 "cond": "house(lord(8)) == 12",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 8th lord (transformation) sits in the 12th: the area of transformation is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2898,11 +3437,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 1st: the area of fortune and dharma is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2915,11 +3457,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 2nd: the area of fortune and dharma is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2932,11 +3477,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 3rd: the area of fortune and dharma is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2949,11 +3497,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 4th: the area of fortune and dharma is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2966,11 +3517,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 5th: the area of fortune and dharma is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -2983,11 +3537,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 6th: the area of fortune and dharma is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3000,11 +3557,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 7th: the area of fortune and dharma is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3017,11 +3577,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 8th: the area of fortune and dharma is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3034,11 +3597,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 9th: the area of fortune and dharma is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3051,11 +3617,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 10th: the area of fortune and dharma is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3068,11 +3637,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 11th: the area of fortune and dharma is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3085,11 +3657,14 @@ RULES = [
 5,
 6,
 11,
-15
+15,
+17,
+4
 ],
 "cond": "house(lord(9)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 9th lord (fortune and dharma) sits in the 12th: the area of fortune and dharma is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3106,6 +3681,7 @@ RULES = [
 "cond": "house(lord(10)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 1st: the area of career and status is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3122,6 +3698,7 @@ RULES = [
 "cond": "house(lord(10)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 2nd: the area of career and status is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3138,6 +3715,7 @@ RULES = [
 "cond": "house(lord(10)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 3rd: the area of career and status is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3154,6 +3732,7 @@ RULES = [
 "cond": "house(lord(10)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 4th: the area of career and status is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3170,6 +3749,7 @@ RULES = [
 "cond": "house(lord(10)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 5th: the area of career and status is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3186,6 +3766,7 @@ RULES = [
 "cond": "house(lord(10)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 6th: the area of career and status is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3202,6 +3783,7 @@ RULES = [
 "cond": "house(lord(10)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 7th: the area of career and status is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3218,6 +3800,7 @@ RULES = [
 "cond": "house(lord(10)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 8th: the area of career and status is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3234,6 +3817,7 @@ RULES = [
 "cond": "house(lord(10)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 9th: the area of career and status is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3250,6 +3834,7 @@ RULES = [
 "cond": "house(lord(10)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 10th: the area of career and status is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3266,6 +3851,7 @@ RULES = [
 "cond": "house(lord(10)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 11th: the area of career and status is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3282,6 +3868,7 @@ RULES = [
 "cond": "house(lord(10)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 10th lord (career and status) sits in the 12th: the area of career and status is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3298,6 +3885,7 @@ RULES = [
 "cond": "house(lord(11)) == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 1st: the area of gains and networks is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3314,6 +3902,7 @@ RULES = [
 "cond": "house(lord(11)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 2nd: the area of gains and networks is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3330,6 +3919,7 @@ RULES = [
 "cond": "house(lord(11)) == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 3rd: the area of gains and networks is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3346,6 +3936,7 @@ RULES = [
 "cond": "house(lord(11)) == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 4th: the area of gains and networks is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3362,6 +3953,7 @@ RULES = [
 "cond": "house(lord(11)) == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 5th: the area of gains and networks is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3378,6 +3970,7 @@ RULES = [
 "cond": "house(lord(11)) == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 6th: the area of gains and networks is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3394,6 +3987,7 @@ RULES = [
 "cond": "house(lord(11)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 7th: the area of gains and networks is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3410,6 +4004,7 @@ RULES = [
 "cond": "house(lord(11)) == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 8th: the area of gains and networks is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3426,6 +4021,7 @@ RULES = [
 "cond": "house(lord(11)) == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 9th: the area of gains and networks is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3442,6 +4038,7 @@ RULES = [
 "cond": "house(lord(11)) == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 10th: the area of gains and networks is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3458,6 +4055,7 @@ RULES = [
 "cond": "house(lord(11)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 11th: the area of gains and networks is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3474,6 +4072,7 @@ RULES = [
 "cond": "house(lord(11)) == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The 11th lord (gains and networks) sits in the 12th: the area of gains and networks is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3485,11 +4084,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 1",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 1st: the area of retreat and expenses is drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3501,11 +4102,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 2nd: the area of retreat and expenses is tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3517,11 +4120,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 3rd: the area of retreat and expenses is built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3533,11 +4138,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 4",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 4th: the area of retreat and expenses is anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3549,11 +4156,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 5th: the area of retreat and expenses is channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3565,11 +4174,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 6th: the area of retreat and expenses is worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3581,11 +4192,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 7th: the area of retreat and expenses is worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3597,11 +4210,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 8",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 8th: the area of retreat and expenses is deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3613,11 +4228,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 9th: the area of retreat and expenses is supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3629,11 +4246,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 10",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 10th: the area of retreat and expenses is expressed in career and public standing.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3645,11 +4264,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 11th: the area of retreat and expenses is rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3661,11 +4282,13 @@ RULES = [
 "sec": [
 11,
 14,
-8
+8,
+19
 ],
 "cond": "house(lord(12)) == 12",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The 12th lord (retreat and expenses) sits in the 12th: the area of retreat and expenses is played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "House lord placement, BPHS (chapter to confirm)",
@@ -3682,6 +4305,7 @@ RULES = [
 "cond": "house('Sun') == 1",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 1st: authority and vitality are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3698,6 +4322,7 @@ RULES = [
 "cond": "house('Sun') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 2nd: authority and vitality are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3714,6 +4339,7 @@ RULES = [
 "cond": "house('Sun') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 3rd: authority and vitality are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3730,6 +4356,7 @@ RULES = [
 "cond": "house('Sun') == 4",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 4th: authority and vitality are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3746,6 +4373,7 @@ RULES = [
 "cond": "house('Sun') == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 5th: authority and vitality are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3762,6 +4390,7 @@ RULES = [
 "cond": "house('Sun') == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 6th: authority and vitality are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3778,6 +4407,7 @@ RULES = [
 "cond": "house('Sun') == 7",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 7th: authority and vitality are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3794,6 +4424,7 @@ RULES = [
 "cond": "house('Sun') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 8th: authority and vitality are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3810,6 +4441,7 @@ RULES = [
 "cond": "house('Sun') == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 9th: authority and vitality are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3826,6 +4458,7 @@ RULES = [
 "cond": "house('Sun') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 10th: authority and vitality are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3842,6 +4475,7 @@ RULES = [
 "cond": "house('Sun') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Sun in the 11th: authority and vitality are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3859,6 +4493,7 @@ RULES = [
 "cond": "house('Moon') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 1st: mind and emotional comfort are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3876,6 +4511,7 @@ RULES = [
 "cond": "house('Moon') == 2",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 2nd: mind and emotional comfort are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3893,6 +4529,7 @@ RULES = [
 "cond": "house('Moon') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 4th: mind and emotional comfort are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3910,6 +4547,7 @@ RULES = [
 "cond": "house('Moon') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 5th: mind and emotional comfort are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3927,6 +4565,7 @@ RULES = [
 "cond": "house('Moon') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 6th: mind and emotional comfort are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3944,6 +4583,7 @@ RULES = [
 "cond": "house('Moon') == 7",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 7th: mind and emotional comfort are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3961,6 +4601,7 @@ RULES = [
 "cond": "house('Moon') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 8th: mind and emotional comfort are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3978,6 +4619,7 @@ RULES = [
 "cond": "house('Moon') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 9th: mind and emotional comfort are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -3995,6 +4637,7 @@ RULES = [
 "cond": "house('Moon') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 10th: mind and emotional comfort are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4012,6 +4655,7 @@ RULES = [
 "cond": "house('Moon') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 11th: mind and emotional comfort are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4029,6 +4673,7 @@ RULES = [
 "cond": "house('Moon') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Moon in the 12th: mind and emotional comfort are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4045,6 +4690,7 @@ RULES = [
 "cond": "house('Mars') == 1",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 1st: drive and courage are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4061,6 +4707,7 @@ RULES = [
 "cond": "house('Mars') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 2nd: drive and courage are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4077,6 +4724,7 @@ RULES = [
 "cond": "house('Mars') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 3rd: drive and courage are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4093,6 +4741,7 @@ RULES = [
 "cond": "house('Mars') == 4",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 4th: drive and courage are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4109,6 +4758,7 @@ RULES = [
 "cond": "house('Mars') == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 5th: drive and courage are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4125,6 +4775,7 @@ RULES = [
 "cond": "house('Mars') == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 6th: drive and courage are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4141,6 +4792,7 @@ RULES = [
 "cond": "house('Mars') == 7",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 7th: drive and courage are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4157,6 +4809,7 @@ RULES = [
 "cond": "house('Mars') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 8th: drive and courage are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4173,6 +4826,7 @@ RULES = [
 "cond": "house('Mars') == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 9th: drive and courage are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4189,6 +4843,7 @@ RULES = [
 "cond": "house('Mars') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 10th: drive and courage are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4205,6 +4860,7 @@ RULES = [
 "cond": "house('Mars') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mars in the 11th: drive and courage are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4217,11 +4873,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 1st: intellect and communication are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4234,11 +4892,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 2",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 2nd: intellect and communication are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4251,11 +4911,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 3",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 3rd: intellect and communication are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4268,11 +4930,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 4th: intellect and communication are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4285,11 +4949,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 5th: intellect and communication are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4302,11 +4968,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 6th: intellect and communication are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4319,11 +4987,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 7",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 7th: intellect and communication are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4336,11 +5006,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 8th: intellect and communication are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4353,11 +5025,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 9th: intellect and communication are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4370,11 +5044,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 10th: intellect and communication are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4387,11 +5063,13 @@ RULES = [
 4,
 1,
 8,
-9
+9,
+16
 ],
 "cond": "house('Mercury') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Mercury in the 11th: intellect and communication are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4404,11 +5082,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 1st: wisdom and growth are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4421,11 +5101,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 2",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 2nd: wisdom and growth are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4438,11 +5120,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 3",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 3rd: wisdom and growth are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4455,11 +5139,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 4th: wisdom and growth are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4472,11 +5158,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 5th: wisdom and growth are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4489,11 +5177,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 6th: wisdom and growth are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4506,11 +5196,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 7",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 7th: wisdom and growth are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4523,11 +5215,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 9th: wisdom and growth are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4540,11 +5234,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 10th: wisdom and growth are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4557,11 +5253,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 11th: wisdom and growth are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4574,11 +5272,13 @@ RULES = [
 5,
 6,
 8,
-15
+15,
+4
 ],
 "cond": "house('Jupiter') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Jupiter in the 12th: wisdom and growth are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4596,6 +5296,7 @@ RULES = [
 "cond": "house('Venus') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 1st: relationships and comfort are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4613,6 +5314,7 @@ RULES = [
 "cond": "house('Venus') == 2",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 2nd: relationships and comfort are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4630,6 +5332,7 @@ RULES = [
 "cond": "house('Venus') == 3",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 3rd: relationships and comfort are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4647,6 +5350,7 @@ RULES = [
 "cond": "house('Venus') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 4th: relationships and comfort are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4664,6 +5368,7 @@ RULES = [
 "cond": "house('Venus') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 5th: relationships and comfort are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4681,6 +5386,7 @@ RULES = [
 "cond": "house('Venus') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 6th: relationships and comfort are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4698,6 +5404,7 @@ RULES = [
 "cond": "house('Venus') == 7",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 7th: relationships and comfort are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4715,6 +5422,7 @@ RULES = [
 "cond": "house('Venus') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 8th: relationships and comfort are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4732,6 +5440,7 @@ RULES = [
 "cond": "house('Venus') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 9th: relationships and comfort are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4749,6 +5458,7 @@ RULES = [
 "cond": "house('Venus') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 11th: relationships and comfort are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4766,6 +5476,7 @@ RULES = [
 "cond": "house('Venus') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Venus in the 12th: relationships and comfort are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4783,6 +5494,7 @@ RULES = [
 "cond": "house('Saturn') == 1",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 1st: discipline and endurance are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4800,6 +5512,7 @@ RULES = [
 "cond": "house('Saturn') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 2nd: discipline and endurance are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4817,6 +5530,7 @@ RULES = [
 "cond": "house('Saturn') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 3rd: discipline and endurance are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4834,6 +5548,7 @@ RULES = [
 "cond": "house('Saturn') == 4",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 4th: discipline and endurance are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4851,6 +5566,7 @@ RULES = [
 "cond": "house('Saturn') == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 5th: discipline and endurance are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4868,6 +5584,7 @@ RULES = [
 "cond": "house('Saturn') == 7",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 7th: discipline and endurance are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4885,6 +5602,7 @@ RULES = [
 "cond": "house('Saturn') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 8th: discipline and endurance are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4902,6 +5620,7 @@ RULES = [
 "cond": "house('Saturn') == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 9th: discipline and endurance are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4919,6 +5638,7 @@ RULES = [
 "cond": "house('Saturn') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 10th: discipline and endurance are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4936,6 +5656,7 @@ RULES = [
 "cond": "house('Saturn') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 11th: discipline and endurance are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4953,6 +5674,7 @@ RULES = [
 "cond": "house('Saturn') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Saturn in the 12th: discipline and endurance are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4965,11 +5687,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 1",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 1st: ambition and reinvention are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4982,11 +5706,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 2nd: ambition and reinvention are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -4999,11 +5725,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 3rd: ambition and reinvention are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5016,11 +5744,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 4",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 4th: ambition and reinvention are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5033,11 +5763,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 5",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 5th: ambition and reinvention are channelled through creativity, intelligence and merit.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5050,11 +5782,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 6th: ambition and reinvention are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5067,11 +5801,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 7th: ambition and reinvention are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5084,11 +5820,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 8th: ambition and reinvention are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5101,11 +5839,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 9th: ambition and reinvention are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5118,11 +5858,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 10th: ambition and reinvention are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5135,11 +5877,13 @@ RULES = [
 14,
 11,
 13,
-5
+5,
+16
 ],
 "cond": "house('Rahu') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Rahu in the 12th: ambition and reinvention are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5151,11 +5895,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 1",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 1st: detachment and insight are drawn into the self and personal initiative.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5167,11 +5913,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 2nd: detachment and insight are tied to speech, resources and family.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5183,11 +5931,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 3",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 3rd: detachment and insight are built through effort, skill and communication.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5199,11 +5949,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 4",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 4th: detachment and insight are anchored in home, learning and inner peace.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5215,11 +5967,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 6",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 6th: detachment and insight are worked out through service, effort and overcoming friction.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5231,11 +5985,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 7th: detachment and insight are worked out through partnerships and public dealings.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5247,11 +6003,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 8th: detachment and insight are deepened through transformation, research and shared resources.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5263,11 +6021,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 9",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 9th: detachment and insight are supported by fortune, mentors and belief.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5279,11 +6039,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 10th: detachment and insight are expressed in career and public standing.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5295,11 +6057,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 11th: detachment and insight are rewarded through gains, networks and ambitions.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5311,11 +6075,13 @@ RULES = [
 "sec": [
 6,
 15,
-5
+5,
+16
 ],
 "cond": "house('Ketu') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Ketu in the 12th: detachment and insight are played out privately, abroad or behind the scenes.",
 "tier": "classical-general",
 "src": "Graha bhava phala, BPHS (chapter to confirm)",
@@ -5327,11 +6093,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 1st: the inner side of creativity and merit is drawn into the self and personal initiative.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5343,11 +6111,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 2nd: the inner side of creativity and merit is tied to speech, resources and family.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5359,11 +6129,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 3rd: the inner side of creativity and merit is built through effort, skill and communication.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5375,11 +6147,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 4th: the inner side of creativity and merit is anchored in home, learning and inner peace.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5391,11 +6165,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 5th: the inner side of creativity and merit is channelled through creativity, intelligence and merit.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5407,11 +6183,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 6th: the inner side of creativity and merit is worked out through service, effort and overcoming friction.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5423,11 +6201,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 7th: the inner side of creativity and merit is worked out through partnerships and public dealings.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5439,11 +6219,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 8th: the inner side of creativity and merit is deepened through transformation, research and shared resources.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5455,11 +6237,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 9th: the inner side of creativity and merit is supported by fortune, mentors and belief.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5471,11 +6255,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 10th: the inner side of creativity and merit is expressed in career and public standing.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5487,11 +6273,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 11th: the inner side of creativity and merit is rewarded through gains, networks and ambitions.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5503,11 +6291,13 @@ RULES = [
 "sec": [
 5,
 6,
-15
+15,
+17
 ],
 "cond": "house(lord(5,'D9'),'D9') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 5th lord in the 12th: the inner side of creativity and merit is played out privately, abroad or behind the scenes.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5518,12 +6308,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 1st: the inner side of partnerships is drawn into the self and personal initiative.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5534,12 +6325,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 2nd: the inner side of partnerships is tied to speech, resources and family.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5550,12 +6342,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 3rd: the inner side of partnerships is built through effort, skill and communication.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5566,12 +6359,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 4th: the inner side of partnerships is anchored in home, learning and inner peace.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5582,12 +6376,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 5th: the inner side of partnerships is channelled through creativity, intelligence and merit.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5598,12 +6393,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 6th: the inner side of partnerships is worked out through service, effort and overcoming friction.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5614,12 +6410,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 7th: the inner side of partnerships is worked out through partnerships and public dealings.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5630,12 +6427,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 8th: the inner side of partnerships is deepened through transformation, research and shared resources.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5646,12 +6444,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 9th: the inner side of partnerships is supported by fortune, mentors and belief.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5662,12 +6461,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 10th: the inner side of partnerships is expressed in career and public standing.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5678,12 +6478,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 11th: the inner side of partnerships is rewarded through gains, networks and ambitions.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5694,12 +6495,13 @@ RULES = [
 "chart": "D9",
 "sec": [
 7,
-2,
-1
+1,
+18
 ],
 "cond": "house(lord(7,'D9'),'D9') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 7th lord in the 12th: the inner side of partnerships is played out privately, abroad or behind the scenes.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5716,6 +6518,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 1st: the inner side of fortune and dharma is drawn into the self and personal initiative.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5732,6 +6535,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 2nd: the inner side of fortune and dharma is tied to speech, resources and family.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5748,6 +6552,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 3rd: the inner side of fortune and dharma is built through effort, skill and communication.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5764,6 +6569,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 4th: the inner side of fortune and dharma is anchored in home, learning and inner peace.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5780,6 +6586,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 5th: the inner side of fortune and dharma is channelled through creativity, intelligence and merit.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5796,6 +6603,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 6th: the inner side of fortune and dharma is worked out through service, effort and overcoming friction.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5812,6 +6620,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 7th: the inner side of fortune and dharma is worked out through partnerships and public dealings.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5828,6 +6637,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 8th: the inner side of fortune and dharma is deepened through transformation, research and shared resources.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5844,6 +6654,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 9th: the inner side of fortune and dharma is supported by fortune, mentors and belief.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5860,6 +6671,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 10th: the inner side of fortune and dharma is expressed in career and public standing.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5876,6 +6688,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 11th: the inner side of fortune and dharma is rewarded through gains, networks and ambitions.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5892,6 +6705,7 @@ RULES = [
 "cond": "house(lord(9,'D9'),'D9') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 9th lord in the 12th: the inner side of fortune and dharma is played out privately, abroad or behind the scenes.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5907,6 +6721,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 1st: the inner side of career and status is drawn into the self and personal initiative.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5922,6 +6737,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 2nd: the inner side of career and status is tied to speech, resources and family.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5937,6 +6753,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 3rd: the inner side of career and status is built through effort, skill and communication.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5952,6 +6769,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 4th: the inner side of career and status is anchored in home, learning and inner peace.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5967,6 +6785,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 5th: the inner side of career and status is channelled through creativity, intelligence and merit.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5982,6 +6801,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 6th: the inner side of career and status is worked out through service, effort and overcoming friction.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -5997,6 +6817,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 7th: the inner side of career and status is worked out through partnerships and public dealings.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6012,6 +6833,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 8th: the inner side of career and status is deepened through transformation, research and shared resources.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6027,6 +6849,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 9th: the inner side of career and status is supported by fortune, mentors and belief.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6042,6 +6865,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 10th: the inner side of career and status is expressed in career and public standing.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6057,6 +6881,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 11th: the inner side of career and status is rewarded through gains, networks and ambitions.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6072,6 +6897,7 @@ RULES = [
 "cond": "house(lord(10,'D9'),'D9') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "Navamsa 10th lord in the 12th: the inner side of career and status is played out privately, abroad or behind the scenes.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6087,6 +6913,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 1",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 1st: inner identity is drawn into the self and personal initiative.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6102,6 +6929,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 2",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 2nd: inner identity is tied to speech, resources and family.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6117,6 +6945,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 3",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 3rd: inner identity is built through effort, skill and communication.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6132,6 +6961,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 4",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 4th: inner identity is anchored in home, learning and inner peace.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6147,6 +6977,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 5",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 5th: inner identity is channelled through creativity, intelligence and merit.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6162,6 +6993,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 6",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 6th: inner identity is worked out through service, effort and overcoming friction.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6177,6 +7009,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 7",
 "tone": "~",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 7th: inner identity is worked out through partnerships and public dealings.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6192,6 +7025,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 8",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 8th: inner identity is deepened through transformation, research and shared resources.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6207,6 +7041,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 9",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 9th: inner identity is supported by fortune, mentors and belief.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6222,6 +7057,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 10",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 10th: inner identity is expressed in career and public standing.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6237,6 +7073,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 11",
 "tone": "+",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 11th: inner identity is rewarded through gains, networks and ambitions.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6252,6 +7089,7 @@ RULES = [
 "cond": "house(lord(1,'D9'),'D9') == 12",
 "tone": "-",
 "w": 1,
+"tpl": 1,
 "text": "The Navamsa lagna lord sits in the 12th: inner identity is played out privately, abroad or behind the scenes.",
 "tier": "tradition",
 "src": "Navamsa lord placement, tradition (source to add)",
@@ -6267,6 +7105,7 @@ RULES = [
 "cond": "lagna() == 'Aries'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Aries: the outer personality is direct, pioneering and self-propelled.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6282,6 +7121,7 @@ RULES = [
 "cond": "lagna('D9') == 'Aries'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Aries: the inner self matures as direct, pioneering and self-propelled.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6298,6 +7138,7 @@ RULES = [
 "cond": "sign('Moon') == 'Aries'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Aries: the emotional nature is direct, pioneering and self-propelled.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6313,6 +7154,7 @@ RULES = [
 "cond": "lagna() == 'Taurus'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Taurus: the outer personality is steady, sensual and value-driven.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6328,6 +7170,7 @@ RULES = [
 "cond": "lagna('D9') == 'Taurus'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Taurus: the inner self matures as steady, sensual and value-driven.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6344,6 +7187,7 @@ RULES = [
 "cond": "sign('Moon') == 'Taurus'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Taurus: the emotional nature is steady, sensual and value-driven.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6359,6 +7203,7 @@ RULES = [
 "cond": "lagna() == 'Gemini'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Gemini: the outer personality is curious, adaptable and communicative.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6374,6 +7219,7 @@ RULES = [
 "cond": "lagna('D9') == 'Gemini'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Gemini: the inner self matures as curious, adaptable and communicative.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6390,6 +7236,7 @@ RULES = [
 "cond": "sign('Moon') == 'Gemini'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Gemini: the emotional nature is curious, adaptable and communicative.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6405,6 +7252,7 @@ RULES = [
 "cond": "lagna() == 'Cancer'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Cancer: the outer personality is protective, emotional and intuitive.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6420,6 +7268,7 @@ RULES = [
 "cond": "lagna('D9') == 'Cancer'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Cancer: the inner self matures as protective, emotional and intuitive.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6436,6 +7285,7 @@ RULES = [
 "cond": "sign('Moon') == 'Cancer'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Cancer: the emotional nature is protective, emotional and intuitive.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6451,6 +7301,7 @@ RULES = [
 "cond": "lagna() == 'Leo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Leo: the outer personality is proud, warm and purpose-seeking.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6466,6 +7317,7 @@ RULES = [
 "cond": "lagna('D9') == 'Leo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Leo: the inner self matures as proud, warm and purpose-seeking.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6482,6 +7334,7 @@ RULES = [
 "cond": "sign('Moon') == 'Leo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Leo: the emotional nature is proud, warm and purpose-seeking.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6497,6 +7350,7 @@ RULES = [
 "cond": "lagna() == 'Virgo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Virgo: the outer personality is analytical, service-minded and precise.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6512,6 +7366,7 @@ RULES = [
 "cond": "lagna('D9') == 'Virgo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Virgo: the inner self matures as analytical, service-minded and precise.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6528,6 +7383,7 @@ RULES = [
 "cond": "sign('Moon') == 'Virgo'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Virgo: the emotional nature is analytical, service-minded and precise.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6543,6 +7399,7 @@ RULES = [
 "cond": "lagna() == 'Libra'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Libra: the outer personality is balanced, relational and fairness-seeking.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6558,6 +7415,7 @@ RULES = [
 "cond": "lagna('D9') == 'Libra'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Libra: the inner self matures as balanced, relational and fairness-seeking.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6574,6 +7432,7 @@ RULES = [
 "cond": "sign('Moon') == 'Libra'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Libra: the emotional nature is balanced, relational and fairness-seeking.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6589,6 +7448,7 @@ RULES = [
 "cond": "lagna() == 'Scorpio'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Scorpio: the outer personality is intense, private and transformative.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6604,6 +7464,7 @@ RULES = [
 "cond": "lagna('D9') == 'Scorpio'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Scorpio: the inner self matures as intense, private and transformative.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6620,6 +7481,7 @@ RULES = [
 "cond": "sign('Moon') == 'Scorpio'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Scorpio: the emotional nature is intense, private and transformative.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6635,6 +7497,7 @@ RULES = [
 "cond": "lagna() == 'Sagittarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Sagittarius: the outer personality is idealistic, expansive and truth-seeking.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6650,6 +7513,7 @@ RULES = [
 "cond": "lagna('D9') == 'Sagittarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Sagittarius: the inner self matures as idealistic, expansive and truth-seeking.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6666,6 +7530,7 @@ RULES = [
 "cond": "sign('Moon') == 'Sagittarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Sagittarius: the emotional nature is idealistic, expansive and truth-seeking.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6681,6 +7546,7 @@ RULES = [
 "cond": "lagna() == 'Capricorn'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Capricorn: the outer personality is disciplined, patient and achievement-minded.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6696,6 +7562,7 @@ RULES = [
 "cond": "lagna('D9') == 'Capricorn'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Capricorn: the inner self matures as disciplined, patient and achievement-minded.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6712,6 +7579,7 @@ RULES = [
 "cond": "sign('Moon') == 'Capricorn'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Capricorn: the emotional nature is disciplined, patient and achievement-minded.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6727,6 +7595,7 @@ RULES = [
 "cond": "lagna() == 'Aquarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Aquarius: the outer personality is independent, humanitarian and unconventional.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6742,6 +7611,7 @@ RULES = [
 "cond": "lagna('D9') == 'Aquarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Aquarius: the inner self matures as independent, humanitarian and unconventional.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6758,6 +7628,7 @@ RULES = [
 "cond": "sign('Moon') == 'Aquarius'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Aquarius: the emotional nature is independent, humanitarian and unconventional.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6773,6 +7644,7 @@ RULES = [
 "cond": "lagna() == 'Pisces'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Rasi lagna in Pisces: the outer personality is compassionate, imaginative and spiritually inclined.",
 "tier": "classical-general",
 "src": "Lagna sign nature (source to add)",
@@ -6788,6 +7660,7 @@ RULES = [
 "cond": "lagna('D9') == 'Pisces'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Navamsa lagna in Pisces: the inner self matures as compassionate, imaginative and spiritually inclined.",
 "tier": "tradition",
 "src": "Navamsa lagna, tradition (source to add)",
@@ -6804,6 +7677,7 @@ RULES = [
 "cond": "sign('Moon') == 'Pisces'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Moon in Pisces: the emotional nature is compassionate, imaginative and spiritually inclined.",
 "tier": "classical-general",
 "src": "Moon sign nature (source to add)",
@@ -6818,6 +7692,7 @@ RULES = [
 "cond": "dasa_lord() == 'Sun' and (dignity('Sun') in ('own','exalted') or house('Sun') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Sun period (authority, vitality, recognition): supportive placement. Recognition, clarity of purpose, support from seniors.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6832,6 +7707,7 @@ RULES = [
 "cond": "dasa_lord() == 'Sun' and (dignity('Sun') == 'debilitated' or house('Sun') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Sun period (authority, vitality, recognition): a more demanding placement. Watch for: ego friction, friction with authority, health upkeep. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6846,6 +7722,7 @@ RULES = [
 "cond": "dasa_lord() == 'Sun'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Sun mahadasa: the emphasis is on authority, vitality, recognition.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6860,6 +7737,7 @@ RULES = [
 "cond": "antar_lord() == 'Sun'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Sun: the near-term emphasis is on authority, vitality, recognition.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6874,6 +7752,7 @@ RULES = [
 "cond": "dasa_lord() == 'Moon' and (dignity('Moon') in ('own','exalted') or house('Moon') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Moon period (mind, comfort, public): supportive placement. Emotional stability, popularity, family comfort.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6888,6 +7767,7 @@ RULES = [
 "cond": "dasa_lord() == 'Moon' and (dignity('Moon') == 'debilitated' or house('Moon') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Moon period (mind, comfort, public): a more demanding placement. Watch for: mood swings, restlessness, unsettled home. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6902,6 +7782,7 @@ RULES = [
 "cond": "dasa_lord() == 'Moon'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Moon mahadasa: the emphasis is on mind, comfort, public.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6916,6 +7797,7 @@ RULES = [
 "cond": "antar_lord() == 'Moon'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Moon: the near-term emphasis is on mind, comfort, public.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6930,6 +7812,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mars' and (dignity('Mars') in ('own','exalted') or house('Mars') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Mars period (drive, courage, property): supportive placement. Decisive action, property or technical gains.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6944,6 +7827,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mars' and (dignity('Mars') == 'debilitated' or house('Mars') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Mars period (drive, courage, property): a more demanding placement. Watch for: haste, conflict, accidents or anger. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -6958,6 +7842,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mars'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Mars mahadasa: the emphasis is on drive, courage, property.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6972,6 +7857,7 @@ RULES = [
 "cond": "antar_lord() == 'Mars'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Mars: the near-term emphasis is on drive, courage, property.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -6986,6 +7872,7 @@ RULES = [
 "cond": "dasa_lord() == 'Rahu' and (dignity('Rahu') in ('own','exalted') or house('Rahu') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Rahu period (ambition, reinvention, foreign): supportive placement. Rapid gains, new networks, foreign links.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7000,6 +7887,7 @@ RULES = [
 "cond": "dasa_lord() == 'Rahu' and (dignity('Rahu') == 'debilitated' or house('Rahu') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Rahu period (ambition, reinvention, foreign): a more demanding placement. Watch for: confusion, overreach, misplaced trust. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7014,6 +7902,7 @@ RULES = [
 "cond": "dasa_lord() == 'Rahu'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Rahu mahadasa: the emphasis is on ambition, reinvention, foreign.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7028,6 +7917,7 @@ RULES = [
 "cond": "antar_lord() == 'Rahu'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Rahu: the near-term emphasis is on ambition, reinvention, foreign.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7042,6 +7932,7 @@ RULES = [
 "cond": "dasa_lord() == 'Jupiter' and (dignity('Jupiter') in ('own','exalted') or house('Jupiter') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Jupiter period (wisdom, growth, guidance): supportive placement. Growth, learning, good counsel, expansion.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7056,6 +7947,7 @@ RULES = [
 "cond": "dasa_lord() == 'Jupiter' and (dignity('Jupiter') == 'debilitated' or house('Jupiter') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Jupiter period (wisdom, growth, guidance): a more demanding placement. Watch for: over-optimism, excess, delayed guidance. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7070,6 +7962,7 @@ RULES = [
 "cond": "dasa_lord() == 'Jupiter'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Jupiter mahadasa: the emphasis is on wisdom, growth, guidance.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7084,6 +7977,7 @@ RULES = [
 "cond": "antar_lord() == 'Jupiter'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Jupiter: the near-term emphasis is on wisdom, growth, guidance.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7098,6 +7992,7 @@ RULES = [
 "cond": "dasa_lord() == 'Saturn' and (dignity('Saturn') in ('own','exalted') or house('Saturn') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Saturn period (discipline, duty, structure): supportive placement. Steady rise through effort and responsibility.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7112,6 +8007,7 @@ RULES = [
 "cond": "dasa_lord() == 'Saturn' and (dignity('Saturn') == 'debilitated' or house('Saturn') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Saturn period (discipline, duty, structure): a more demanding placement. Watch for: delay, heaviness, hard lessons. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7126,6 +8022,7 @@ RULES = [
 "cond": "dasa_lord() == 'Saturn'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Saturn mahadasa: the emphasis is on discipline, duty, structure.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7140,6 +8037,7 @@ RULES = [
 "cond": "antar_lord() == 'Saturn'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Saturn: the near-term emphasis is on discipline, duty, structure.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7154,6 +8052,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mercury' and (dignity('Mercury') in ('own','exalted') or house('Mercury') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Mercury period (intellect, trade, communication): supportive placement. Learning, business, writing, skills.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7168,6 +8067,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mercury' and (dignity('Mercury') == 'debilitated' or house('Mercury') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Mercury period (intellect, trade, communication): a more demanding placement. Watch for: anxiety, scattered attention, paperwork issues. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7182,6 +8082,7 @@ RULES = [
 "cond": "dasa_lord() == 'Mercury'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Mercury mahadasa: the emphasis is on intellect, trade, communication.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7196,6 +8097,7 @@ RULES = [
 "cond": "antar_lord() == 'Mercury'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Mercury: the near-term emphasis is on intellect, trade, communication.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7210,6 +8112,7 @@ RULES = [
 "cond": "dasa_lord() == 'Ketu' and (dignity('Ketu') in ('own','exalted') or house('Ketu') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Ketu period (detachment, research, closure): supportive placement. Spiritual depth, insight, clearing out.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7224,6 +8127,7 @@ RULES = [
 "cond": "dasa_lord() == 'Ketu' and (dignity('Ketu') == 'debilitated' or house('Ketu') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Ketu period (detachment, research, closure): a more demanding placement. Watch for: withdrawal, loss of interest, abrupt endings. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7238,6 +8142,7 @@ RULES = [
 "cond": "dasa_lord() == 'Ketu'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Ketu mahadasa: the emphasis is on detachment, research, closure.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7252,6 +8157,7 @@ RULES = [
 "cond": "antar_lord() == 'Ketu'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Ketu: the near-term emphasis is on detachment, research, closure.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7266,6 +8172,7 @@ RULES = [
 "cond": "dasa_lord() == 'Venus' and (dignity('Venus') in ('own','exalted') or house('Venus') in (1,4,5,7,9,10,11))",
 "tone": "+",
 "w": 1,
+"tpl": 0,
 "text": "Venus period (relationships, comfort, finances): supportive placement. Harmony, romance, creative and financial gains.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7280,6 +8187,7 @@ RULES = [
 "cond": "dasa_lord() == 'Venus' and (dignity('Venus') == 'debilitated' or house('Venus') in (6,8,12))",
 "tone": "~",
 "w": 1,
+"tpl": 0,
 "text": "Venus period (relationships, comfort, finances): a more demanding placement. Watch for: indulgence, relationship or money tension. Steady effort turns this into capacity.",
 "tier": "classical-general",
 "src": "Vimsottari dasa results, BPHS (chapter to confirm)",
@@ -7294,6 +8202,7 @@ RULES = [
 "cond": "dasa_lord() == 'Venus'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Running Venus mahadasa: the emphasis is on relationships, comfort, finances.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
@@ -7308,9 +8217,17634 @@ RULES = [
 "cond": "antar_lord() == 'Venus'",
 "tone": "0",
 "w": 1,
+"tpl": 0,
 "text": "Current sub-period of Venus: the near-term emphasis is on relationships, comfort, finances.",
 "tier": "classical-general",
 "src": "Vimsottari dasa, BPHS",
+"status": "draft"
+},
+{
+"id": "S2L-02-01",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 1st: the area of sensuality and physical touch is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 2nd: the area of sensuality and physical touch is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-03",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 3rd: the area of sensuality and physical touch is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-04",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 4th: the area of sensuality and physical touch is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 5th: the area of sensuality and physical touch is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-06",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 6th: the area of sensuality and physical touch is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 7th: the area of sensuality and physical touch is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 8th: the area of sensuality and physical touch is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-09",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 9th: the area of sensuality and physical touch is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-10",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 10th: the area of sensuality and physical touch is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-11",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 11th: the area of sensuality and physical touch is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-02-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(2)) == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) sits in the 12th: the area of sensuality and physical touch is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 2nd (sensuality and physical touch): this area carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 2nd (sensuality and physical touch): this area carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 2nd (sensuality and physical touch): this area carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 2nd (sensuality and physical touch): this area carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 2nd (sensuality and physical touch): this area carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 2nd (sensuality and physical touch): this area carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 2nd (sensuality and physical touch): this area carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 2nd (sensuality and physical touch): this area carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-02-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 2nd (sensuality and physical touch): this area carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-01",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 1st: the area of romance, play and sensual chemistry is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 2nd: the area of romance, play and sensual chemistry is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-03",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 3rd: the area of romance, play and sensual chemistry is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-04",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 4th: the area of romance, play and sensual chemistry is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 5th: the area of romance, play and sensual chemistry is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-06",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 6th: the area of romance, play and sensual chemistry is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 7th: the area of romance, play and sensual chemistry is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 8th: the area of romance, play and sensual chemistry is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-09",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 9th: the area of romance, play and sensual chemistry is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-10",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 10th: the area of romance, play and sensual chemistry is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-11",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 11th: the area of romance, play and sensual chemistry is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-05-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(5)) == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) sits in the 12th: the area of romance, play and sensual chemistry is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 5th (romance, play and sensual chemistry): this area carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 5th (romance, play and sensual chemistry): this area carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 5th (romance, play and sensual chemistry): this area carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 5th (romance, play and sensual chemistry): this area carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 5th (romance, play and sensual chemistry): this area carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 5th (romance, play and sensual chemistry): this area carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 5th (romance, play and sensual chemistry): this area carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 5th (romance, play and sensual chemistry): this area carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-05-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 5th (romance, play and sensual chemistry): this area carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-01",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 1st: the area of partnership and desire is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 2nd: the area of partnership and desire is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-03",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 3rd: the area of partnership and desire is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-04",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 4th: the area of partnership and desire is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 5th: the area of partnership and desire is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-06",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 6th: the area of partnership and desire is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 7th: the area of partnership and desire is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 8th: the area of partnership and desire is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-09",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 9th: the area of partnership and desire is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-10",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 10th: the area of partnership and desire is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-11",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 11th: the area of partnership and desire is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-07-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(7)) == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) sits in the 12th: the area of partnership and desire is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 7th (partnership and desire): this area carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 7th (partnership and desire): this area carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 7th (partnership and desire): this area carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 7th (partnership and desire): this area carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 7th (partnership and desire): this area carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 7th (partnership and desire): this area carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 7th (partnership and desire): this area carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 7th (partnership and desire): this area carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-07-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 7th (partnership and desire): this area carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(8)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 8th (raw sexuality and depth of intimacy): this area carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(8)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 8th (raw sexuality and depth of intimacy): this area carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(8)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 8th (raw sexuality and depth of intimacy): this area carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(8)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 8th (raw sexuality and depth of intimacy): this area carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(8)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 8th (raw sexuality and depth of intimacy): this area carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(8)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 8th (raw sexuality and depth of intimacy): this area carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(8)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 8th (raw sexuality and depth of intimacy): this area carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(8)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 8th (raw sexuality and depth of intimacy): this area carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-08-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(8)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 8th (raw sexuality and depth of intimacy): this area carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-01",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 1st: the area of bed pleasures and surrender is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 2nd: the area of bed pleasures and surrender is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-03",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 3rd: the area of bed pleasures and surrender is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-04",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 4th: the area of bed pleasures and surrender is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 5th: the area of bed pleasures and surrender is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-06",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 6th: the area of bed pleasures and surrender is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 7th: the area of bed pleasures and surrender is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 8th: the area of bed pleasures and surrender is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-09",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 9th: the area of bed pleasures and surrender is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-10",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 10th: the area of bed pleasures and surrender is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-11",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 11th: the area of bed pleasures and surrender is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2L-12-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(12)) == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) sits in the 12th: the area of bed pleasures and surrender is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 12th (bed pleasures and surrender): this area carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 12th (bed pleasures and surrender): this area carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 12th (bed pleasures and surrender): this area carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 12th (bed pleasures and surrender): this area carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 12th (bed pleasures and surrender): this area carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 12th (bed pleasures and surrender): this area carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 12th (bed pleasures and surrender): this area carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 12th (bed pleasures and surrender): this area carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2O-12-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 12th (bed pleasures and surrender): this area carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-01",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 1st: the inner side of sensuality and physical touch is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-02",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 2nd: the inner side of sensuality and physical touch is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-03",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 3rd: the inner side of sensuality and physical touch is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-04",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 4th: the inner side of sensuality and physical touch is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-05",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 5th: the inner side of sensuality and physical touch is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-06",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 6th: the inner side of sensuality and physical touch is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-07",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 7th: the inner side of sensuality and physical touch is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-08",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 8th: the inner side of sensuality and physical touch is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-09",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 9th: the inner side of sensuality and physical touch is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-10",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 10th: the inner side of sensuality and physical touch is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-11",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 11th: the inner side of sensuality and physical touch is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-02-12",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(2,'D9'),'D9') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 12th: the inner side of sensuality and physical touch is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 2nd (sensuality and physical touch): the inner side carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 2nd (sensuality and physical touch): the inner side carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 2nd (sensuality and physical touch): the inner side carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 2nd (sensuality and physical touch): the inner side carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 2nd (sensuality and physical touch): the inner side carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 2nd (sensuality and physical touch): the inner side carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 2nd (sensuality and physical touch): the inner side carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 2nd (sensuality and physical touch): the inner side carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-02-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 2nd (sensuality and physical touch): the inner side carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-01",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 1st: the inner side of romance, play and sensual chemistry is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-02",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 2nd: the inner side of romance, play and sensual chemistry is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-03",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 3rd: the inner side of romance, play and sensual chemistry is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-04",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 4th: the inner side of romance, play and sensual chemistry is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-05",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 5th: the inner side of romance, play and sensual chemistry is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-06",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 6th: the inner side of romance, play and sensual chemistry is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-07",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 7th: the inner side of romance, play and sensual chemistry is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-08",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 8th: the inner side of romance, play and sensual chemistry is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-09",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 9th: the inner side of romance, play and sensual chemistry is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-10",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 10th: the inner side of romance, play and sensual chemistry is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-11",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 11th: the inner side of romance, play and sensual chemistry is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-05-12",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(5,'D9'),'D9') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 5th lord in the 12th: the inner side of romance, play and sensual chemistry is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(5,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(5,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(5,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(5,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(5,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(5,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(5,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(5,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-05-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(5,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 5th (romance, play and sensual chemistry): the inner side carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-01",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 1st: the inner side of partnership and desire is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-02",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 2nd: the inner side of partnership and desire is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-03",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 3rd: the inner side of partnership and desire is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-04",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 4th: the inner side of partnership and desire is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-05",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 5th: the inner side of partnership and desire is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-06",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 6th: the inner side of partnership and desire is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-07",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 7th: the inner side of partnership and desire is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-08",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 8th: the inner side of partnership and desire is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-09",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 9th: the inner side of partnership and desire is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-10",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 10th: the inner side of partnership and desire is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-11",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 11th: the inner side of partnership and desire is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-07-12",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(7,'D9'),'D9') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 7th lord in the 12th: the inner side of partnership and desire is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 7th (partnership and desire): the inner side carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 7th (partnership and desire): the inner side carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 7th (partnership and desire): the inner side carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 7th (partnership and desire): the inner side carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 7th (partnership and desire): the inner side carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 7th (partnership and desire): the inner side carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 7th (partnership and desire): the inner side carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 7th (partnership and desire): the inner side carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-07-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 7th (partnership and desire): the inner side carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(8,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(8,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(8,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(8,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(8,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(8,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(8,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(8,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-08-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(8,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 8th (raw sexuality and depth of intimacy): the inner side carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-01",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 1st: the inner side of bed pleasures and surrender is expressed openly through the self, with personal magnetism.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-02",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 2nd: the inner side of bed pleasures and surrender is tied to touch, voice, comfort and family values.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-03",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 3rd: the inner side of bed pleasures and surrender is approached through initiative, exploration and conversation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-04",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 4th: the inner side of bed pleasures and surrender is dependent on emotional safety, privacy and a secure home.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-05",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 5th: the inner side of bed pleasures and surrender is playful, romantic and creative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-06",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 6th: the inner side of bed pleasures and surrender is mixed with service, health or friction, and best served by clear routines.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-07",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 7th: the inner side of bed pleasures and surrender is centred on the partner and mutual desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-08",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 8th: the inner side of bed pleasures and surrender is intense, private and transformative.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-09",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 9th: the inner side of bed pleasures and surrender is linked to belief, ethics, mentors or foreign influences.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-10",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 10th: the inner side of bed pleasures and surrender is balanced against public image and duty, with private life kept separate.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-11",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 11th: the inner side of bed pleasures and surrender is fulfilled through friendship, shared interests and a wide social circle.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2LN-12-12",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(12,'D9'),'D9') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 12th lord in the 12th: the inner side of bed pleasures and surrender is turned towards privacy, surrender and bed pleasures.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Sun' in planets_in(12,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 12th (bed pleasures and surrender): the inner side carries pride, warmth and a need for admiration.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Moon' in planets_in(12,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 12th (bed pleasures and surrender): the inner side carries emotional receptivity and a need for comfort.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mars' in planets_in(12,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 12th (bed pleasures and surrender): the inner side carries passion, drive and directness.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Mercury' in planets_in(12,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 12th (bed pleasures and surrender): the inner side carries talk, curiosity and mental stimulation.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Jupiter' in planets_in(12,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 12th (bed pleasures and surrender): the inner side carries generosity, goodwill and growth.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Venus' in planets_in(12,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 12th (bed pleasures and surrender): the inner side carries sensuality, charm and pleasure.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Saturn' in planets_in(12,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 12th (bed pleasures and surrender): the inner side carries reserve, restraint and slow-building trust.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Rahu' in planets_in(12,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 12th (bed pleasures and surrender): the inner side carries intensity, novelty and unconventional desire.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "S2ON-12-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "'Ketu' in planets_in(12,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 12th (bed pleasures and surrender): the inner side carries detachment, intuition and withdrawal.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MOON-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "conj('Sun','Moon') and orb('Sun','Moon') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Moon, within 3 degrees (tight combustion, the strongest merging of the two themes): mind and self-expression are fused. Strong will and emotion move together, with focus and some inner pressure. Moon's emotional independence is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MOON-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "conj('Sun','Moon') and 3 <= orb('Sun','Moon') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Moon, 3 to 8 degrees apart (moderate combustion, a noticeable blending): mind and self-expression are fused. Strong will and emotion move together, with focus and some inner pressure. Moon's emotional independence blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MOON-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "conj('Sun','Moon') and 8 <= orb('Sun','Moon') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Moon, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): mind and self-expression are fused. Strong will and emotion move together, with focus and some inner pressure.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MOON-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "conj('Sun','Moon') and orb('Sun','Moon') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Moon share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "conj('Sun','Moon','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Moon in the Navamsa: mind and self-expression are fused. Strong will and emotion move together, with focus and some inner pressure.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MARS-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "conj('Sun','Mars') and orb('Sun','Mars') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Mars, within 3 degrees (tight combustion, the strongest merging of the two themes): forceful, courageous and competitive. Great energy that benefits from a clear outlet. Mars's independent drive is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MARS-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "conj('Sun','Mars') and 3 <= orb('Sun','Mars') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mars, 3 to 8 degrees apart (moderate combustion, a noticeable blending): forceful, courageous and competitive. Great energy that benefits from a clear outlet. Mars's independent drive blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MARS-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "conj('Sun','Mars') and 8 <= orb('Sun','Mars') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mars, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): forceful, courageous and competitive. Great energy that benefits from a clear outlet.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MARS-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "conj('Sun','Mars') and orb('Sun','Mars') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Mars share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-MARS",
+"chart": "D9",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "conj('Sun','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mars in the Navamsa: forceful, courageous and competitive. Great energy that benefits from a clear outlet.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-JUPITER-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "conj('Sun','Jupiter') and orb('Sun','Jupiter') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Jupiter, within 3 degrees (tight combustion, the strongest merging of the two themes): principled, optimistic and respected. Wisdom and authority support each other. Jupiter's independent counsel and optimism is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-JUPITER-MOD",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "conj('Sun','Jupiter') and 3 <= orb('Sun','Jupiter') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Jupiter, 3 to 8 degrees apart (moderate combustion, a noticeable blending): principled, optimistic and respected. Wisdom and authority support each other. Jupiter's independent counsel and optimism blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-JUPITER-MILD",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "conj('Sun','Jupiter') and 8 <= orb('Sun','Jupiter') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Jupiter, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): principled, optimistic and respected. Wisdom and authority support each other.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-JUPITER-WIDE",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "conj('Sun','Jupiter') and orb('Sun','Jupiter') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Jupiter share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-JUPITER",
+"chart": "D9",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "conj('Sun','Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Jupiter in the Navamsa: principled, optimistic and respected. Wisdom and authority support each other.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MERCURY-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "conj('Sun','Mercury') and orb('Sun','Mercury') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Mercury, within 3 degrees (tight combustion, the strongest merging of the two themes): a sharp, analytical and authoritative intellect (Budhaditya combination). Mercury's own voice blends with the ego and visibility of the Sun. Mercury's independent thought and speech is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MERCURY-MOD",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "conj('Sun','Mercury') and 3 <= orb('Sun','Mercury') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mercury, 3 to 8 degrees apart (moderate combustion, a noticeable blending): a sharp, analytical and authoritative intellect (Budhaditya combination). Mercury's own voice blends with the ego and visibility of the Sun. Mercury's independent thought and speech blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MERCURY-MILD",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "conj('Sun','Mercury') and 8 <= orb('Sun','Mercury') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mercury, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): a sharp, analytical and authoritative intellect (Budhaditya combination). Mercury's own voice blends with the ego and visibility of the Sun.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-MERCURY-WIDE",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "conj('Sun','Mercury') and orb('Sun','Mercury') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Mercury share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "conj('Sun','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Mercury in the Navamsa: a sharp, analytical and authoritative intellect (Budhaditya combination). Mercury's own voice blends with the ego and visibility of the Sun.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-VENUS-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "conj('Sun','Venus') and orb('Sun','Venus') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Venus, within 3 degrees (tight combustion, the strongest merging of the two themes): charm with pride. Taste and creativity are present, and Venus needs room to keep its own voice. Venus's independent taste and affection is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-VENUS-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "conj('Sun','Venus') and 3 <= orb('Sun','Venus') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Venus, 3 to 8 degrees apart (moderate combustion, a noticeable blending): charm with pride. Taste and creativity are present, and Venus needs room to keep its own voice. Venus's independent taste and affection blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-VENUS-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "conj('Sun','Venus') and 8 <= orb('Sun','Venus') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Venus, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): charm with pride. Taste and creativity are present, and Venus needs room to keep its own voice.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-VENUS-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "conj('Sun','Venus') and orb('Sun','Venus') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Venus share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "conj('Sun','Venus','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Venus in the Navamsa: charm with pride. Taste and creativity are present, and Venus needs room to keep its own voice.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "conj('Sun','Saturn') and orb('Sun','Saturn') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Saturn, within 3 degrees (tight combustion, the strongest merging of the two themes): serious, dutiful and self-disciplined. Confidence builds slowly and holds. Saturn's independent discipline is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-SATURN-MOD",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "conj('Sun','Saturn') and 3 <= orb('Sun','Saturn') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Saturn, 3 to 8 degrees apart (moderate combustion, a noticeable blending): serious, dutiful and self-disciplined. Confidence builds slowly and holds. Saturn's independent discipline blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-SATURN-MILD",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "conj('Sun','Saturn') and 8 <= orb('Sun','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): serious, dutiful and self-disciplined. Confidence builds slowly and holds.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "conj('Sun','Saturn') and orb('Sun','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-SATURN",
+"chart": "D9",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "conj('Sun','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Saturn in the Navamsa: serious, dutiful and self-disciplined. Confidence builds slowly and holds.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "conj('Sun','Rahu') and orb('Sun','Rahu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Rahu, within 3 degrees (tight combustion, the strongest merging of the two themes): strong ambition for recognition and an unconventional self-image. Identity is tested and refined. Rahu's ambition is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-RAHU-MOD",
+"chart": "D1",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "conj('Sun','Rahu') and 3 <= orb('Sun','Rahu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Rahu, 3 to 8 degrees apart (moderate combustion, a noticeable blending): strong ambition for recognition and an unconventional self-image. Identity is tested and refined. Rahu's ambition blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-RAHU-MILD",
+"chart": "D1",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "conj('Sun','Rahu') and 8 <= orb('Sun','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): strong ambition for recognition and an unconventional self-image. Identity is tested and refined.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "conj('Sun','Rahu') and orb('Sun','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-RAHU",
+"chart": "D9",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "conj('Sun','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Rahu in the Navamsa: strong ambition for recognition and an unconventional self-image. Identity is tested and refined.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "conj('Sun','Ketu') and orb('Sun','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Sun with Ketu, within 3 degrees (tight combustion, the strongest merging of the two themes): detached from display, inward and spiritually inclined. Recognition is not the main motive. Ketu's detachment is strongly merged with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-KETU-MOD",
+"chart": "D1",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "conj('Sun','Ketu') and 3 <= orb('Sun','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Ketu, 3 to 8 degrees apart (moderate combustion, a noticeable blending): detached from display, inward and spiritually inclined. Recognition is not the main motive. Ketu's detachment blends noticeably with solar ego and visibility.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-KETU-MILD",
+"chart": "D1",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "conj('Sun','Ketu') and 8 <= orb('Sun','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone and alignment with the Sun): detached from display, inward and spiritually inclined. Recognition is not the main motive.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SUN-KETU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "conj('Sun','Ketu') and orb('Sun','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sun and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SUN-KETU",
+"chart": "D9",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "conj('Sun','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun with Ketu in the Navamsa: detached from display, inward and spiritually inclined. Recognition is not the main motive.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MARS-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "conj('Moon','Mars') and orb('Moon','Mars') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Mars, within 3 degrees (the strongest merging of the two themes): passionate, emotionally quick and protective. Feelings turn into action fast, so pausing helps. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MARS-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "conj('Moon','Mars') and 3 <= orb('Moon','Mars') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mars, 3 to 8 degrees apart (a noticeable blending): passionate, emotionally quick and protective. Feelings turn into action fast, so pausing helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MARS-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "conj('Moon','Mars') and 8 <= orb('Moon','Mars') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mars, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): passionate, emotionally quick and protective. Feelings turn into action fast, so pausing helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MARS-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "conj('Moon','Mars') and orb('Moon','Mars') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Mars share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-MARS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "conj('Moon','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mars in the Navamsa: passionate, emotionally quick and protective. Feelings turn into action fast, so pausing helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MERCURY-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "conj('Moon','Mercury') and orb('Moon','Mercury') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Mercury, within 3 degrees (the strongest merging of the two themes): quick, curious and emotionally articulate. Mind and feelings talk to each other constantly. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MERCURY-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "conj('Moon','Mercury') and 3 <= orb('Moon','Mercury') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mercury, 3 to 8 degrees apart (a noticeable blending): quick, curious and emotionally articulate. Mind and feelings talk to each other constantly.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MERCURY-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "conj('Moon','Mercury') and 8 <= orb('Moon','Mercury') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mercury, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): quick, curious and emotionally articulate. Mind and feelings talk to each other constantly.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-MERCURY-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "conj('Moon','Mercury') and orb('Moon','Mercury') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Mercury share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "conj('Moon','Mercury','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Mercury in the Navamsa: quick, curious and emotionally articulate. Mind and feelings talk to each other constantly.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-VENUS-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "conj('Moon','Venus') and orb('Moon','Venus') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Venus, within 3 degrees (the strongest merging of the two themes): tender, affectionate and comfort-loving. Strong appreciation of beauty and closeness. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-VENUS-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "conj('Moon','Venus') and 3 <= orb('Moon','Venus') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Venus, 3 to 8 degrees apart (a noticeable blending): tender, affectionate and comfort-loving. Strong appreciation of beauty and closeness.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-VENUS-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "conj('Moon','Venus') and 8 <= orb('Moon','Venus') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Venus, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): tender, affectionate and comfort-loving. Strong appreciation of beauty and closeness.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-VENUS-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "conj('Moon','Venus') and orb('Moon','Venus') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Venus share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "conj('Moon','Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Venus in the Navamsa: tender, affectionate and comfort-loving. Strong appreciation of beauty and closeness.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Saturn') and orb('Moon','Saturn') < 3",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Saturn, within 3 degrees (the strongest merging of the two themes): emotionally reserved, mature and dutiful. Feelings are slow to open and very steady once they do. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-SATURN-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Saturn') and 3 <= orb('Moon','Saturn') < 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Saturn, 3 to 8 degrees apart (a noticeable blending): emotionally reserved, mature and dutiful. Feelings are slow to open and very steady once they do.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-SATURN-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Saturn') and 8 <= orb('Moon','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): emotionally reserved, mature and dutiful. Feelings are slow to open and very steady once they do.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Saturn') and orb('Moon','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-SATURN",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Saturn','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Saturn in the Navamsa: emotionally reserved, mature and dutiful. Feelings are slow to open and very steady once they do.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Rahu') and orb('Moon','Rahu') < 3",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Rahu, within 3 degrees (the strongest merging of the two themes): intense, restless feelings and a magnetic, unconventional pull. Grounding routines help. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-RAHU-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Rahu') and 3 <= orb('Moon','Rahu') < 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Rahu, 3 to 8 degrees apart (a noticeable blending): intense, restless feelings and a magnetic, unconventional pull. Grounding routines help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-RAHU-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Rahu') and 8 <= orb('Moon','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): intense, restless feelings and a magnetic, unconventional pull. Grounding routines help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Rahu') and orb('Moon','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-RAHU",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "conj('Moon','Rahu','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Rahu in the Navamsa: intense, restless feelings and a magnetic, unconventional pull. Grounding routines help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "conj('Moon','Ketu') and orb('Moon','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Moon with Ketu, within 3 degrees (the strongest merging of the two themes): sensitive, intuitive and detached. Emotional needs can be hard to name, and the inner life is rich. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-KETU-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "conj('Moon','Ketu') and 3 <= orb('Moon','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Ketu, 3 to 8 degrees apart (a noticeable blending): sensitive, intuitive and detached. Emotional needs can be hard to name, and the inner life is rich.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-KETU-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "conj('Moon','Ketu') and 8 <= orb('Moon','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): sensitive, intuitive and detached. Emotional needs can be hard to name, and the inner life is rich.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MOON-KETU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "conj('Moon','Ketu') and orb('Moon','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MOON-KETU",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "conj('Moon','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon with Ketu in the Navamsa: sensitive, intuitive and detached. Emotional needs can be hard to name, and the inner life is rich.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-MERCURY-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "conj('Mars','Mercury') and orb('Mars','Mercury') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Mercury, within 3 degrees (the strongest merging of the two themes): sharp, argumentative wit and quick decisions. Strong for technical or debating work. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-MERCURY-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "conj('Mars','Mercury') and 3 <= orb('Mars','Mercury') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Mercury, 3 to 8 degrees apart (a noticeable blending): sharp, argumentative wit and quick decisions. Strong for technical or debating work.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-MERCURY-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "conj('Mars','Mercury') and 8 <= orb('Mars','Mercury') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Mercury, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): sharp, argumentative wit and quick decisions. Strong for technical or debating work.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-MERCURY-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "conj('Mars','Mercury') and orb('Mars','Mercury') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Mercury share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "conj('Mars','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Mercury in the Navamsa: sharp, argumentative wit and quick decisions. Strong for technical or debating work.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-JUPITER-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "conj('Mars','Jupiter') and orb('Mars','Jupiter') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Jupiter, within 3 degrees (the strongest merging of the two themes): action guided by principle (Guru-Mangala). Energy, courage and judgement work together. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-JUPITER-MOD",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "conj('Mars','Jupiter') and 3 <= orb('Mars','Jupiter') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Jupiter, 3 to 8 degrees apart (a noticeable blending): action guided by principle (Guru-Mangala). Energy, courage and judgement work together.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-JUPITER-MILD",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "conj('Mars','Jupiter') and 8 <= orb('Mars','Jupiter') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Jupiter, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): action guided by principle (Guru-Mangala). Energy, courage and judgement work together.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-JUPITER-WIDE",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "conj('Mars','Jupiter') and orb('Mars','Jupiter') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Jupiter share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-JUPITER",
+"chart": "D9",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "conj('Mars','Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Jupiter in the Navamsa: action guided by principle (Guru-Mangala). Energy, courage and judgement work together.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-VENUS-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "conj('Mars','Venus') and orb('Mars','Venus') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Venus, within 3 degrees (the strongest merging of the two themes): passionate and sensual, with strong desire and attraction. Drive and pleasure are tightly linked, and balance keeps it healthy. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-VENUS-MOD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "conj('Mars','Venus') and 3 <= orb('Mars','Venus') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Venus, 3 to 8 degrees apart (a noticeable blending): passionate and sensual, with strong desire and attraction. Drive and pleasure are tightly linked, and balance keeps it healthy.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-VENUS-MILD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "conj('Mars','Venus') and 8 <= orb('Mars','Venus') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Venus, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): passionate and sensual, with strong desire and attraction. Drive and pleasure are tightly linked, and balance keeps it healthy.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-VENUS-WIDE",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "conj('Mars','Venus') and orb('Mars','Venus') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Venus share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-VENUS",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "conj('Mars','Venus','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Venus in the Navamsa: passionate and sensual, with strong desire and attraction. Drive and pleasure are tightly linked, and balance keeps it healthy.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "conj('Mars','Saturn') and orb('Mars','Saturn') < 3",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Saturn, within 3 degrees (the strongest merging of the two themes): disciplined but tense. Great stamina and endurance, with a risk of suppressed frustration. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-SATURN-MOD",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "conj('Mars','Saturn') and 3 <= orb('Mars','Saturn') < 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Saturn, 3 to 8 degrees apart (a noticeable blending): disciplined but tense. Great stamina and endurance, with a risk of suppressed frustration.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-SATURN-MILD",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "conj('Mars','Saturn') and 8 <= orb('Mars','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): disciplined but tense. Great stamina and endurance, with a risk of suppressed frustration.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "conj('Mars','Saturn') and orb('Mars','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-SATURN",
+"chart": "D9",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "conj('Mars','Saturn','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Saturn in the Navamsa: disciplined but tense. Great stamina and endurance, with a risk of suppressed frustration.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "conj('Mars','Rahu') and orb('Mars','Rahu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Rahu, within 3 degrees (the strongest merging of the two themes): bold, risk-taking and intense. Strong drive that needs deliberate channelling. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-RAHU-MOD",
+"chart": "D1",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "conj('Mars','Rahu') and 3 <= orb('Mars','Rahu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Rahu, 3 to 8 degrees apart (a noticeable blending): bold, risk-taking and intense. Strong drive that needs deliberate channelling.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-RAHU-MILD",
+"chart": "D1",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "conj('Mars','Rahu') and 8 <= orb('Mars','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): bold, risk-taking and intense. Strong drive that needs deliberate channelling.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "conj('Mars','Rahu') and orb('Mars','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-RAHU",
+"chart": "D9",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "conj('Mars','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Rahu in the Navamsa: bold, risk-taking and intense. Strong drive that needs deliberate channelling.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "conj('Mars','Ketu') and orb('Mars','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mars with Ketu, within 3 degrees (the strongest merging of the two themes): sudden, detached or impulsive drive. Courage comes in bursts and is often technical or spiritual. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-KETU-MOD",
+"chart": "D1",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "conj('Mars','Ketu') and 3 <= orb('Mars','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Ketu, 3 to 8 degrees apart (a noticeable blending): sudden, detached or impulsive drive. Courage comes in bursts and is often technical or spiritual.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-KETU-MILD",
+"chart": "D1",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "conj('Mars','Ketu') and 8 <= orb('Mars','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): sudden, detached or impulsive drive. Courage comes in bursts and is often technical or spiritual.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MARS-KETU-WIDE",
+"chart": "D1",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "conj('Mars','Ketu') and orb('Mars','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mars and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MARS-KETU",
+"chart": "D9",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "conj('Mars','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars with Ketu in the Navamsa: sudden, detached or impulsive drive. Courage comes in bursts and is often technical or spiritual.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-JUPITER-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "conj('Mercury','Jupiter') and orb('Mercury','Jupiter') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury with Jupiter, within 3 degrees (the strongest merging of the two themes): thoughtful, wise and well-informed. Good for teaching, advising and counsel. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-JUPITER-MOD",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "conj('Mercury','Jupiter') and 3 <= orb('Mercury','Jupiter') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Jupiter, 3 to 8 degrees apart (a noticeable blending): thoughtful, wise and well-informed. Good for teaching, advising and counsel.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-JUPITER-MILD",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "conj('Mercury','Jupiter') and 8 <= orb('Mercury','Jupiter') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Jupiter, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): thoughtful, wise and well-informed. Good for teaching, advising and counsel.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-JUPITER-WIDE",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "conj('Mercury','Jupiter') and orb('Mercury','Jupiter') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury and Jupiter share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MERCURY-JUPITER",
+"chart": "D9",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "conj('Mercury','Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Jupiter in the Navamsa: thoughtful, wise and well-informed. Good for teaching, advising and counsel.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-VENUS-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "conj('Mercury','Venus') and orb('Mercury','Venus') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury with Venus, within 3 degrees (the strongest merging of the two themes): charming speech, artistic and diplomatic. Wit and taste combine. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-VENUS-MOD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "conj('Mercury','Venus') and 3 <= orb('Mercury','Venus') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Venus, 3 to 8 degrees apart (a noticeable blending): charming speech, artistic and diplomatic. Wit and taste combine.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-VENUS-MILD",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "conj('Mercury','Venus') and 8 <= orb('Mercury','Venus') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Venus, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): charming speech, artistic and diplomatic. Wit and taste combine.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-VENUS-WIDE",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "conj('Mercury','Venus') and orb('Mercury','Venus') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury and Venus share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MERCURY-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "conj('Mercury','Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Venus in the Navamsa: charming speech, artistic and diplomatic. Wit and taste combine.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "conj('Mercury','Saturn') and orb('Mercury','Saturn') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury with Saturn, within 3 degrees (the strongest merging of the two themes): serious, methodical thought. Slow to speak, thorough and dependable. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-SATURN-MOD",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "conj('Mercury','Saturn') and 3 <= orb('Mercury','Saturn') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Saturn, 3 to 8 degrees apart (a noticeable blending): serious, methodical thought. Slow to speak, thorough and dependable.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-SATURN-MILD",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "conj('Mercury','Saturn') and 8 <= orb('Mercury','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): serious, methodical thought. Slow to speak, thorough and dependable.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "conj('Mercury','Saturn') and orb('Mercury','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MERCURY-SATURN",
+"chart": "D9",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "conj('Mercury','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Saturn in the Navamsa: serious, methodical thought. Slow to speak, thorough and dependable.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "conj('Mercury','Rahu') and orb('Mercury','Rahu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury with Rahu, within 3 degrees (the strongest merging of the two themes): inventive, restless and unconventional thinking. Great for technology, with a need to verify facts. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-RAHU-MOD",
+"chart": "D1",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "conj('Mercury','Rahu') and 3 <= orb('Mercury','Rahu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Rahu, 3 to 8 degrees apart (a noticeable blending): inventive, restless and unconventional thinking. Great for technology, with a need to verify facts.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-RAHU-MILD",
+"chart": "D1",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "conj('Mercury','Rahu') and 8 <= orb('Mercury','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): inventive, restless and unconventional thinking. Great for technology, with a need to verify facts.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "conj('Mercury','Rahu') and orb('Mercury','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MERCURY-RAHU",
+"chart": "D9",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "conj('Mercury','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Rahu in the Navamsa: inventive, restless and unconventional thinking. Great for technology, with a need to verify facts.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "conj('Mercury','Ketu') and orb('Mercury','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury with Ketu, within 3 degrees (the strongest merging of the two themes): intuitive, research-minded and quiet. Insight comes in flashes. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-KETU-MOD",
+"chart": "D1",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "conj('Mercury','Ketu') and 3 <= orb('Mercury','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Ketu, 3 to 8 degrees apart (a noticeable blending): intuitive, research-minded and quiet. Insight comes in flashes.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-KETU-MILD",
+"chart": "D1",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "conj('Mercury','Ketu') and 8 <= orb('Mercury','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): intuitive, research-minded and quiet. Insight comes in flashes.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-MERCURY-KETU-WIDE",
+"chart": "D1",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "conj('Mercury','Ketu') and orb('Mercury','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mercury and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-MERCURY-KETU",
+"chart": "D9",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "conj('Mercury','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury with Ketu in the Navamsa: intuitive, research-minded and quiet. Insight comes in flashes.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-VENUS-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "conj('Jupiter','Venus') and orb('Jupiter','Venus') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Jupiter with Venus, within 3 degrees (the strongest merging of the two themes): refined, generous and values-driven. Pleasure is balanced with ethics, and relationships grow with goodwill. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-VENUS-MOD",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "conj('Jupiter','Venus') and 3 <= orb('Jupiter','Venus') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Venus, 3 to 8 degrees apart (a noticeable blending): refined, generous and values-driven. Pleasure is balanced with ethics, and relationships grow with goodwill.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-VENUS-MILD",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "conj('Jupiter','Venus') and 8 <= orb('Jupiter','Venus') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Venus, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): refined, generous and values-driven. Pleasure is balanced with ethics, and relationships grow with goodwill.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-VENUS-WIDE",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "conj('Jupiter','Venus') and orb('Jupiter','Venus') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter and Venus share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-JUPITER-VENUS",
+"chart": "D9",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "conj('Jupiter','Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Venus in the Navamsa: refined, generous and values-driven. Pleasure is balanced with ethics, and relationships grow with goodwill.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "conj('Jupiter','Saturn') and orb('Jupiter','Saturn') < 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Jupiter with Saturn, within 3 degrees (the strongest merging of the two themes): wisdom with discipline. Slow, steady growth and a strong sense of duty. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-SATURN-MOD",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "conj('Jupiter','Saturn') and 3 <= orb('Jupiter','Saturn') < 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Saturn, 3 to 8 degrees apart (a noticeable blending): wisdom with discipline. Slow, steady growth and a strong sense of duty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-SATURN-MILD",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "conj('Jupiter','Saturn') and 8 <= orb('Jupiter','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): wisdom with discipline. Slow, steady growth and a strong sense of duty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "conj('Jupiter','Saturn') and orb('Jupiter','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-JUPITER-SATURN",
+"chart": "D9",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "conj('Jupiter','Saturn','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Saturn in the Navamsa: wisdom with discipline. Slow, steady growth and a strong sense of duty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "conj('Jupiter','Rahu') and orb('Jupiter','Rahu') < 3",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "Jupiter with Rahu, within 3 degrees (the strongest merging of the two themes): bold, unconventional ideas and a large appetite for growth (Guru Chandala). Beliefs are questioned and rebuilt, and discernment helps. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-RAHU-MOD",
+"chart": "D1",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "conj('Jupiter','Rahu') and 3 <= orb('Jupiter','Rahu') < 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Rahu, 3 to 8 degrees apart (a noticeable blending): bold, unconventional ideas and a large appetite for growth (Guru Chandala). Beliefs are questioned and rebuilt, and discernment helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-RAHU-MILD",
+"chart": "D1",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "conj('Jupiter','Rahu') and 8 <= orb('Jupiter','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): bold, unconventional ideas and a large appetite for growth (Guru Chandala). Beliefs are questioned and rebuilt, and discernment helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "conj('Jupiter','Rahu') and orb('Jupiter','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-JUPITER-RAHU",
+"chart": "D9",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "conj('Jupiter','Rahu','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Rahu in the Navamsa: bold, unconventional ideas and a large appetite for growth (Guru Chandala). Beliefs are questioned and rebuilt, and discernment helps.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+5,
+6,
+15
+],
+"cond": "conj('Jupiter','Ketu') and orb('Jupiter','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Jupiter with Ketu, within 3 degrees (the strongest merging of the two themes): spiritual, philosophical and detached. Knowledge is inner, intuitive and non-material. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-KETU-MOD",
+"chart": "D1",
+"sec": [
+5,
+6,
+15
+],
+"cond": "conj('Jupiter','Ketu') and 3 <= orb('Jupiter','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Ketu, 3 to 8 degrees apart (a noticeable blending): spiritual, philosophical and detached. Knowledge is inner, intuitive and non-material.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-KETU-MILD",
+"chart": "D1",
+"sec": [
+5,
+6,
+15
+],
+"cond": "conj('Jupiter','Ketu') and 8 <= orb('Jupiter','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): spiritual, philosophical and detached. Knowledge is inner, intuitive and non-material.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-JUPITER-KETU-WIDE",
+"chart": "D1",
+"sec": [
+5,
+6,
+15
+],
+"cond": "conj('Jupiter','Ketu') and orb('Jupiter','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-JUPITER-KETU",
+"chart": "D9",
+"sec": [
+5,
+6,
+15
+],
+"cond": "conj('Jupiter','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter with Ketu in the Navamsa: spiritual, philosophical and detached. Knowledge is inner, intuitive and non-material.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-SATURN-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "conj('Venus','Saturn') and orb('Venus','Saturn') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Venus with Saturn, within 3 degrees (the strongest merging of the two themes): serious, loyal and reserved in love. Affection builds slowly and lasts, with a risk of restraint or delay. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-SATURN-MOD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "conj('Venus','Saturn') and 3 <= orb('Venus','Saturn') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Saturn, 3 to 8 degrees apart (a noticeable blending): serious, loyal and reserved in love. Affection builds slowly and lasts, with a risk of restraint or delay.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-SATURN-MILD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "conj('Venus','Saturn') and 8 <= orb('Venus','Saturn') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Saturn, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): serious, loyal and reserved in love. Affection builds slowly and lasts, with a risk of restraint or delay.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-SATURN-WIDE",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "conj('Venus','Saturn') and orb('Venus','Saturn') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus and Saturn share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-VENUS-SATURN",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "conj('Venus','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Saturn in the Navamsa: serious, loyal and reserved in love. Affection builds slowly and lasts, with a risk of restraint or delay.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "conj('Venus','Rahu') and orb('Venus','Rahu') < 3",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "Venus with Rahu, within 3 degrees (the strongest merging of the two themes): strong, unconventional desire and attraction to the unusual. Pleasure seeking is intense, and boundaries help. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-RAHU-MOD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "conj('Venus','Rahu') and 3 <= orb('Venus','Rahu') < 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Rahu, 3 to 8 degrees apart (a noticeable blending): strong, unconventional desire and attraction to the unusual. Pleasure seeking is intense, and boundaries help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-RAHU-MILD",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "conj('Venus','Rahu') and 8 <= orb('Venus','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): strong, unconventional desire and attraction to the unusual. Pleasure seeking is intense, and boundaries help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "conj('Venus','Rahu') and orb('Venus','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-VENUS-RAHU",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "conj('Venus','Rahu','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Rahu in the Navamsa: strong, unconventional desire and attraction to the unusual. Pleasure seeking is intense, and boundaries help.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "conj('Venus','Ketu') and orb('Venus','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Venus with Ketu, within 3 degrees (the strongest merging of the two themes): detached from showy pleasure, deeply private and intuitive in love. Fulfilment comes through meaning more than novelty. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-KETU-MOD",
+"chart": "D1",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "conj('Venus','Ketu') and 3 <= orb('Venus','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Ketu, 3 to 8 degrees apart (a noticeable blending): detached from showy pleasure, deeply private and intuitive in love. Fulfilment comes through meaning more than novelty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-KETU-MILD",
+"chart": "D1",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "conj('Venus','Ketu') and 8 <= orb('Venus','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): detached from showy pleasure, deeply private and intuitive in love. Fulfilment comes through meaning more than novelty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-VENUS-KETU-WIDE",
+"chart": "D1",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "conj('Venus','Ketu') and orb('Venus','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Venus and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-VENUS-KETU",
+"chart": "D9",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "conj('Venus','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus with Ketu in the Navamsa: detached from showy pleasure, deeply private and intuitive in love. Fulfilment comes through meaning more than novelty.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-RAHU-TIGHT",
+"chart": "D1",
+"sec": [
+9,
+11,
+14
+],
+"cond": "conj('Saturn','Rahu') and orb('Saturn','Rahu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Saturn with Rahu, within 3 degrees (the strongest merging of the two themes): heavy ambition and endurance under pressure. Slow, hard-won gains with great persistence. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-RAHU-MOD",
+"chart": "D1",
+"sec": [
+9,
+11,
+14
+],
+"cond": "conj('Saturn','Rahu') and 3 <= orb('Saturn','Rahu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Rahu, 3 to 8 degrees apart (a noticeable blending): heavy ambition and endurance under pressure. Slow, hard-won gains with great persistence.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-RAHU-MILD",
+"chart": "D1",
+"sec": [
+9,
+11,
+14
+],
+"cond": "conj('Saturn','Rahu') and 8 <= orb('Saturn','Rahu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Rahu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): heavy ambition and endurance under pressure. Slow, hard-won gains with great persistence.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-RAHU-WIDE",
+"chart": "D1",
+"sec": [
+9,
+11,
+14
+],
+"cond": "conj('Saturn','Rahu') and orb('Saturn','Rahu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Saturn and Rahu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SATURN-RAHU",
+"chart": "D9",
+"sec": [
+9,
+11,
+14
+],
+"cond": "conj('Saturn','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Rahu in the Navamsa: heavy ambition and endurance under pressure. Slow, hard-won gains with great persistence.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-KETU-TIGHT",
+"chart": "D1",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "conj('Saturn','Ketu') and orb('Saturn','Ketu') < 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Saturn with Ketu, within 3 degrees (the strongest merging of the two themes): austere, detached and spiritually serious. Letting go becomes a discipline. These two tend to work together when events unfold, especially in their periods.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-KETU-MOD",
+"chart": "D1",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "conj('Saturn','Ketu') and 3 <= orb('Saturn','Ketu') < 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Ketu, 3 to 8 degrees apart (a noticeable blending): austere, detached and spiritually serious. Letting go becomes a discipline.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-KETU-MILD",
+"chart": "D1",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "conj('Saturn','Ketu') and 8 <= orb('Saturn','Ketu') < 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Ketu, 8 to 14 degrees apart (mild influence, mostly colouring style and tone): austere, detached and spiritually serious. Letting go becomes a discipline.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJ-SATURN-KETU-WIDE",
+"chart": "D1",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "conj('Saturn','Ketu') and orb('Saturn','Ketu') >= 14",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Saturn and Ketu share a sign but stand more than 14 degrees apart: their themes link only loosely, as a background tone.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add). Orb tiers: user rule (under 3, 3 to 8, 8 to 14 degrees)",
+"status": "draft"
+},
+{
+"id": "CJN-SATURN-KETU",
+"chart": "D9",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "conj('Saturn','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn with Ketu in the Navamsa: austere, detached and spiritually serious. Letting go becomes a discipline.",
+"tier": "classical-general",
+"src": "Graha yuti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "aspects_pl('Sun','Moon')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Moon: adds pride and a wish for recognition to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-MARS",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "aspects_pl('Sun','Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Mars: adds pride and a wish for recognition to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "aspects_pl('Sun','Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Mercury: adds pride and a wish for recognition to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-JUPITER",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "aspects_pl('Sun','Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Jupiter: adds pride and a wish for recognition to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-VENUS",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "aspects_pl('Sun','Venus')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Venus: adds pride and a wish for recognition to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-SATURN",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "aspects_pl('Sun','Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Saturn: adds pride and a wish for recognition to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-RAHU",
+"chart": "D1",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "aspects_pl('Sun','Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Rahu: adds pride and a wish for recognition to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SUN-KETU",
+"chart": "D1",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "aspects_pl('Sun','Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Ketu: adds pride and a wish for recognition to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-SUN",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Sun: adds feeling and sensitivity to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-MARS",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Mars: adds feeling and sensitivity to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "aspects_pl('Moon','Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Mercury: adds feeling and sensitivity to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-JUPITER",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+5,
+6,
+17
+],
+"cond": "aspects_pl('Moon','Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Jupiter: adds feeling and sensitivity to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-VENUS",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "aspects_pl('Moon','Venus')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Venus: adds feeling and sensitivity to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-SATURN",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Saturn: adds feeling and sensitivity to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-RAHU",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Rahu: adds feeling and sensitivity to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MOON-KETU",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Ketu: adds feeling and sensitivity to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-SUN",
+"chart": "D1",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "aspects_pl('Mars','Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Sun: adds heat, drive and urgency to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "aspects_pl('Mars','Moon')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Moon: adds heat, drive and urgency to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "aspects_pl('Mars','Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Mercury: adds heat, drive and urgency to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-JUPITER",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "aspects_pl('Mars','Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Jupiter: adds heat, drive and urgency to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-VENUS",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "aspects_pl('Mars','Venus')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Venus: adds heat, drive and urgency to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-SATURN",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "aspects_pl('Mars','Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Saturn: adds heat, drive and urgency to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-RAHU",
+"chart": "D1",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "aspects_pl('Mars','Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Rahu: adds heat, drive and urgency to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MARS-KETU",
+"chart": "D1",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "aspects_pl('Mars','Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Ketu: adds heat, drive and urgency to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-SUN",
+"chart": "D1",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "aspects_pl('Mercury','Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Sun: adds talk and curiosity to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "aspects_pl('Mercury','Moon')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Moon: adds talk and curiosity to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-MARS",
+"chart": "D1",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "aspects_pl('Mercury','Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Mars: adds talk and curiosity to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-JUPITER",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "aspects_pl('Mercury','Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Jupiter: adds talk and curiosity to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-VENUS",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "aspects_pl('Mercury','Venus')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Venus: adds talk and curiosity to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-SATURN",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "aspects_pl('Mercury','Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Saturn: adds talk and curiosity to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-RAHU",
+"chart": "D1",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "aspects_pl('Mercury','Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Rahu: adds talk and curiosity to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-MERCURY-KETU",
+"chart": "D1",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "aspects_pl('Mercury','Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Ketu: adds talk and curiosity to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-SUN",
+"chart": "D1",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "aspects_pl('Jupiter','Sun')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Sun: adds goodwill, ethics and expansion to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+5,
+6,
+17
+],
+"cond": "aspects_pl('Jupiter','Moon')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Moon: adds goodwill, ethics and expansion to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-MARS",
+"chart": "D1",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "aspects_pl('Jupiter','Mars')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Mars: adds goodwill, ethics and expansion to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "aspects_pl('Jupiter','Mercury')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Mercury: adds goodwill, ethics and expansion to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-VENUS",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "aspects_pl('Jupiter','Venus')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Venus: adds goodwill, ethics and expansion to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-SATURN",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "aspects_pl('Jupiter','Saturn')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Saturn: adds goodwill, ethics and expansion to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-RAHU",
+"chart": "D1",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "aspects_pl('Jupiter','Rahu')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Rahu: adds goodwill, ethics and expansion to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-JUPITER-KETU",
+"chart": "D1",
+"sec": [
+5,
+6,
+15
+],
+"cond": "aspects_pl('Jupiter','Ketu')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Ketu: adds goodwill, ethics and expansion to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-SUN",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "aspects_pl('Venus','Sun')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Sun: adds warmth and charm to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "aspects_pl('Venus','Moon')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Moon: adds warmth and charm to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-MARS",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "aspects_pl('Venus','Mars')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Mars: adds warmth and charm to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "aspects_pl('Venus','Mercury')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Mercury: adds warmth and charm to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-JUPITER",
+"chart": "D1",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "aspects_pl('Venus','Jupiter')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Jupiter: adds warmth and charm to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-SATURN",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "aspects_pl('Venus','Saturn')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Saturn: adds warmth and charm to discipline.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-RAHU",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "aspects_pl('Venus','Rahu')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Rahu: adds warmth and charm to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-VENUS-KETU",
+"chart": "D1",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "aspects_pl('Venus','Ketu')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Ketu: adds warmth and charm to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-SUN",
+"chart": "D1",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "aspects_pl('Saturn','Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Sun: adds restraint, patience and seriousness to self-expression and confidence.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-MOON",
+"chart": "D1",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Saturn','Moon')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Moon: adds restraint, patience and seriousness to emotional needs.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-MARS",
+"chart": "D1",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "aspects_pl('Saturn','Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Mars: adds restraint, patience and seriousness to drive and desire.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-MERCURY",
+"chart": "D1",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "aspects_pl('Saturn','Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Mercury: adds restraint, patience and seriousness to communication.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-JUPITER",
+"chart": "D1",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "aspects_pl('Saturn','Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Jupiter: adds restraint, patience and seriousness to values and judgement.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-VENUS",
+"chart": "D1",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "aspects_pl('Saturn','Venus')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Venus: adds restraint, patience and seriousness to pleasure and attraction.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-RAHU",
+"chart": "D1",
+"sec": [
+9,
+11,
+14
+],
+"cond": "aspects_pl('Saturn','Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Rahu: adds restraint, patience and seriousness to ambition.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "AS-SATURN-KETU",
+"chart": "D1",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "aspects_pl('Saturn','Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Ketu: adds restraint, patience and seriousness to detachment.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "aspects_pl('Sun','Moon','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Moon in the Navamsa: adds pride and a wish for recognition to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-MARS",
+"chart": "D9",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "aspects_pl('Sun','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Mars in the Navamsa: adds pride and a wish for recognition to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "aspects_pl('Sun','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Mercury in the Navamsa: adds pride and a wish for recognition to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-JUPITER",
+"chart": "D9",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "aspects_pl('Sun','Jupiter','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Jupiter in the Navamsa: adds pride and a wish for recognition to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "aspects_pl('Sun','Venus','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Venus in the Navamsa: adds pride and a wish for recognition to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-SATURN",
+"chart": "D9",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "aspects_pl('Sun','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Saturn in the Navamsa: adds pride and a wish for recognition to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-RAHU",
+"chart": "D9",
+"sec": [
+1,
+11,
+13,
+14
+],
+"cond": "aspects_pl('Sun','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Rahu in the Navamsa: adds pride and a wish for recognition to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SUN-KETU",
+"chart": "D9",
+"sec": [
+1,
+6,
+13,
+15
+],
+"cond": "aspects_pl('Sun','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun aspects Ketu in the Navamsa: adds pride and a wish for recognition to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-SUN",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+13,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Sun in the Navamsa: adds feeling and sensitivity to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-MARS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Mars in the Navamsa: adds feeling and sensitivity to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "aspects_pl('Moon','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Mercury in the Navamsa: adds feeling and sensitivity to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-JUPITER",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+5,
+6,
+17
+],
+"cond": "aspects_pl('Moon','Jupiter','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Jupiter in the Navamsa: adds feeling and sensitivity to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "aspects_pl('Moon','Venus','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Venus in the Navamsa: adds feeling and sensitivity to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-SATURN",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Saturn in the Navamsa: adds feeling and sensitivity to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-RAHU",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+11,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Rahu in the Navamsa: adds feeling and sensitivity to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MOON-KETU",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+6,
+15,
+17,
+19
+],
+"cond": "aspects_pl('Moon','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon aspects Ketu in the Navamsa: adds feeling and sensitivity to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-SUN",
+"chart": "D9",
+"sec": [
+1,
+2,
+10,
+13
+],
+"cond": "aspects_pl('Mars','Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Sun in the Navamsa: adds heat, drive and urgency to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+10,
+17,
+19
+],
+"cond": "aspects_pl('Mars','Moon','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Moon in the Navamsa: adds heat, drive and urgency to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "aspects_pl('Mars','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Mercury in the Navamsa: adds heat, drive and urgency to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-JUPITER",
+"chart": "D9",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "aspects_pl('Mars','Jupiter','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Jupiter in the Navamsa: adds heat, drive and urgency to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-VENUS",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "aspects_pl('Mars','Venus','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Venus in the Navamsa: adds heat, drive and urgency to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-SATURN",
+"chart": "D9",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "aspects_pl('Mars','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Saturn in the Navamsa: adds heat, drive and urgency to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-RAHU",
+"chart": "D9",
+"sec": [
+2,
+10,
+11,
+14
+],
+"cond": "aspects_pl('Mars','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Rahu in the Navamsa: adds heat, drive and urgency to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MARS-KETU",
+"chart": "D9",
+"sec": [
+2,
+6,
+10,
+15
+],
+"cond": "aspects_pl('Mars','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars aspects Ketu in the Navamsa: adds heat, drive and urgency to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-SUN",
+"chart": "D9",
+"sec": [
+1,
+4,
+13,
+16
+],
+"cond": "aspects_pl('Mercury','Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Sun in the Navamsa: adds talk and curiosity to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+16,
+17
+],
+"cond": "aspects_pl('Mercury','Moon','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Moon in the Navamsa: adds talk and curiosity to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-MARS",
+"chart": "D9",
+"sec": [
+1,
+2,
+4,
+10,
+16
+],
+"cond": "aspects_pl('Mercury','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Mars in the Navamsa: adds talk and curiosity to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-JUPITER",
+"chart": "D9",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "aspects_pl('Mercury','Jupiter','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Jupiter in the Navamsa: adds talk and curiosity to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-VENUS",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "aspects_pl('Mercury','Venus','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Venus in the Navamsa: adds talk and curiosity to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-SATURN",
+"chart": "D9",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "aspects_pl('Mercury','Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Saturn in the Navamsa: adds talk and curiosity to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-RAHU",
+"chart": "D9",
+"sec": [
+1,
+4,
+11,
+14,
+16
+],
+"cond": "aspects_pl('Mercury','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Rahu in the Navamsa: adds talk and curiosity to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-MERCURY-KETU",
+"chart": "D9",
+"sec": [
+1,
+4,
+6,
+15,
+16
+],
+"cond": "aspects_pl('Mercury','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury aspects Ketu in the Navamsa: adds talk and curiosity to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-SUN",
+"chart": "D9",
+"sec": [
+1,
+5,
+6,
+13
+],
+"cond": "aspects_pl('Jupiter','Sun','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Sun in the Navamsa: adds goodwill, ethics and expansion to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+5,
+6,
+17
+],
+"cond": "aspects_pl('Jupiter','Moon','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Moon in the Navamsa: adds goodwill, ethics and expansion to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-MARS",
+"chart": "D9",
+"sec": [
+2,
+5,
+6,
+10
+],
+"cond": "aspects_pl('Jupiter','Mars','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Mars in the Navamsa: adds goodwill, ethics and expansion to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+4,
+5,
+6,
+16
+],
+"cond": "aspects_pl('Jupiter','Mercury','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Mercury in the Navamsa: adds goodwill, ethics and expansion to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-VENUS",
+"chart": "D9",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "aspects_pl('Jupiter','Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Venus in the Navamsa: adds goodwill, ethics and expansion to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-SATURN",
+"chart": "D9",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "aspects_pl('Jupiter','Saturn','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Saturn in the Navamsa: adds goodwill, ethics and expansion to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-RAHU",
+"chart": "D9",
+"sec": [
+5,
+6,
+11,
+14
+],
+"cond": "aspects_pl('Jupiter','Rahu','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Rahu in the Navamsa: adds goodwill, ethics and expansion to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-JUPITER-KETU",
+"chart": "D9",
+"sec": [
+5,
+6,
+15
+],
+"cond": "aspects_pl('Jupiter','Ketu','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter aspects Ketu in the Navamsa: adds goodwill, ethics and expansion to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-SUN",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+13,
+18
+],
+"cond": "aspects_pl('Venus','Sun','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Sun in the Navamsa: adds warmth and charm to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+7,
+17,
+18
+],
+"cond": "aspects_pl('Venus','Moon','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Moon in the Navamsa: adds warmth and charm to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-MARS",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+10,
+18
+],
+"cond": "aspects_pl('Venus','Mars','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Mars in the Navamsa: adds warmth and charm to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+4,
+7,
+16,
+18
+],
+"cond": "aspects_pl('Venus','Mercury','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Mercury in the Navamsa: adds warmth and charm to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-JUPITER",
+"chart": "D9",
+"sec": [
+2,
+3,
+5,
+6,
+7,
+18
+],
+"cond": "aspects_pl('Venus','Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Jupiter in the Navamsa: adds warmth and charm to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-SATURN",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "aspects_pl('Venus','Saturn','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Saturn in the Navamsa: adds warmth and charm to discipline on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-RAHU",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+11,
+14,
+18
+],
+"cond": "aspects_pl('Venus','Rahu','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Rahu in the Navamsa: adds warmth and charm to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-VENUS-KETU",
+"chart": "D9",
+"sec": [
+2,
+3,
+6,
+7,
+15,
+18
+],
+"cond": "aspects_pl('Venus','Ketu','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus aspects Ketu in the Navamsa: adds warmth and charm to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-SUN",
+"chart": "D9",
+"sec": [
+1,
+9,
+13,
+14
+],
+"cond": "aspects_pl('Saturn','Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Sun in the Navamsa: adds restraint, patience and seriousness to self-expression and confidence on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-MOON",
+"chart": "D9",
+"sec": [
+1,
+2,
+3,
+9,
+14,
+17,
+19
+],
+"cond": "aspects_pl('Saturn','Moon','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Moon in the Navamsa: adds restraint, patience and seriousness to emotional needs on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-MARS",
+"chart": "D9",
+"sec": [
+2,
+9,
+10,
+14
+],
+"cond": "aspects_pl('Saturn','Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Mars in the Navamsa: adds restraint, patience and seriousness to drive and desire on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-MERCURY",
+"chart": "D9",
+"sec": [
+1,
+4,
+9,
+14,
+16
+],
+"cond": "aspects_pl('Saturn','Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Mercury in the Navamsa: adds restraint, patience and seriousness to communication on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-JUPITER",
+"chart": "D9",
+"sec": [
+5,
+6,
+9,
+14
+],
+"cond": "aspects_pl('Saturn','Jupiter','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Jupiter in the Navamsa: adds restraint, patience and seriousness to values and judgement on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-VENUS",
+"chart": "D9",
+"sec": [
+2,
+3,
+7,
+9,
+14,
+18
+],
+"cond": "aspects_pl('Saturn','Venus','D9')",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Venus in the Navamsa: adds restraint, patience and seriousness to pleasure and attraction on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-RAHU",
+"chart": "D9",
+"sec": [
+9,
+11,
+14
+],
+"cond": "aspects_pl('Saturn','Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Rahu in the Navamsa: adds restraint, patience and seriousness to ambition on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "ASN-SATURN-KETU",
+"chart": "D9",
+"sec": [
+6,
+9,
+14,
+15
+],
+"cond": "aspects_pl('Saturn','Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn aspects Ketu in the Navamsa: adds restraint, patience and seriousness to detachment on the inner side.",
+"tier": "classical-general",
+"src": "Graha drishti results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "RT-MARS",
+"chart": "D1",
+"sec": [
+2,
+10,
+19
+],
+"cond": "retro('Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Retrograde Mars: drive turns inward and works in bursts. Action follows reflection, and anger or desire is expressed after a delay.",
+"tier": "classical-general",
+"src": "Vakri graha results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "RT-MERCURY",
+"chart": "D1",
+"sec": [
+4,
+1,
+16
+],
+"cond": "retro('Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Retrograde Mercury: reflective, revisiting and revising. Thought is original and often better in writing than on the spot.",
+"tier": "classical-general",
+"src": "Vakri graha results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "RT-JUPITER",
+"chart": "D1",
+"sec": [
+5,
+6,
+17
+],
+"cond": "retro('Jupiter')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Retrograde Jupiter: wisdom is inward and self-taught. Beliefs are examined deeply and benefits come later or from within.",
+"tier": "classical-general",
+"src": "Vakri graha results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "RT-VENUS",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "retro('Venus')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Retrograde Venus: values and affection are reconsidered. Loyal but slow to open, with relationships that are revisited and a very individual taste.",
+"tier": "classical-general",
+"src": "Vakri graha results, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "RT-LORD-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "retro(lord(2))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 2nd lord (sensuality and physical touch) is retrograde: this area is reconsidered and internalised, with results after delay or through revisiting.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "RT-LORD-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "retro(lord(5))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 5th lord (romance, play and sensual chemistry) is retrograde: this area is reconsidered and internalised, with results after delay or through revisiting.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "RT-LORD-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "retro(lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord (partnership and desire) is retrograde: this area is reconsidered and internalised, with results after delay or through revisiting.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "RT-LORD-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "retro(lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord (raw sexuality and depth of intimacy) is retrograde: this area is reconsidered and internalised, with results after delay or through revisiting.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "RT-LORD-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "retro(lord(12))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 12th lord (bed pleasures and surrender) is retrograde: this area is reconsidered and internalised, with results after delay or through revisiting.",
+"tier": "user-notes",
+"src": "User notes: Section 2 house framework (placement wording is template)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-01",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 1",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 1st: intimacy is magnetic, intense and deeply personal.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-02",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 2",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 2nd: intimacy is sensual, tied to speech, food and comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-03",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 3rd: intimacy is exploratory, with the initiative taken by you.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-04",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 4",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 4th: intimacy is dependent on privacy and emotional safety.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-05",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 5",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 5th: intimacy is romantic, playful and creative.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-06",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 6",
+"tone": "-",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 6th: intimacy is mixed with strain or health concerns, and helped by clear routines.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-07",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 7",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 7th: intimacy is partner-centred, with deep bonds that are sometimes difficult.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-08",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 8",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 8th: intimacy is very private, deep and transformative.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-09",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 9",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 9th: intimacy is linked to belief, ethics or foreign contact.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-10",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 10",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 10th: intimacy is kept apart from public image and duty.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-11",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 11",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 11th: intimacy is fulfilled through social or shared circles.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-LORD-12",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "house(lord(8)) == 12",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 8th lord in the 12th: intimacy is rich in bed pleasures, seclusion and surrender.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Venus')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Venus: intimacy gains sensuality and charm.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-VENUS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Venus',lord(8))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Venus: intimacy gains sensuality and charm.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Mars: intimacy gains drive and intensity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-MARS",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Mars',lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Mars: intimacy gains drive and intensity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Saturn: intimacy gains reserve, patience and slow-building trust.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-SATURN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Saturn',lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Saturn: intimacy gains reserve, patience and slow-building trust.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Jupiter')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Jupiter: intimacy gains ethics, stability and generosity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-JUPITER",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Jupiter',lord(8))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Jupiter: intimacy gains ethics, stability and generosity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-RAHU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Rahu: intimacy gains unconventional or very intense desire.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-KETU",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Ketu: intimacy gains detachment, intuition and privacy.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Moon')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Moon: intimacy gains emotional depth and a need for comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-MOON",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Moon',lord(8))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Moon: intimacy gains emotional depth and a need for comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Mercury')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Mercury: intimacy gains talk, curiosity and mental stimulation.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-MERCURY",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Mercury',lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Mercury: intimacy gains talk, curiosity and mental stimulation.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-CONJ-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "conj(lord(8),'Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord with Sun: intimacy gains pride and a need for admiration.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-ASP-SUN",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "aspects_pl('Sun',lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 8th lord aspected by Sun: intimacy gains pride and a need for admiration.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-01",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 1st: intimacy is magnetic, intense and deeply personal.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-02",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 2nd: intimacy is sensual, tied to speech, food and comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-03",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 3rd: intimacy is exploratory, with the initiative taken by you.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-04",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 4th: intimacy is dependent on privacy and emotional safety.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-05",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 5th: intimacy is romantic, playful and creative.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-06",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 6th: intimacy is mixed with strain or health concerns, and helped by clear routines.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-07",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 7th: intimacy is partner-centred, with deep bonds that are sometimes difficult.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-08",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 8",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 8th: intimacy is very private, deep and transformative.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-09",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 9",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 9th: intimacy is linked to belief, ethics or foreign contact.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-10",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 10",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 10th: intimacy is kept apart from public image and duty.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-11",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 11th: intimacy is fulfilled through social or shared circles.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-LORD-12",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "house(lord(8,'D9'),'D9') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord in the 12th: intimacy is rich in bed pleasures, seclusion and surrender.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Venus: intimacy gains sensuality and charm.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-VENUS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Venus',lord(8,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Venus: intimacy gains sensuality and charm.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Mars: intimacy gains drive and intensity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-MARS",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Mars',lord(8,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Mars: intimacy gains drive and intensity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Saturn: intimacy gains reserve, patience and slow-building trust.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-SATURN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Saturn',lord(8,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Saturn: intimacy gains reserve, patience and slow-building trust.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Jupiter: intimacy gains ethics, stability and generosity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-JUPITER",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Jupiter',lord(8,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Jupiter: intimacy gains ethics, stability and generosity.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-RAHU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Rahu: intimacy gains unconventional or very intense desire.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-KETU",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Ketu: intimacy gains detachment, intuition and privacy.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Moon','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Moon: intimacy gains emotional depth and a need for comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-MOON",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Moon',lord(8,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Moon: intimacy gains emotional depth and a need for comfort.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Mercury','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Mercury: intimacy gains talk, curiosity and mental stimulation.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-MERCURY",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Mercury',lord(8,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Mercury: intimacy gains talk, curiosity and mental stimulation.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-CONJ-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "conj(lord(8,'D9'),'Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord with Sun: intimacy gains pride and a need for admiration.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-ASP-SUN",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "aspects_pl('Sun',lord(8,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 8th lord aspected by Sun: intimacy gains pride and a need for admiration.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-DIG-STRONG",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "dignity(lord(8)) in ('own','exalted')",
+"tone": "+",
+"w": 2,
+"tpl": 0,
+"text": "The 8th lord is strong (own or exalted): intimacy is steady, deep and well supported.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-DIG-WEAK",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "dignity(lord(8)) == 'debilitated'",
+"tone": "~",
+"w": 2,
+"tpl": 0,
+"text": "The 8th lord is debilitated: intimacy needs patience and trust to deepen, and rewards open conversation.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8-COMBUST",
+"chart": "D1",
+"sec": [
+2
+],
+"cond": "combust(lord(8))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 8th lord is combust: the intensity of intimacy is overshadowed by ego or pride and needs conscious softening.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-DIG-STRONG",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "dignity(lord(8,'D9'),'D9') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The Navamsa 8th lord is strong: the inner side of intimacy is steady and deep.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "E8N-DIG-WEAK",
+"chart": "D9",
+"sec": [
+2
+],
+"cond": "dignity(lord(8,'D9'),'D9') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The Navamsa 8th lord is debilitated: the inner side of intimacy needs patience and trust.",
+"tier": "tradition",
+"src": "8th lord in sexuality, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-01",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 1",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 1st: speech is a defining trait: quick, curious and self-expressive, and people notice how you talk.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-02",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 2",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 2nd: a fluent, persuasive and often witty speaker, and the voice is a resource that can earn.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-03",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 3",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 3rd: a natural communicator and writer, versatile in messages, media and short-form expression.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-04",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 4",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 4th: calm, home-oriented speech that works best one to one and in teaching, with learning by listening.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-05",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 5",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 5th: creative, explanatory speech, good at teaching, storytelling and giving advice.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-06",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 6",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 6th: precise, analytical and critical speech, strong in debate and detail, with a risk of fault-finding.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-07",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 7",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 7th: diplomatic, relational speech that is better in dialogue than in monologue and suits negotiation.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-08",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 8",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 8th: probing, private and research-minded speech that says less than it knows.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-09",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 9",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 9th: speech that carries ideas, ethics and teaching, natural for law, philosophy or principled argument.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-10",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 10",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 10th: a professional, credible voice, and communication is central to the career.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-11",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 11",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 11th: a voice that networks and audiences respond to, strong in groups, online presence and sales.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-HOUSE-12",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "house('Mercury') == 12",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "Mercury in the 12th: thought that runs deeper than speech, with expression easiest in writing or to a trusted few.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-ARIES",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Aries'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Aries: the thinking and speaking style is quick, direct and assertive, speaking first and refining later.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-ARIES",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Aries'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Aries: the inner thinking style is quick, direct and assertive, speaking first and refining later.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-TAURUS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Taurus'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Taurus: the thinking and speaking style is slow, steady and deliberate, with a pleasant voice and firm opinions.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-TAURUS",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Taurus'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Taurus: the inner thinking style is slow, steady and deliberate, with a pleasant voice and firm opinions.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-GEMINI",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Gemini'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Gemini: the thinking and speaking style is fluent, witty and versatile, and fond of exchange and variety.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-GEMINI",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Gemini'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Gemini: the inner thinking style is fluent, witty and versatile, and fond of exchange and variety.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-CANCER",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Cancer'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Cancer: the thinking and speaking style is warm, intuitive and memory-rich, with speech that follows feeling.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-CANCER",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Cancer'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Cancer: the inner thinking style is warm, intuitive and memory-rich, with speech that follows feeling.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-LEO",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Leo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Leo: the thinking and speaking style is confident, dramatic and authoritative, speaking to be heard.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-LEO",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Leo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Leo: the inner thinking style is confident, dramatic and authoritative, speaking to be heard.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-VIRGO",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Virgo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Virgo: the thinking and speaking style is precise, analytical and detail-minded, careful with words.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-VIRGO",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Virgo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Virgo: the inner thinking style is precise, analytical and detail-minded, careful with words.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-LIBRA",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Libra'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Libra: the thinking and speaking style is tactful, balanced and persuasive, with diplomatic speech.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-LIBRA",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Libra'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Libra: the inner thinking style is tactful, balanced and persuasive, with diplomatic speech.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-SCORPIO",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Scorpio'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Scorpio: the thinking and speaking style is intense, probing and guarded, saying what matters and keeping the rest.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-SCORPIO",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Scorpio'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Scorpio: the inner thinking style is intense, probing and guarded, saying what matters and keeping the rest.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-SAGITTARIUS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Sagittarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Sagittarius: the thinking and speaking style is candid, expansive and philosophical, with a gift for teaching and stories.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-SAGITTARIUS",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Sagittarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Sagittarius: the inner thinking style is candid, expansive and philosophical, with a gift for teaching and stories.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-CAPRICORN",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Capricorn'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Capricorn: the thinking and speaking style is measured, practical and economical with words, credible and structured.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-CAPRICORN",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Capricorn'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Capricorn: the inner thinking style is measured, practical and economical with words, credible and structured.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-AQUARIUS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Aquarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Aquarius: the thinking and speaking style is original, impersonal and idea-driven, often ahead of the audience.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-AQUARIUS",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Aquarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Aquarius: the inner thinking style is original, impersonal and idea-driven, often ahead of the audience.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D1-PISCES",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "sign('Mercury') == 'Pisces'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in Pisces: the thinking and speaking style is imaginative, gentle and intuitive, poetic at best and sometimes unfocused.",
+"tier": "classical-general",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-D9-PISCES",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "sign('Mercury','D9') == 'Pisces'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the Navamsa in Pisces: the inner thinking style is imaginative, gentle and intuitive, poetic at best and sometimes unfocused.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-DIG-STRONG",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity('Mercury') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Mercury is strong (own or exalted): clear, articulate and credible expression.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MER-DIG-WEAK",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity('Mercury') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Mercury is debilitated: ideas can outrun the words for them, and expression improves with writing, rehearsal and feedback.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MERN-DIG-STRONG",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "dignity('Mercury','D9') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Mercury is strong in the Navamsa: the inner voice is clear, and speech matures and sharpens with age.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-MERN-DIG-WEAK",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "dignity('Mercury','D9') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Mercury is debilitated in the Navamsa: inner doubt can hold the voice back, and practice builds confidence over time.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-SUN",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Sun' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 2nd: an authoritative, formal and dignified voice that can come across as commanding.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-MOON",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Moon' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 2nd: a soft, emotional and soothing voice that follows mood and is easy to listen to.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-MARS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Mars' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 2nd: blunt, forceful and quick-tempered speech that is strong in debate and benefits from softer edges.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-MERCURY",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Mercury' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 2nd: articulate, witty and fluent speech.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-JUPITER",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Jupiter' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 2nd: wise, generous and counselling speech, and people value your advice.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-VENUS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Venus' in planets_in(2)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 2nd: sweet, melodious and persuasive speech with charm in the voice.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-SATURN",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Saturn' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 2nd: measured, sparing and serious speech that carries weight, thoughtful and sometimes cool.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-RAHU",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Rahu' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 2nd: persuasive, unconventional and sometimes exaggerating speech, magnetic but not always literal.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2-KETU",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Ketu' in planets_in(2)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 2nd: brief, cryptic or reserved speech that prefers silence to small talk.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-SUN",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Sun' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 2nd: the inner voice carries a formal, dignified tone.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-MOON",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Moon' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 2nd: the inner voice carries a soft, emotional tone.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-MARS",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Mars' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 2nd: the inner voice carries a blunt, forceful edge.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-MERCURY",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Mercury' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 2nd: the inner voice carries articulate wit.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-JUPITER",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Jupiter' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 2nd: the inner voice carries counselling wisdom.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-VENUS",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Venus' in planets_in(2,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 2nd: the inner voice carries sweetness and charm.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-SATURN",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Saturn' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 2nd: the inner voice carries measured, serious restraint.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-RAHU",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Rahu' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 2nd: the inner voice carries persuasive intensity.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H2N-KETU",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "'Ketu' in planets_in(2,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 2nd: the inner voice carries reserve and brevity.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-SUN",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Sun' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 3rd: bold, confident self-expression, with writing and presenting that carry authority.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-MOON",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Moon' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 3rd: emotional, imaginative writing and storytelling, and a popular communicator.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-MARS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Mars' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 3rd: fearless, direct and competitive expression, strong in sales, debate or technical writing.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-MERCURY",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Mercury' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 3rd: a prolific writer and communicator with skills in media, languages or technology.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-JUPITER",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Jupiter' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 3rd: thoughtful, teaching-oriented and ethical expression.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-VENUS",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Venus' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 3rd: graceful, artistic expression through writing, music or design.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-SATURN",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Saturn' in planets_in(3)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 3rd: careful, structured expression that is slow to publish but dependable and rigorous.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-RAHU",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Rahu' in planets_in(3)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 3rd: bold, technology-savvy and unconventional expression with a strong online or media presence.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-H3-KETU",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "'Ketu' in planets_in(3)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 3rd: intuitive, minimalist expression where insight arrives in brief, sharp forms.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "N9L-02-01",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 1st: the inner side of speech and voice is drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-02",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 2nd: the inner side of speech and voice is tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-03",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 3rd: the inner side of speech and voice is built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-04",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 4th: the inner side of speech and voice is anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-05",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 5th: the inner side of speech and voice is channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-06",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 6th: the inner side of speech and voice is worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-07",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 7th: the inner side of speech and voice is worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-08",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 8th: the inner side of speech and voice is deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-09",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 9th: the inner side of speech and voice is supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-10",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 10th: the inner side of speech and voice is expressed in career and public standing.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-11",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 11th: the inner side of speech and voice is rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-02-12",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(2,'D9'),'D9') == 12",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 2nd lord in the 12th: the inner side of speech and voice is played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-01",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 1st: the inner side of writing and expression is drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-02",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 2nd: the inner side of writing and expression is tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-03",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 3rd: the inner side of writing and expression is built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-04",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 4th: the inner side of writing and expression is anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-05",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 5th: the inner side of writing and expression is channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-06",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 6th: the inner side of writing and expression is worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-07",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 7th: the inner side of writing and expression is worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-08",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 8th: the inner side of writing and expression is deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-09",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 9th: the inner side of writing and expression is supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-10",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 10th: the inner side of writing and expression is expressed in career and public standing.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-11",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 11th: the inner side of writing and expression is rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-03-12",
+"chart": "D9",
+"sec": [
+16
+],
+"cond": "house(lord(3,'D9'),'D9') == 12",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 3rd lord in the 12th: the inner side of writing and expression is played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "SP-L2-STRONG",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity(lord(2)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 2nd lord (voice) is strong (own or exalted): confident, credible expression.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L2-WEAK",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity(lord(2)) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 2nd lord (voice) is debilitated: expression grows with practice, and confidence follows repetition.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L2-RETRO",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "retro(lord(2))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 2nd lord (voice) is retrograde: expression is reflective and revised, and ideas land better once rehearsed.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L2-COMBUST",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "combust(lord(2))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 2nd lord (voice) is combust: expression is overshadowed by ego or pride, and softening the delivery improves how it lands.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L3-STRONG",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity(lord(3)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord (expression) is strong (own or exalted): confident, credible expression.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L3-WEAK",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "dignity(lord(3)) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord (expression) is debilitated: expression grows with practice, and confidence follows repetition.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L3-RETRO",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "retro(lord(3))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord (expression) is retrograde: expression is reflective and revised, and ideas land better once rehearsed.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "SP-L3-COMBUST",
+"chart": "D1",
+"sec": [
+16
+],
+"cond": "combust(lord(3))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord (expression) is combust: expression is overshadowed by ego or pride, and softening the delivery improves how it lands.",
+"tier": "tradition",
+"src": "Communication and speech: framework section 16 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-SUN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Sun' in planets_in(4)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 4th: a proud, strong household with a dominant or distant parental influence, and self-reliance learned early.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-MOON",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Moon' in planets_in(4)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 4th: deep emotional bonds with the mother and home, and a strong need for a peaceful base.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-MARS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mars' in planets_in(4)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 4th: an energetic and sometimes tense household, strong property drives, and tempers at home that need cooling.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-MERCURY",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mercury' in planets_in(4)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 4th: a talkative, learning-oriented home, with early reading and education shaping you.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-JUPITER",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Jupiter' in planets_in(4)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 4th: a blessed, spacious home life with a supportive maternal figure, and learning and comfort come easily.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-VENUS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Venus' in planets_in(4)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 4th: a comfortable, aesthetic home with affectionate family bonds, and property and vehicles come with ease.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-SATURN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Saturn' in planets_in(4)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 4th: a disciplined, sober or austere early home, where security is earned slowly and lasts.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-RAHU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Rahu' in planets_in(4)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 4th: an unconventional or restless home life, with moves or distance from the birthplace, and peace that needs deliberate cultivation.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H4-KETU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Ketu' in planets_in(4)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 4th: detachment from home or roots, contentment through simplicity, and unusual early family circumstances.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "N9L-04-01",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 1st: the inner sense of home and emotional security is drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-02",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 2nd: the inner sense of home and emotional security is tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-03",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 3rd: the inner sense of home and emotional security is built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-04",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 4th: the inner sense of home and emotional security is anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-05",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 5th: the inner sense of home and emotional security is channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-06",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 6",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 6th: the inner sense of home and emotional security is worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-07",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 7th: the inner sense of home and emotional security is worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-08",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 8",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 8th: the inner sense of home and emotional security is deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-09",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 9th: the inner sense of home and emotional security is supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-10",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 10th: the inner sense of home and emotional security is expressed in career and public standing.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-11",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 11th: the inner sense of home and emotional security is rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "N9L-04-12",
+"chart": "D9",
+"sec": [
+17
+],
+"cond": "house(lord(4,'D9'),'D9') == 12",
+"tone": "-",
+"w": 1,
+"tpl": 1,
+"text": "Navamsa 4th lord in the 12th: the inner sense of home and emotional security is played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Navamsa lord placement, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-01",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 1st: emotions are visible, the personality is receptive, and the mother's influence is close.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-02",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 2nd: family ties, food and tradition are emotional anchors.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-03",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 3rd: closeness to siblings and neighbours, with feeling expressed through communication.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-04",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 4th: a very strong home attachment and maternal bond.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-05",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 5th: affectionate, emotionally close parenting, with children central to happiness.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-06",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 6th: family life mixed with service and worry, where caregiving or the mother's health can be a theme.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-07",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 7th: emotional security is sought in partnership and in the domestic bond.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-08",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 8th: deep emotional undercurrents in the family, with inherited patterns to work through.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-09",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 9th: family tradition, faith and the father's guidance matter, with blessings from elders.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-10",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 10th: family and public roles interlink, often working for or through family and community.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-11",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 11th: friendships feel like family and community ties are strong.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-12",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Moon') == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 12th: a need for space and privacy at home, with family at a distance, abroad or in retreat.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-DIG-STRONG",
+"chart": "D1",
+"sec": [
+17,
+19
+],
+"cond": "dignity('Moon') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Moon is strong (own or exalted): emotional resilience, a steady mind and a supportive early home.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-MOON-DIG-WEAK",
+"chart": "D1",
+"sec": [
+17,
+19
+],
+"cond": "dignity('Moon') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Moon is debilitated: emotional steadiness is built through routine, trusted company and rest.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-01",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 1st: a strong, self-reliant bearing, with leadership and a prominent father or authority figure shaping identity.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-02",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 2nd: family prestige and proud values, with the father's influence on resources and speech.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-03",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 3",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 3rd: courage and self-made effort, with an independent relationship to authority.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-04",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 4",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 4th: the father's or an authority figure's influence is felt at home, and roots shape your sense of standing.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-05",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 5th: pride in children and creativity, and a guide-like relationship with elders.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-06",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 6",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 6th: success against rivals, with a relationship to authority that involves effort and service.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-07",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 7th: partners and public dealings mirror authority themes, and independence is tested in relationships.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-08",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 8th: a complex or distant bond with the father or authority, with inherited themes and transformation.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-09",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 9th: a respected father, mentors and teachers, with dharmic purpose and blessings from elders.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-10",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 10th: authority comes naturally, and the career carries the stamp of the father or mentors.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-11",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 11th: influential networks and support from elders and authority figures.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-12",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house('Sun') == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 12th: authority operates behind the scenes or abroad, and the bond with the father or mentors is private or distant.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-DIG-STRONG",
+"chart": "D1",
+"sec": [
+17,
+19
+],
+"cond": "dignity('Sun') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Sun is strong (own or exalted): vitality, self-respect and good support from authority figures.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SUN-DIG-WEAK",
+"chart": "D1",
+"sec": [
+17,
+19
+],
+"cond": "dignity('Sun') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Sun is debilitated: confidence and the bond with authority figures are built through effort, and vitality benefits from care.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-SUN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Sun' in planets_in(9)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 9th: respect for dharma and a strong, principled father or mentor.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-MOON",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Moon' in planets_in(9)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 9th: devotion, nurturing teachers and a love of travel and tradition.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-MARS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mars' in planets_in(9)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 9th: a forceful or argumentative relationship with teachers and belief, where conviction needs tolerance.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-MERCURY",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mercury' in planets_in(9)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 9th: a scholarly, curious mind that learns from many teachers.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-JUPITER",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Jupiter' in planets_in(9)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 9th: wise mentors, fortune through elders and strong ethics.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-VENUS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Venus' in planets_in(9)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 9th: gentle, cultured teachers and a refined sense of values.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-SATURN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Saturn' in planets_in(9)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 9th: disciplined, serious guidance, with a stern or distant father or teacher and wisdom through time.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-RAHU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Rahu' in planets_in(9)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 9th: unconventional teachers and beliefs and foreign influences, where guidance needs discernment.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H9-KETU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Ketu' in planets_in(9)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 9th: a spiritual inclination, detached from rigid doctrine, with mentors found through inner searching.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-SUN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Sun' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 5th: a protective, leader-like bond with children.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-MOON",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Moon' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 5th: tender, emotionally close parenting, with children central to happiness.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-MARS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mars' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 5th: an energetic, competitive bond with children, where patience and play help.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-MERCURY",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Mercury' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 5th: a lively, talkative, teaching-style relationship with children.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-JUPITER",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Jupiter' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 5th: blessings through children, teaching and guidance, and a generous parent.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-VENUS",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Venus' in planets_in(5)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 5th: an affectionate, playful and artistic bond with children.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-SATURN",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Saturn' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 5th: serious, dutiful parenting, where the bond deepens with time and results come later.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-RAHU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Rahu' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 5th: unconventional or intense parenting themes, where adoption, mentoring or non-traditional routes can feature.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-H5-KETU",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "'Ketu' in planets_in(5)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 5th: a detached, spiritual approach to children and creativity, with a quiet, intuitive bond.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-L5-STRONG",
+"chart": "D1",
+"sec": [
+17,
+4
+],
+"cond": "dignity(lord(5)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 5th lord is strong: good judgement, creative ability and a happy bond with children.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-L5-WEAK",
+"chart": "D1",
+"sec": [
+17,
+4
+],
+"cond": "dignity(lord(5)) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 5th lord is debilitated: the 5th house themes (study, creativity, children) need patience and ripen later.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-L4-STRONG",
+"chart": "D1",
+"sec": [
+17,
+4
+],
+"cond": "dignity(lord(4)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 4th lord is strong: a stable home, supportive early education and inner contentment.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-L4-WEAK",
+"chart": "D1",
+"sec": [
+17,
+4
+],
+"cond": "dignity(lord(4)) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 4th lord is debilitated: peace of mind and the home base are built by conscious effort.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-L4-DUSTHANA",
+"chart": "D1",
+"sec": [
+17,
+4
+],
+"cond": "house(lord(4)) in (6,8,12)",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 4th lord is in a dusthana (6th, 8th or 12th): the home base asks for conscious cultivation, and moves or distance from the early home are possible.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SIB-L3-DUSTHANA",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "house(lord(3)) in (6,8,12)",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord is in a dusthana: sibling and neighbour relationships ask for conscious effort and clear communication.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SIB-L3-STRONG",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "dignity(lord(3)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 3rd lord is strong: supportive sibling bonds and good courage in family matters.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SIB-MARS-STRONG",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "dignity('Mars') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Mars (the sibling significator) is strong: courageous, protective sibling bonds.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "FM-SIB-MARS-WEAK",
+"chart": "D1",
+"sec": [
+17
+],
+"cond": "dignity('Mars') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Mars (the sibling significator) is debilitated: sibling bonds need patience and tact.",
+"tier": "tradition",
+"src": "Family, home and roots: framework section 17 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-ARIES",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Aries'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aries on the 7th house: the partner tends to be energetic, independent and direct, with a marriage that thrives on shared initiative and clear speech.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-ARIES",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Aries'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aries on the Navamsa 7th: the inner picture of the partner is energetic, independent and direct, with a marriage that thrives on shared initiative and clear speech.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-TAURUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Taurus'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Taurus on the 7th house: the partner tends to be steady, affectionate and security-minded, valuing comfort, loyalty and shared pleasures.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-TAURUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Taurus'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Taurus on the Navamsa 7th: the inner picture of the partner is steady, affectionate and security-minded, valuing comfort, loyalty and shared pleasures.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-GEMINI",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Gemini'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Gemini on the 7th house: the partner tends to be curious, communicative and youthful, with companionship through conversation and variety.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-GEMINI",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Gemini'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Gemini on the Navamsa 7th: the inner picture of the partner is curious, communicative and youthful, with companionship through conversation and variety.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-CANCER",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Cancer'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Cancer on the 7th house: the partner tends to be caring, protective and emotionally attached, with a family-centred partnership.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-CANCER",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Cancer'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Cancer on the Navamsa 7th: the inner picture of the partner is caring, protective and emotionally attached, with a family-centred partnership.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-LEO",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Leo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Leo on the 7th house: the partner tends to be warm, proud and generous, and appreciation and respect matter a great deal.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-LEO",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Leo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Leo on the Navamsa 7th: the inner picture of the partner is warm, proud and generous, and appreciation and respect matter a great deal.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-VIRGO",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Virgo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Virgo on the 7th house: the partner tends to be practical, attentive and helpful, showing love through service and detail.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-VIRGO",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Virgo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Virgo on the Navamsa 7th: the inner picture of the partner is practical, attentive and helpful, showing love through service and detail.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-LIBRA",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Libra'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Libra on the 7th house: the partner tends to be refined, sociable and fair-minded, with a harmonious, partnership-oriented bond.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-LIBRA",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Libra'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Libra on the Navamsa 7th: the inner picture of the partner is refined, sociable and fair-minded, with a harmonious, partnership-oriented bond.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-SCORPIO",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Scorpio'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Scorpio on the 7th house: the partner tends to be intense, loyal and private, with deep, transformative bonding and strong emotions.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-SCORPIO",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Scorpio'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Scorpio on the Navamsa 7th: the inner picture of the partner is intense, loyal and private, with deep, transformative bonding and strong emotions.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-SAGITTARIUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Sagittarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Sagittarius on the 7th house: the partner tends to be free-spirited, honest and philosophical, with shared beliefs, travel and growth.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-SAGITTARIUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Sagittarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Sagittarius on the Navamsa 7th: the inner picture of the partner is free-spirited, honest and philosophical, with shared beliefs, travel and growth.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-CAPRICORN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Capricorn'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Capricorn on the 7th house: the partner tends to be mature, responsible and ambitious, with a committed partnership that deepens with time.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-CAPRICORN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Capricorn'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Capricorn on the Navamsa 7th: the inner picture of the partner is mature, responsible and ambitious, with a committed partnership that deepens with time.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-AQUARIUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Aquarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aquarius on the 7th house: the partner tends to be independent, friendly and unconventional, where friendship and freedom matter.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-AQUARIUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Aquarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aquarius on the Navamsa 7th: the inner picture of the partner is independent, friendly and unconventional, where friendship and freedom matter.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D1-PISCES",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "hsign(7) == 'Pisces'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Pisces on the 7th house: the partner tends to be gentle, imaginative and compassionate, a devoted and sensitive partner.",
+"tier": "classical-general",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-7SIGN-D9-PISCES",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "hsign(7,'D9') == 'Pisces'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Pisces on the Navamsa 7th: the inner picture of the partner is gentle, imaginative and compassionate, a devoted and sensitive partner.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-01",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 1",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 1st: the partner and partnership are central to who you are, and relationships are entered with personal involvement.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-02",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 2",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 2nd: marriage ties into family, finances and shared values, and the partner is often linked to the family circle.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-03",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 3",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 3rd: a communicative, effort-based partnership, with the partner met through siblings, neighbours or shared interests.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-04",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 4",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 4th: a domestic, home-centred marriage where emotional security matters most.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-05",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 5",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 5th: a romance-led partnership where love, creativity and children are intertwined.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-06",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 6",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 6th: the partnership involves service, health or friction to work through, a supportive but demanding bond.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-07",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 7",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 7th: the partnership is strongly emphasised, with a clear and committed marital focus.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-08",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 8",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 8th: a deep, transformative and sometimes intense bond, with shared resources and emotional depth.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-09",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 9",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 9th: a partner who shares beliefs, learning or travel, with fortune through marriage.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-10",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 10",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 10th: the partner is tied to career and public life, and partnership and status support each other.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-11",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 11",
+"tone": "+",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 11th: a friendship-based partnership within social circles, with gains through marriage.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-12",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house(lord(7)) == 12",
+"tone": "~",
+"w": 2,
+"tpl": 1,
+"text": "The 7th lord in the 12th: a private, distant or foreign-linked partnership, with privacy and sacrifice as themes.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-SUN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Sun' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 7th: a proud, capable or dignified partner, where mutual respect matters more than dominance.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-MOON",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Moon' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 7th: a caring, emotional and receptive partner, with a strong need for emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-MARS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Mars' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 7th: a passionate, energetic and assertive partnership, where directness needs balance.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-MERCURY",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Mercury' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 7th: a youthful, intelligent and communicative partner, with friendship and conversation sustaining the bond.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-JUPITER",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Jupiter' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 7th: a wise, generous and supportive partner, with marriage tending to bring growth and goodwill.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-VENUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Venus' in planets_in(7)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 7th: an affectionate, attractive and harmonious partnership, with strong appreciation of the partner.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-SATURN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Saturn' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 7th: a mature, serious and loyal partner, where commitment may come later but lasts.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-RAHU",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Rahu' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 7th: an unconventional, magnetic partnership, possibly across cultures or backgrounds, steadied by honesty and clarity.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7-KETU",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "'Ketu' in planets_in(7)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 7th: a detached, spiritual or karmic partnership, where closeness grows through understanding rather than display.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-SUN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Sun' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the Navamsa 7th: the inner picture of marriage carries pride and a need for mutual respect.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-MOON",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Moon' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the Navamsa 7th: the inner picture of marriage carries emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-MARS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Mars' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the Navamsa 7th: the inner picture of marriage carries passion and assertiveness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-MERCURY",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Mercury' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the Navamsa 7th: the inner picture of marriage carries friendship and conversation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-JUPITER",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Jupiter' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the Navamsa 7th: the inner picture of marriage carries goodwill and wisdom.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-VENUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Venus' in planets_in(7,'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the Navamsa 7th: the inner picture of marriage carries warmth and attraction.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-SATURN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Saturn' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the Navamsa 7th: the inner picture of marriage carries seriousness, loyalty and slower, steadier commitment.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-RAHU",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Rahu' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the Navamsa 7th: the inner picture of marriage carries an unconventional or intense element.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-H7N-KETU",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "'Ketu' in planets_in(7,'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the Navamsa 7th: the inner picture of marriage carries detachment and karmic depth.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-01",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 1st: charming and relationship-oriented, and attracts partners easily.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-02",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 2",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 2nd: affection expressed through speech, food and family comfort.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-03",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 3",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 3rd: romance through communication, shared activities and short trips.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-04",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 4th: a comfort-seeking, home-loving approach to love.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-05",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 5th: romantic, playful and creative in love.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-06",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 6th: love entangled with service and effort, where harmony needs upkeep.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-07",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 7",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 7th: a strong value on partnership and a harmonious, affectionate marriage.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-08",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 8th: deep, intense and private bonding, with emotional depth and shared resources.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-09",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 9th: love linked to shared values, travel or a teacher-like partner.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-10",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 10th: charm in public life, with partners connected to career or status.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-11",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 11th: fulfilment through friendship-based love and social circles.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-12",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Venus') == 12",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 12th: private, imaginative and sensual love, with pleasures kept out of public view.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-DIG-STRONG",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "dignity('Venus') in ('own','exalted')",
+"tone": "+",
+"w": 2,
+"tpl": 0,
+"text": "Venus is strong (own or exalted): affection, harmony and appreciation in the marriage.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUS-DIG-WEAK",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "dignity('Venus') == 'debilitated'",
+"tone": "~",
+"w": 2,
+"tpl": 0,
+"text": "Venus is debilitated: affection and harmony are built through patience and conscious appreciation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUSN-DIG-STRONG",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity('Venus','D9') in ('own','exalted')",
+"tone": "+",
+"w": 2,
+"tpl": 0,
+"text": "Venus is strong in the Navamsa: the inner experience of love and marriage is warm and rewarding, and deepens with time.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-VENUSN-DIG-WEAK",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity('Venus','D9') == 'debilitated'",
+"tone": "~",
+"w": 2,
+"tpl": 0,
+"text": "Venus is debilitated in the Navamsa: the inner experience of love needs patience and trust to deepen.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-JUPITERN-DIG-STRONG",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity('Jupiter','D9') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Jupiter is strong in the Navamsa: goodwill, wisdom and stability in the marriage grow with maturity.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-JUPITERN-DIG-WEAK",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity('Jupiter','D9') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Jupiter is debilitated in the Navamsa: shared values and wisdom in the marriage are built through effort.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-STRONG",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "dignity(lord(7)) in ('own','exalted')",
+"tone": "+",
+"w": 2,
+"tpl": 0,
+"text": "The 7th lord is strong (own or exalted): a stable, well-supported marriage.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-WEAK",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "dignity(lord(7)) == 'debilitated'",
+"tone": "~",
+"w": 2,
+"tpl": 0,
+"text": "The 7th lord is debilitated: the partnership asks for patience and effort, and deepens with time and understanding.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-STRONG",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity(lord(7,'D9'),'D9') in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The Navamsa 7th lord is strong: the inner side of marriage is steady and rewarding.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-WEAK",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "dignity(lord(7,'D9'),'D9') == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The Navamsa 7th lord is debilitated: the inner side of marriage needs patience and trust.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-RETRO",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "retro(lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 7th lord is retrograde: the partnership is reflective and revisited, with commitment decisions made carefully or after delay.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-COMBUST",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "combust(lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 7th lord is combust: the partner's voice or role can be overshadowed by ego or pride, and mutual respect restores balance.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-KUJA",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "house('Mars') in (1,2,4,7,8,12)",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "Mars in a house traditionally watched in marriage (Kuja dosha): strong passion and assertiveness in partnership. Awareness, patience and a partner of similar energy balance this, and tradition regards many cases as cancelled.",
+"tier": "tradition",
+"src": "Kuja dosha, tradition (cancellation rules to add)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-VENUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Venus')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Venus: the partnership gains warmth and attraction.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-VENUS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Venus',lord(7))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Venus: the partnership gains warmth and attraction.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-MARS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Mars')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Mars: the partnership gains passion and assertiveness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-MARS",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Mars',lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Mars: the partnership gains passion and assertiveness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-SATURN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Saturn')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Saturn: the partnership gains seriousness, loyalty and slower, steadier commitment.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-SATURN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Saturn',lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Saturn: the partnership gains seriousness, loyalty and slower, steadier commitment.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-JUPITER",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Jupiter')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Jupiter: the partnership gains goodwill and wisdom.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-JUPITER",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Jupiter',lord(7))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Jupiter: the partnership gains goodwill and wisdom.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-RAHU",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Rahu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Rahu: the partnership gains an unconventional or intense element.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-KETU",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Ketu')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Ketu: the partnership gains detachment and karmic depth.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-MOON",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Moon')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Moon: the partnership gains emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-MOON",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Moon',lord(7))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Moon: the partnership gains emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-MERCURY",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Mercury')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Mercury: the partnership gains friendship and conversation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-MERCURY",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Mercury',lord(7))",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Mercury: the partnership gains friendship and conversation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-CONJ-SUN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "conj(lord(7),'Sun')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord with Sun: the partnership gains pride and a need for mutual respect.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7-ASP-SUN",
+"chart": "D1",
+"sec": [
+18
+],
+"cond": "aspects_pl('Sun',lord(7))",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The 7th lord aspected by Sun: the partnership gains pride and a need for mutual respect.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-VENUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Venus','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Venus: the partnership gains warmth and attraction.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-VENUS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Venus',lord(7,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Venus: the partnership gains warmth and attraction.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-MARS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Mars','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Mars: the partnership gains passion and assertiveness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-MARS",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Mars',lord(7,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Mars: the partnership gains passion and assertiveness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-SATURN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Saturn','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Saturn: the partnership gains seriousness, loyalty and slower, steadier commitment.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-SATURN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Saturn',lord(7,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Saturn: the partnership gains seriousness, loyalty and slower, steadier commitment.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-JUPITER",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Jupiter','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Jupiter: the partnership gains goodwill and wisdom.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-JUPITER",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Jupiter',lord(7,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Jupiter: the partnership gains goodwill and wisdom.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-RAHU",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Rahu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Rahu: the partnership gains an unconventional or intense element.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-KETU",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Ketu','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Ketu: the partnership gains detachment and karmic depth.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-MOON",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Moon','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Moon: the partnership gains emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-MOON",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Moon',lord(7,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Moon: the partnership gains emotional closeness.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-MERCURY",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Mercury','D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Mercury: the partnership gains friendship and conversation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-MERCURY",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Mercury',lord(7,'D9'),'D9')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Mercury: the partnership gains friendship and conversation.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-CONJ-SUN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "conj(lord(7,'D9'),'Sun','D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord with Sun: the partnership gains pride and a need for mutual respect.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "MR-L7N-ASP-SUN",
+"chart": "D9",
+"sec": [
+18
+],
+"cond": "aspects_pl('Sun',lord(7,'D9'),'D9')",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "The Navamsa 7th lord aspected by Sun: the partnership gains pride and a need for mutual respect.",
+"tier": "tradition",
+"src": "Marriage and life partner: framework section 18 (template wording, refine in rule library)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-ARIES",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Aries'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aries lagna: plenty of heat and drive, with headaches, overexertion and haste the usual stressors; regular exercise and cooling rest help.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-TAURUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Taurus'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Taurus lagna: a sturdy, slow-burning build with tension held in the neck and throat; movement and variety keep it light.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-GEMINI",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Gemini'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Gemini lagna: a quick, nervous system where breath, shoulders and sleep respond to calm routines.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-CANCER",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Cancer'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Cancer lagna: digestion and mood move together, with emotional stress showing in the stomach; regular meals and calm surroundings help.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-LEO",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Leo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Leo lagna: strong vitality and heart, where pacing and avoiding overheating or pride-driven overwork matter.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-VIRGO",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Virgo'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Virgo lagna: a sensitive digestion and a tendency to worry, steadied by routine, clean diet and rest.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-LIBRA",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Libra'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Libra lagna: a need for balance, with attention to the lower back and kidney area and avoiding extremes of diet and schedule.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-SCORPIO",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Scorpio'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Scorpio lagna: deep stamina and recovery, with strong emotions that can lodge in the body, so healthy release outlets matter.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-SAGITTARIUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Sagittarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Sagittarius lagna: an active, optimistic constitution where hips, thighs and liver respond to moderation in food and travel.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-CAPRICORN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Capricorn'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Capricorn lagna: a lean, enduring build where joints, bones and skin respond to warmth, flexibility and rest.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-AQUARIUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Aquarius'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Aquarius lagna: nervous energy and circulation, with ankles and calves benefiting from routine and sleep.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LAGNA-PISCES",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "lagna() == 'Pisces'",
+"tone": "0",
+"w": 1,
+"tpl": 0,
+"text": "Pisces lagna: a sensitive build that absorbs its surroundings, where feet, sleep and immunity benefit from boundaries and rest.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LL-STRONG",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "dignity(lord(1)) in ('own','exalted')",
+"tone": "+",
+"w": 2,
+"tpl": 0,
+"text": "The lagna lord is strong (own or exalted): good vitality, recovery and self-reliance.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-LL-WEAK",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "dignity(lord(1)) == 'debilitated'",
+"tone": "~",
+"w": 2,
+"tpl": 0,
+"text": "The lagna lord is debilitated: vitality and routine benefit from steady, conscious care.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-SUN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Sun' in planets_in(1)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 1st: strong vitality and heat, where headaches and pride-driven overwork are the usual watch-points.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-MOON",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Moon' in planets_in(1)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 1st: a sensitive, fluctuating energy that follows mood, steadied by regular sleep and routine.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-MARS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mars' in planets_in(1)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 1st: abundant energy and quick recovery, with a risk of cuts, burns, haste and inflammation.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-MERCURY",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mercury' in planets_in(1)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 1st: a nervy, mentally active system, where resting the mind protects sleep and digestion.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-JUPITER",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Jupiter' in planets_in(1)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 1st: a robust, protected constitution, with attention to excess in food and weight.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-VENUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Venus' in planets_in(1)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 1st: a pleasant, attractive constitution, where sugar, indulgence and hormonal balance deserve moderation.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-SATURN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Saturn' in planets_in(1)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 1st: a lean, enduring but cold-prone frame, where energy builds slowly and joints, bones and fatigue need steady care.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-RAHU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Rahu' in planets_in(1)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 1st: an unusual, restless energy with stress sensitivity, where irregular routines and stimulants drain vitality.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H1-KETU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Ketu' in planets_in(1)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 1st: a sensitive constitution that responds to subtle stress, helped by regular practice and rest.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-SUN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Sun' in planets_in(6)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 6th: good resilience and recovery, strong against rivals and illness, with overwork to avoid.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-MOON",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Moon' in planets_in(6)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 6th: emotional stress felt in the body, where digestion and sleep follow mood.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-MARS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mars' in planets_in(6)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 6th: strong resistance and fighting spirit, with inflammation, accidents and anger to watch.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-MERCURY",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mercury' in planets_in(6)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 6th: worry and nerves affecting digestion, and a skill for analytical health routines.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-JUPITER",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Jupiter' in planets_in(6)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 6th: protective but prone to excess, with liver, weight and sugar balance to mind.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-VENUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Venus' in planets_in(6)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 6th: sensitivity to indulgence and hormonal swings, helped by moderation and routine.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-SATURN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Saturn' in planets_in(6)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 6th: great stamina and discipline, where chronic strain needs regular rest and check-ups.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-RAHU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Rahu' in planets_in(6)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 6th: strong competitive resilience, with unusual or hard-to-pin-down stress responses needing attention.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H6-KETU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Ketu' in planets_in(6)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 6th: detachment from routine, where subtle ailments are easy to overlook, so regular check-ups help.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-SUN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Sun' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun in the 12th: lower vitality reserves, where eyes, sleep and rest need extra attention.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-MOON",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Moon' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon in the 12th: mood-sensitive sleep, restored by privacy and retreat.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-MARS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mars' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars in the 12th: restless nights and surplus heat, helped by exercise and wind-down routines.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-MERCURY",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Mercury' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury in the 12th: an active mind at night, where sleep hygiene matters.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-JUPITER",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Jupiter' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter in the 12th: restful, protected sleep, restored by retreat and travel.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-VENUS",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Venus' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus in the 12th: sound, pleasurable rest, with overindulgence to avoid.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-SATURN",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Saturn' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn in the 12th: fatigue and worry at night, steadied by routine and rest.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-RAHU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Rahu' in planets_in(12)",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu in the 12th: a restless mind and irregular sleep, drained by digital and sensory overload.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "HV-H12-KETU",
+"chart": "D1",
+"sec": [
+19
+],
+"cond": "'Ketu' in planets_in(12)",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu in the 12th: a calm inner life, restored by meditation and solitude.",
+"tier": "tradition",
+"src": "Health, vitality and stress response: framework section 19 (traditional body-area associations, not diagnoses; template wording)",
+"status": "draft"
+},
+{
+"id": "ED-JUP-451",
+"chart": "D1",
+"sec": [
+4
+],
+"cond": "house('Jupiter') in (4,5,9)",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Jupiter in the 4th, 5th or 9th: strong support for learning, higher education and good teachers.",
+"tier": "tradition",
+"src": "Education and learning: merged into framework section 4 (template wording)",
+"status": "draft"
+},
+{
+"id": "ED-MER-451",
+"chart": "D1",
+"sec": [
+4
+],
+"cond": "house('Mercury') in (4,5,9)",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "Mercury in the 4th, 5th or 9th: a quick learner with aptitude for study, exams and teaching.",
+"tier": "tradition",
+"src": "Education and learning: merged into framework section 4 (template wording)",
+"status": "draft"
+},
+{
+"id": "ED-L9-STRONG",
+"chart": "D1",
+"sec": [
+4,
+17
+],
+"cond": "dignity(lord(9)) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 0,
+"text": "The 9th lord is strong: higher education, mentors and fortune support learning.",
+"tier": "tradition",
+"src": "Education and learning: merged into framework section 4 (template wording)",
+"status": "draft"
+},
+{
+"id": "ED-L5-DUSTHANA",
+"chart": "D1",
+"sec": [
+4
+],
+"cond": "house(lord(5)) in (6,8,12)",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 5th lord is in a dusthana: formal study takes extra effort, and learning often comes through practice or later in life.",
+"tier": "tradition",
+"src": "Education and learning: merged into framework section 4 (template wording)",
+"status": "draft"
+},
+{
+"id": "ED-L4-DUSTHANA",
+"chart": "D1",
+"sec": [
+4
+],
+"cond": "house(lord(4)) in (6,8,12)",
+"tone": "~",
+"w": 1,
+"tpl": 0,
+"text": "The 4th lord is in a dusthana: early schooling may be interrupted or shift, and focused effort later closes the gap.",
+"tier": "tradition",
+"src": "Education and learning: merged into framework section 4 (template wording)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-ASHWINI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Ashwini'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Ashwini (ruled by Ketu, deity Ashwini Kumaras): quick, energetic and initiating, with a healing and helping instinct. Acts first and learns on the move, and patience with slow processes needs building.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-ASHWINI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Ashwini'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Ashwini (ruled by Ketu): the outer manner is swift and youthful in presence, a restless starter who is eager to help.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-BHARANI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Bharani'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Bharani (ruled by Venus, deity Yama): intense, responsible and able to carry heavy loads. Strong appetites and a strong sense of duty pull against each other, and life teaches through endurance.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-BHARANI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Bharani'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Bharani (ruled by Venus): the outer manner is determined and magnetic, with a sensual manner and a serious undercurrent.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-KRITTIKA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Krittika'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Krittika (ruled by Sun, deity Agni): sharp, purifying and decisive, with a critical, perfecting mind. Pride and a cutting tongue need managing, and loyalty is protective.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-KRITTIKA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Krittika'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Krittika (ruled by Sun): the outer manner is direct, commanding and clean-cut, honest to the point of bluntness.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-ROHINI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Rohini'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Rohini (ruled by Moon, deity Brahma): charming, sensual and creative, with a strong wish for comfort, beauty and security. Attachment can turn possessive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-ROHINI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Rohini'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Rohini (ruled by Moon): the outer manner is attractive, imaginative and pleasing in manner.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-MRIGASHIRA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Mrigashira'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Mrigashira (ruled by Mars, deity Soma): curious, searching and gentle. A restless seeker of ideas and experience who finds it hard to settle, with a light, sweet manner.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-MRIGASHIRA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Mrigashira'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Mrigashira (ruled by Mars): the outer manner is alert, curious and youthful, a little shy.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-ARDRA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Ardra'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Ardra (ruled by Rahu, deity Rudra): intense, stormy and transformative in feeling, with a sharp mind. Growth comes through upheaval and honest release.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-ARDRA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Ardra'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Ardra (ruled by Rahu): the outer manner is intense and intellectually restless, with an air of change.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-PUNARVASU",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Punarvasu'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Punarvasu (ruled by Jupiter, deity Aditi): optimistic, forgiving and able to start again. Values home and safety, with a simple philosophical view, and returns to balance after setbacks.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-PUNARVASU",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Punarvasu'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Punarvasu (ruled by Jupiter): the outer manner is gentle, adaptable and wholesome in presence.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-PUSHYA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Pushya'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Pushya (ruled by Saturn, deity Brihaspati): nurturing, dutiful and wise. Protective and supportive, valuing order, tradition and responsibility, though emotionally reserved at first.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-PUSHYA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Pushya'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Pushya (ruled by Saturn): the outer manner is dignified, caring and steady in bearing.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-ASHLESHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Ashlesha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Ashlesha (ruled by Mercury, deity Nagas): perceptive, psychologically sharp and private. Strong intuition and charm, with a guarded, clinging side that eases with trust and open talk.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-ASHLESHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Ashlesha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Ashlesha (ruled by Mercury): the outer manner is penetrating, magnetic and watchful.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-MAGHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Magha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Magha (ruled by Ketu, deity Pitris): regal, proud and attached to lineage and tradition. Natural dignity and a sense of rightful place, with a need for respect.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-MAGHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Magha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Magha (ruled by Ketu): the outer manner is stately and authoritative in presence.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-PURVA-PHALGUNI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Purva Phalguni'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Purva Phalguni (ruled by Venus, deity Bhaga): warm, playful and pleasure-loving, generous, creative and social, with a need for rest and enjoyment.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-PURVA-PHALGUNI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Purva Phalguni'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Purva Phalguni (ruled by Venus): the outer manner is charming, relaxed and expressive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-UTTARA-PHALGUNI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Uttara Phalguni'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Uttara Phalguni (ruled by Sun, deity Aryaman): dependable, helpful and friendly, a steady giver who values fairness, contracts and loyal friendship.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-UTTARA-PHALGUNI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Uttara Phalguni'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Uttara Phalguni (ruled by Sun): the outer manner is kind, reliable and composed.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-HASTA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Hasta'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Hasta (ruled by Moon, deity Savitar): skilful, resourceful and witty, with clever hands and mind, practical humour and a gift for craft or healing.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-HASTA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Hasta'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Hasta (ruled by Moon): the outer manner is neat, capable and quick.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-CHITRA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Chitra'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Chitra (ruled by Mars, deity Tvashta): creative, image-conscious and exacting, with a strong design sense and a drive to build something distinctive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-CHITRA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Chitra'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Chitra (ruled by Mars): the outer manner is striking, stylish and polished.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-SWATI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Swati'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Swati (ruled by Rahu, deity Vayu): independent, flexible and freedom-loving. Adapts like the wind, is diplomatic, resists being bound, and suits commerce and balance.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-SWATI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Swati'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Swati (ruled by Rahu): the outer manner is graceful, adaptable and self-reliant.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-VISHAKHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Vishakha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Vishakha (ruled by Jupiter, deity Indra and Agni): determined, goal-driven and persistent, with a competitive streak and the capacity to win through steady effort.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-VISHAKHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Vishakha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Vishakha (ruled by Jupiter): the outer manner is purposeful, intense and persuasive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-ANURADHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Anuradha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Anuradha (ruled by Saturn, deity Mitra): devoted, friendly and steady, with a gift for friendship and loyalty, organising groups, and persisting through difficulty.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-ANURADHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Anuradha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Anuradha (ruled by Saturn): the outer manner is warm, loyal and composed.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-JYESHTHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Jyeshtha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Jyeshtha (ruled by Mercury, deity Indra): protective, seniority-minded and capable, with a strong sense of responsibility and rank, and a need to be seen as capable.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-JYESHTHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Jyeshtha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Jyeshtha (ruled by Mercury): the outer manner is commanding, proud and resourceful.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-MULA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Mula'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Mula (ruled by Ketu, deity Nirriti): root-seeking, investigative and uncompromising. Goes to the heart of things, with upheaval that clears the old and a research streak.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-MULA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Mula'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Mula (ruled by Ketu): the outer manner is intense, probing and unconventional.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-PURVA-ASHADHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Purva Ashadha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Purva Ashadha (ruled by Venus, deity Apas): enthusiastic, persuasive and spirited, energetic and optimistic, with a flair for argument and inspiration.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-PURVA-ASHADHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Purva Ashadha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Purva Ashadha (ruled by Venus): the outer manner is confident, spirited and friendly.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-UTTARA-ASHADHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Uttara Ashadha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Uttara Ashadha (ruled by Sun, deity Vishvadevas): principled, patient and enduring. Slow but lasting success, with a strong sense of duty and an ethical stance.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-UTTARA-ASHADHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Uttara Ashadha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Uttara Ashadha (ruled by Sun): the outer manner is dignified, calm and conscientious.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-SHRAVANA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Shravana'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Shravana (ruled by Moon, deity Vishnu): attentive, learning-oriented and a good listener, gathering knowledge by listening and connected to tradition, communication and guidance.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-SHRAVANA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Shravana'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Shravana (ruled by Moon): the outer manner is attentive, composed and well-informed.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-DHANISHTA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Dhanishta'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Dhanishta (ruled by Mars, deity Vasus): energetic, rhythmic and ambitious, with a drive for wealth and recognition, a musical or team sense, and an independent streak.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-DHANISHTA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Dhanishta'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Dhanishta (ruled by Mars): the outer manner is active, outgoing and spirited.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-SHATABHISHA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Shatabhisha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Shatabhisha (ruled by Rahu, deity Varuna): independent, private and healing-minded, an unconventional, researching mind with a need for solitude.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-SHATABHISHA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Shatabhisha'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Shatabhisha (ruled by Rahu): the outer manner is reserved, unconventional and distinctive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-PURVA-BHADRAPADA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Purva Bhadrapada'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Purva Bhadrapada (ruled by Jupiter, deity Aja Ekapada): intense, idealistic and transformative, with passionate convictions and an inner fire that benefits from grounding.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-PURVA-BHADRAPADA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Purva Bhadrapada'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Purva Bhadrapada (ruled by Jupiter): the outer manner is serious, intense and thoughtful.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-UTTARA-BHADRAPADA",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Uttara Bhadrapada'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Uttara Bhadrapada (ruled by Saturn, deity Ahir Budhnya): deep, calm and steady, with great depth of feeling, patience, a spiritual leaning and strong self-control.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-UTTARA-BHADRAPADA",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Uttara Bhadrapada'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Uttara Bhadrapada (ruled by Saturn): the outer manner is calm, deep and restrained.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-MOON-REVATI",
+"chart": "D1",
+"sec": [
+1,
+10,
+17
+],
+"cond": "nak('Moon') == 'Revati'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Moon in Revati (ruled by Mercury, deity Pushan): gentle, caring and protective of the vulnerable, imaginative and travel-minded, a finisher and guide.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-LAGNA-REVATI",
+"chart": "D1",
+"sec": [
+1,
+10
+],
+"cond": "lagna_nak() == 'Revati'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lagna in Revati (ruled by Mercury): the outer manner is kind, graceful and sensitive.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-GANA-DEVA",
+"chart": "D1",
+"sec": [
+1,
+7,
+18
+],
+"cond": "gana() == 'Deva'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Deva gana (Moon star class): temperament tends to be gentle, generous and principled, drawn to harmony and goodwill. This is a traditional temperament class, not a moral judgement.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-GANA-MANUSHYA",
+"chart": "D1",
+"sec": [
+1,
+7,
+18
+],
+"cond": "gana() == 'Manushya'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Manushya gana (Moon star class): temperament tends to be balanced and worldly, with human warmth, ambition and a mix of idealism and practicality. This is a traditional temperament class, not a moral judgement.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-GANA-RAKSHASA",
+"chart": "D1",
+"sec": [
+1,
+7,
+18
+],
+"cond": "gana() == 'Rakshasa'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rakshasa gana (Moon star class): temperament tends to be forceful, intense and independent, with strong appetites and a direct streak that benefits from conscious softening. This is a traditional temperament class, not a moral judgement.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-HORSE",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Horse'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Horse yoni (Moon star animal): the instinctive nature in intimacy tends to be free-spirited, energetic and restless in affection.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-ELEPHANT",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Elephant'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Elephant yoni (Moon star animal): the instinctive nature in intimacy tends to be dignified, strong and steady, with a sensual, loyal nature.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-SHEEP",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Sheep'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Sheep yoni (Moon star animal): the instinctive nature in intimacy tends to be gentle, social and protective, with a modest, loyal nature.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-SERPENT",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Serpent'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Serpent yoni (Moon star animal): the instinctive nature in intimacy tends to be sensual, private and intense, with strong attachment.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-DOG",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Dog'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Dog yoni (Moon star animal): the instinctive nature in intimacy tends to be loyal, watchful and direct, with strong feeling underneath.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-CAT",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Cat'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Cat yoni (Moon star animal): the instinctive nature in intimacy tends to be independent, graceful and selective in affection.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-RAT",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Rat'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Rat yoni (Moon star animal): the instinctive nature in intimacy tends to be resourceful, sensual and attentive to security.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-COW",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Cow'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Cow yoni (Moon star animal): the instinctive nature in intimacy tends to be nurturing, patient and affectionate.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-BUFFALO",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Buffalo'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Buffalo yoni (Moon star animal): the instinctive nature in intimacy tends to be steady, hardworking and loyal in affection.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-TIGER",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Tiger'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Tiger yoni (Moon star animal): the instinctive nature in intimacy tends to be passionate, proud and magnetic.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-DEER",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Deer'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Deer yoni (Moon star animal): the instinctive nature in intimacy tends to be gentle, sensitive and graceful, with a need for emotional safety.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-MONKEY",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Monkey'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Monkey yoni (Moon star animal): the instinctive nature in intimacy tends to be playful, quick and curious in affection.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-MONGOOSE",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Mongoose'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Mongoose yoni (Moon star animal): the instinctive nature in intimacy tends to be protective, spirited and self-reliant.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NK-YONI-LION",
+"chart": "D1",
+"sec": [
+2,
+18
+],
+"cond": "yoni() == 'Lion'",
+"tone": "0",
+"w": 1,
+"tpl": 1,
+"text": "Lion yoni (Moon star animal): the instinctive nature in intimacy tends to be proud, warm and commanding in love.",
+"tier": "tradition",
+"src": "Nakshatra notes: starter wording written for this library (refine with your own notes)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-01",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 1st: authority and vitality are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-02",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 2nd: authority and vitality are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-03",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 3rd: authority and vitality are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-04",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 4th: authority and vitality are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-05",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 5th: authority and vitality are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-06",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 6th: authority and vitality are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-07",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 7th: authority and vitality are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-08",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 8th: authority and vitality are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-09",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 9th: authority and vitality are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-10",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 10th: authority and vitality are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-11",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 11th: authority and vitality are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-12",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and house(nak_lord('Sun')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun delivers its results through its star lord, {nl:Sun}, which stands in the 12th: authority and vitality are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-OWNSTAR",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') == 'Sun'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun sits in its own nakshatra: results for authority and vitality arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-LORDSTRONG",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and dignity(nak_lord('Sun')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Sun's star lord, {nl:Sun}, is strong: the delivery of authority and vitality is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SUN-LORDWEAK",
+"chart": "D1",
+"sec": [
+1,
+13
+],
+"cond": "nak_lord('Sun') != 'Sun' and dignity(nak_lord('Sun')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Sun's star lord, {nl:Sun}, is debilitated: the delivery of authority and vitality asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-01",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 1st: mind and emotional comfort are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-02",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 2nd: mind and emotional comfort are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-03",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 3rd: mind and emotional comfort are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-04",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 4th: mind and emotional comfort are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-05",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 5th: mind and emotional comfort are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-06",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 6th: mind and emotional comfort are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-07",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 7th: mind and emotional comfort are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-08",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 8th: mind and emotional comfort are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-09",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 9th: mind and emotional comfort are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-10",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 10th: mind and emotional comfort are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-11",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 11th: mind and emotional comfort are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-12",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and house(nak_lord('Moon')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon delivers its results through its star lord, {nl:Moon}, which stands in the 12th: mind and emotional comfort are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-OWNSTAR",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') == 'Moon'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon sits in its own nakshatra: results for mind and emotional comfort arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-LORDSTRONG",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and dignity(nak_lord('Moon')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Moon's star lord, {nl:Moon}, is strong: the delivery of mind and emotional comfort is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MOON-LORDWEAK",
+"chart": "D1",
+"sec": [
+1,
+3,
+17
+],
+"cond": "nak_lord('Moon') != 'Moon' and dignity(nak_lord('Moon')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Moon's star lord, {nl:Moon}, is debilitated: the delivery of mind and emotional comfort asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-01",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 1st: drive and courage are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-02",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 2nd: drive and courage are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-03",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 3rd: drive and courage are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-04",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 4th: drive and courage are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-05",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 5th: drive and courage are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-06",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 6th: drive and courage are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-07",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 7th: drive and courage are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-08",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 8th: drive and courage are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-09",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 9th: drive and courage are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-10",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 10th: drive and courage are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-11",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 11th: drive and courage are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-12",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and house(nak_lord('Mars')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars delivers its results through its star lord, {nl:Mars}, which stands in the 12th: drive and courage are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-OWNSTAR",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') == 'Mars'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars sits in its own nakshatra: results for drive and courage arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-LORDSTRONG",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and dignity(nak_lord('Mars')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mars's star lord, {nl:Mars}, is strong: the delivery of drive and courage is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MARS-LORDWEAK",
+"chart": "D1",
+"sec": [
+10,
+4,
+19
+],
+"cond": "nak_lord('Mars') != 'Mars' and dignity(nak_lord('Mars')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mars's star lord, {nl:Mars}, is debilitated: the delivery of drive and courage asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-01",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 1st: intellect and communication are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-02",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 2nd: intellect and communication are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-03",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 3rd: intellect and communication are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-04",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 4th: intellect and communication are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-05",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 5th: intellect and communication are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-06",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 6th: intellect and communication are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-07",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 7th: intellect and communication are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-08",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 8th: intellect and communication are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-09",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 9th: intellect and communication are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-10",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 10th: intellect and communication are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-11",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 11th: intellect and communication are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-12",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and house(nak_lord('Mercury')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury delivers its results through its star lord, {nl:Mercury}, which stands in the 12th: intellect and communication are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-OWNSTAR",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') == 'Mercury'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury sits in its own nakshatra: results for intellect and communication arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-LORDSTRONG",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and dignity(nak_lord('Mercury')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Mercury's star lord, {nl:Mercury}, is strong: the delivery of intellect and communication is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-MERCURY-LORDWEAK",
+"chart": "D1",
+"sec": [
+4,
+16
+],
+"cond": "nak_lord('Mercury') != 'Mercury' and dignity(nak_lord('Mercury')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Mercury's star lord, {nl:Mercury}, is debilitated: the delivery of intellect and communication asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-01",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 1st: wisdom and growth are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-02",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 2nd: wisdom and growth are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-03",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 3rd: wisdom and growth are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-04",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 4th: wisdom and growth are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-05",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 5th: wisdom and growth are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-06",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 6th: wisdom and growth are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-07",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 7th: wisdom and growth are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-08",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 8th: wisdom and growth are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-09",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 9th: wisdom and growth are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-10",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 10th: wisdom and growth are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-11",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 11th: wisdom and growth are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-12",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and house(nak_lord('Jupiter')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter delivers its results through its star lord, {nl:Jupiter}, which stands in the 12th: wisdom and growth are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-OWNSTAR",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') == 'Jupiter'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter sits in its own nakshatra: results for wisdom and growth arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-LORDSTRONG",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and dignity(nak_lord('Jupiter')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter's star lord, {nl:Jupiter}, is strong: the delivery of wisdom and growth is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-JUPITER-LORDWEAK",
+"chart": "D1",
+"sec": [
+5,
+6,
+4
+],
+"cond": "nak_lord('Jupiter') != 'Jupiter' and dignity(nak_lord('Jupiter')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Jupiter's star lord, {nl:Jupiter}, is debilitated: the delivery of wisdom and growth asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-01",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 1st: relationships and comfort are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-02",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 2nd: relationships and comfort are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-03",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 3rd: relationships and comfort are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-04",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 4th: relationships and comfort are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-05",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 5th: relationships and comfort are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-06",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 6th: relationships and comfort are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-07",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 7th: relationships and comfort are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-08",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 8th: relationships and comfort are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-09",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 9th: relationships and comfort are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-10",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 10th: relationships and comfort are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-11",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 11th: relationships and comfort are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-12",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and house(nak_lord('Venus')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus delivers its results through its star lord, {nl:Venus}, which stands in the 12th: relationships and comfort are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-OWNSTAR",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') == 'Venus'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus sits in its own nakshatra: results for relationships and comfort arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-LORDSTRONG",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and dignity(nak_lord('Venus')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Venus's star lord, {nl:Venus}, is strong: the delivery of relationships and comfort is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-VENUS-LORDWEAK",
+"chart": "D1",
+"sec": [
+2,
+7,
+18
+],
+"cond": "nak_lord('Venus') != 'Venus' and dignity(nak_lord('Venus')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Venus's star lord, {nl:Venus}, is debilitated: the delivery of relationships and comfort asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-01",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 1st: discipline and endurance are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-02",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 2nd: discipline and endurance are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-03",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 3rd: discipline and endurance are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-04",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 4th: discipline and endurance are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-05",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 5th: discipline and endurance are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-06",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 6th: discipline and endurance are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-07",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 7th: discipline and endurance are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-08",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 8th: discipline and endurance are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-09",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 9th: discipline and endurance are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-10",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 10th: discipline and endurance are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-11",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 11th: discipline and endurance are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-12",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and house(nak_lord('Saturn')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn delivers its results through its star lord, {nl:Saturn}, which stands in the 12th: discipline and endurance are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-OWNSTAR",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') == 'Saturn'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn sits in its own nakshatra: results for discipline and endurance arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-LORDSTRONG",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and dignity(nak_lord('Saturn')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Saturn's star lord, {nl:Saturn}, is strong: the delivery of discipline and endurance is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-SATURN-LORDWEAK",
+"chart": "D1",
+"sec": [
+14,
+9,
+19
+],
+"cond": "nak_lord('Saturn') != 'Saturn' and dignity(nak_lord('Saturn')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Saturn's star lord, {nl:Saturn}, is debilitated: the delivery of discipline and endurance asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-01",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 1st: ambition and reinvention are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-02",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 2nd: ambition and reinvention are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-03",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 3rd: ambition and reinvention are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-04",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 4th: ambition and reinvention are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-05",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 5th: ambition and reinvention are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-06",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 6th: ambition and reinvention are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-07",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 7th: ambition and reinvention are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-08",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 8th: ambition and reinvention are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-09",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 9th: ambition and reinvention are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-10",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 10th: ambition and reinvention are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-11",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 11th: ambition and reinvention are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-12",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and house(nak_lord('Rahu')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu delivers its results through its star lord, {nl:Rahu}, which stands in the 12th: ambition and reinvention are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-OWNSTAR",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') == 'Rahu'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu sits in its own nakshatra: results for ambition and reinvention arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-LORDSTRONG",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and dignity(nak_lord('Rahu')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Rahu's star lord, {nl:Rahu}, is strong: the delivery of ambition and reinvention is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-RAHU-LORDWEAK",
+"chart": "D1",
+"sec": [
+14,
+11,
+13
+],
+"cond": "nak_lord('Rahu') != 'Rahu' and dignity(nak_lord('Rahu')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Rahu's star lord, {nl:Rahu}, is debilitated: the delivery of ambition and reinvention asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-01",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 1",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 1st: detachment and insight are drawn into the self and personal initiative.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-02",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 2",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 2nd: detachment and insight are tied to speech, resources and family.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-03",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 3",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 3rd: detachment and insight are built through effort, skill and communication.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-04",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 4",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 4th: detachment and insight are anchored in home, learning and inner peace.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-05",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 5",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 5th: detachment and insight are channelled through creativity, intelligence and merit.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-06",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 6",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 6th: detachment and insight are worked out through service, effort and overcoming friction.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-07",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 7",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 7th: detachment and insight are worked out through partnerships and public dealings.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-08",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 8",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 8th: detachment and insight are deepened through transformation, research and shared resources.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-09",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 9",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 9th: detachment and insight are supported by fortune, mentors and belief.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-10",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 10",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 10th: detachment and insight are expressed in career and public standing.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-11",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 11",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 11th: detachment and insight are rewarded through gains, networks and ambitions.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-12",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and house(nak_lord('Ketu')) == 12",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu delivers its results through its star lord, {nl:Ketu}, which stands in the 12th: detachment and insight are played out privately, abroad or behind the scenes.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-OWNSTAR",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') == 'Ketu'",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu sits in its own nakshatra: results for detachment and insight arrive directly and consistently.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-LORDSTRONG",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and dignity(nak_lord('Ketu')) in ('own','exalted')",
+"tone": "+",
+"w": 1,
+"tpl": 1,
+"text": "Ketu's star lord, {nl:Ketu}, is strong: the delivery of detachment and insight is well supported.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
+"status": "draft"
+},
+{
+"id": "NKL-KETU-LORDWEAK",
+"chart": "D1",
+"sec": [
+6,
+15
+],
+"cond": "nak_lord('Ketu') != 'Ketu' and dignity(nak_lord('Ketu')) == 'debilitated'",
+"tone": "~",
+"w": 1,
+"tpl": 1,
+"text": "Ketu's star lord, {nl:Ketu}, is debilitated: the delivery of detachment and insight asks for patience and conscious effort.",
+"tier": "tradition",
+"src": "Nakshatra lord (star lord) principle, tradition (source to add)",
 "status": "draft"
 }
 ]
