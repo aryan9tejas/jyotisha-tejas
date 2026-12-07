@@ -522,97 +522,15 @@ def _bullets(rows, env, n_plain=4, n_links=4):
     return out
 
 
-_KPH = {1: 'drawn into the self and personal initiative', 2: 'tied to speech, resources and family', 3: 'built through effort, skill and communication', 4: 'anchored in home, learning and inner peace',
-        5: 'channelled through creativity, intelligence and merit', 6: 'worked out through service, effort and overcoming friction', 7: 'worked out through partnerships and public dealings',
-        8: 'deepened through transformation, research and shared resources', 9: 'supported by fortune, mentors and belief', 10: 'expressed in career and public standing',
-        11: 'rewarded through gains, networks and ambitions', 12: 'played out privately, abroad or behind the scenes'}
-_GOODH = (1, 4, 5, 7, 9, 10)
-_DUSTH = (6, 8, 12)
-_BENEF = ('Jupiter', 'Venus', 'Mercury', 'Moon')
-
-
-def _lh_rest(h, k, ch):
-    """The part of the stored lord-placement rule after the colon, so the house reading reuses the library wording."""
-    rid = f"LH-{h:02d}-{k:02d}" if ch == 'D1' else f"N9L-{h:02d}-{k:02d}"
-    for r in D.RULES:
-        if r['id'] == rid:
-            t = r['text']
-            return t.split(': ', 1)[1].rstrip('.') if ': ' in t else ''
-    return ''
-
-
-def _house_reading(env, h, ch):
-    """One house read through its sign, its occupants, its lord and the aspects it receives. Returns (text, tone, label)."""
-    area = D.HOUSES.get(h, '')
-    sign = env['hsign'](h, ch)
-    flav = getattr(D, 'SIGNFLAV', {}).get(sign, '')
-    occ = list(env['planets_in'](h, ch))
-    lord = env['lord'](h, ch)
-    k = env['house'](lord, ch)
-    sg = env['sign'](lord, ch)
-    dg = env['dignity'](lord, ch)
-    cond = []
-    if dg in ('exalted', 'debilitated'):
-        cond.append(dg)
-    elif dg == 'own' and k != h:
-        cond.append('in its own sign')
-    if ch == 'D1':
-        if env['retro'](lord):
-            cond.append('retrograde')
-        if env['combust'](lord):
-            cond.append('combust')
-        if env['vargottama'](lord):
-            cond.append('vargottama')
-    asp = [p for p in PL if p not in ('Rahu', 'Ketu') and p not in occ and p != lord and env['aspects'](p, h, ch)]
-    lord_asp = lord in [p for p in PL if p not in ('Rahu', 'Ketu')] and env['aspects'](lord, h, ch) and k != h
-    head = f"{_o(h)} house ({area}) is {sign}: {flav}." if flav else f"{_o(h)} house ({area}) is {sign}."
-    occt = (' ' + (occ[0] if len(occ) == 1 else ', '.join(occ[:-1]) + ' and ' + occ[-1]) + (' sits' if len(occ) == 1 else ' sit') + ' here.') if occ else ' No planet sits here, so its lord carries the results.'
-    where = f"stands in the {_o(k)} ({sg})" if k != h else f"stays in its own house ({sg})"
-    lt = f" Its lord, {lord}, {where}" + (f", {', '.join(cond)}" if cond else '')
-    rest = _lh_rest(h, k, ch)
-    if k == h:
-        rest = f"the house is self-sustaining and its themes of {area} are expressed directly"
-    elif not rest:
-        rest = f"the area of {area} is {_KPH[k]}"
-    lt += f", so {rest[0].lower() + rest[1:]}."
-    at = (' It is aspected by ' + ' and '.join(asp) + '.') if asp else ''
-    if lord_asp:
-        at += f" {lord} also looks back at it."
-    strong = dg in ('exalted', 'own') or (ch == 'D1' and env['vargottama'](lord) and dg != 'debilitated')
-    cancelled = dg == 'debilitated' and (env['dignity'](lord, 'D9') == 'exalted' if ch == 'D1' else False)
-    weak = (dg == 'debilitated' and not cancelled) or (ch == 'D1' and env['combust'](lord))
-    sc = (2 if strong else 0) - (2 if weak else 0) + (1 if k in _GOODH or k in (3, 11) else 0) - (1 if k in _DUSTH and not strong else 0)
-    if 'Jupiter' in asp or 'Jupiter' in occ:
-        sc += 1
-    if k in _DUSTH and strong:
-        v = "Although the lord stands in a dusthana, its strength turns the placement into an asset, with results earned through effort and service."
-        tone, lab = '~', 'supported by a strong lord placed in a dusthana, with effort'
-    elif sc >= 2:
-        v, tone, lab = "Overall this house is well supported and tends to deliver with less friction.", '+', 'well supported'
-    elif sc == 1:
-        v, tone, lab = "Overall this house is modestly supported.", '+', 'modestly supported'
-    elif sc == 0:
-        v, tone, lab = "Overall the house is mixed, and results depend on effort and timing.", '~', 'mixed, depends on effort and timing'
-    else:
-        v, tone, lab = "Overall this house asks for effort, and results come through testing.", '-', 'asks for effort'
-    if cancelled:
-        v += ' The lord\'s weakness is eased by its Navamsa strength.'
-    return f"{head}{occt}{lt}{at} {v}", tone, f"{_o(h)} house ({area}): {lab}"
-
-
-
-def _report(mine, env, pat_text, houses=()):
+def _report(mine, env, pat_text):
     d1 = [r for r in mine if r['chart'] == 'D1']
     d9 = [r for r in mine if r['chart'] == 'D9']
     bo = sorted([r for r in mine if r['chart'] == 'BOTH'], key=_rank)[:3]
     uniq = lambda xs: list(dict.fromkeys(xs))
     pick = lambda tones, n: uniq([_label(_fill(r['text'], env)) for r in sorted([x for x in mine if x['tone'] in tones], key=lambda x: (1 if _LINK.search(x['id']) else 0,) + _rank(x))])[:n]
     combined = ' '.join([_cap(_bare(_fill(r['text'], env))) for r in bo] + ([pat_text] if pat_text else []))
-    hr = {ch: [_house_reading(env, h, ch) for h in houses] for ch in ('D1', 'D9')}
-    top = lambda ch: [x[0] for x in hr[ch]]
-    lab = lambda t: [x[2] for x in hr['D1'] if x[1] in t]
-    return {'rasi': top('D1') + _bullets(d1, env), 'navamsa': top('D9') + _bullets(d9, env, 3, 3), 'combined': combined,
-            'strengths': (lab('+') + pick('+', 4))[:6], 'watch': (lab('-') + pick('-', 4))[:6], 'mixed': (lab('~') + pick('~', 3))[:5]}
+    return {'rasi': _bullets(d1, env), 'navamsa': _bullets(d9, env, 3, 3), 'combined': combined,
+            'strengths': pick('+', 4), 'watch': pick('-', 4), 'mixed': pick('~', 3)}
 
 
 def build(chart, jd, tz, when_label):
@@ -620,18 +538,14 @@ def build(chart, jd, tz, when_label):
     cfg = D.CONFIG
     sections = []
     for sec in D.SECTIONS:
-        pls = set(sec.get('planets', []))
-        mine = [r for r in hits if sec['id'] in r['sec'] or (r['id'].startswith('PH-') and r['id'].split('-')[1].title() in pls)]
-        hs = tuple(sec.get('houses', []))
-        covered = {f"LH-{h:02d}-" for h in hs} | {f"N9L-{h:02d}-" for h in hs}
-        shown = [r for r in mine if not any(r['id'].startswith(c) for c in covered)]
+        mine = [r for r in hits if sec['id'] in r['sec']]
         (p1, n1), (p9, n9) = pn(mine, ('D1', 'BOTH')), pn(mine, ('D9', 'BOTH'))
         pat = pattern(p1, n1, p9, n9, cfg)
         item = lambda r: {'id': r['id'], 'chart': r['chart'], 'text': _fill(r['text'], env), 'tier': r['tier'], 'src': r['src'], 'status': r['status'], 'w': r['w']}
         grp = lambda tones: [item(r) for r in sorted([x for x in mine if x['tone'] in tones], key=lambda x: (-x['w'], x['id']))]
         s = {'id': sec['id'], 'title': sec['title'], 'question': sec['q'], 'pattern': pat, 'pattern_text': cfg.get('pattern_text', {}).get(pat, ''),
              'strengths': grp('+'), 'growth': grp('-'), 'mixed': grp('~'), 'notes': grp('0'), 'facts': _facts(chart, d9, sec),
-             'report': _report(shown, env, cfg.get('pattern_text', {}).get(pat, ''), hs)}
+             'report': _report(mine, env, cfg.get('pattern_text', {}).get(pat, ''))}
         if sec['id'] == 12:
             s['timing'] = _timing(chart, jd, d9)
             try:
